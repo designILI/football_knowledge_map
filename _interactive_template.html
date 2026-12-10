@@ -37,7 +37,7 @@
  <span class="sp"></span><span style="color:#8a909c;font-size:12px">click a node for details + prerequisite chain</span></div>
 <svg id="svg"><g id="view"></g></svg>
 <div id="tip"></div><div id="legend"></div>
-<div id="panel"><span class="close" id="pclose">×</span><h2 id="ptitle"></h2><div class="meta" id="pmeta"></div><div class="desc" id="pdesc"></div><div id="pex" style="font-size:13px;line-height:1.45;margin:0 0 10px"></div><div id="pq" style="font-size:12.5px;line-height:1.45;background:#f5f7fa;border-left:3px solid #f5a623;padding:8px 10px;border-radius:6px"></div><div id="pup"></div><div id="pdown"></div><div id="pcont"></div></div>
+<div id="panel"><span class="close" id="pclose">×</span><h2 id="ptitle"></h2><div class="meta" id="pmeta"></div><div class="desc" id="pdesc"></div><div id="pex" style="font-size:13px;line-height:1.45;margin:0 0 10px"></div><div id="pq" style="font-size:12.5px;line-height:1.45;background:#f5f7fa;border-left:3px solid #f5a623;padding:8px 10px;border-radius:6px"></div><div id="pdrill"></div><div id="pup"></div><div id="pdown"></div><div id="pcont"></div></div>
 <div id="hint">scroll = zoom · drag = pan</div>
 <script>
 const DATA=__DATA__;
@@ -83,6 +83,8 @@ function panel(id){const n=byId[id];document.getElementById('panel').style.displ
  document.getElementById('pdesc').textContent=n.desc||'';
  document.getElementById('pex').innerHTML=n.example?('<b>Example:</b> '+n.example):'';
  document.getElementById('pq').innerHTML=n.examq?('<b>Coach check:</b> '+n.examq):'';
+ const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const dr=n.drill;
+ document.getElementById('pdrill').innerHTML=dr?'<h3>Drill: '+E(dr.name)+'</h3><div style="font-size:12.5px;line-height:1.45"><b>Setup:</b> '+E(dr.setup)+'<br>'+E(dr.how)+'<ul style="margin:6px 0;padding-left:18px">'+dr.points.map(p=>'<li>'+E(p)+'</li>').join('')+'</ul><b>Easier:</b> '+E(dr.easier)+'<br><b>Harder:</b> '+E(dr.harder)+'<br><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(dr.video)+'">Watch demos on YouTube</a></div>':'';
  const mk=(title,ids)=>{if(!ids.length)return'';let h='<h3>'+title+'</h3>';ids.forEach(x=>h+='<a data-go="'+x+'">'+byId[x].label+'</a>');return h;};
  document.getElementById('pup').innerHTML=mk('Needs first',inA[id]||[]);
  document.getElementById('pdown').innerHTML=mk('Unlocks',outA[id]||[]);

@@ -10,6 +10,9 @@ def rows(fn):
         return list(csv.DictReader(f))
 
 nodes, edges = rows("nodes.csv"), rows("edges.csv")
+DR = json.load(open(os.path.join(d, "drills.json"))) if os.path.exists(os.path.join(d, "drills.json")) else {}
+miss = [n["Id"] for n in nodes if n["Id"] not in DR]
+if DR and miss: raise SystemExit("drills.json is missing: " + ", ".join(miss))
 pre = {n["Id"]: [] for n in nodes}
 enc = {n["Id"]: {} for n in nodes}
 for e in edges:
@@ -21,7 +24,7 @@ for e in edges:
 data = {"nodes": [{
     "id": n["Id"], "label": n["Label"], "group": n["Category"], "type": n["Type"],
     "prio": n["Tier"], "stage": n["Paper"], "desc": n["Description"],
-    "ex": n["Example"], "check": n["ExamQ"], "age": n["Age"], "src": n["Source"], "corner": n.get("Corner", ""), "pre": pre[n["Id"]], "enc": enc[n["Id"]],
+    "ex": n["Example"], "check": n["ExamQ"], "age": n["Age"], "src": n["Source"], "corner": n.get("Corner", ""), "drill": DR.get(n["Id"]), "pre": pre[n["Id"]], "enc": enc[n["Id"]],
 } for n in nodes]}
 
 tpl = open(os.path.join(d, "trainer_template.html")).read()
@@ -35,3 +38,25 @@ jt = os.path.join(d, "journey_template.html")
 if os.path.exists(jt):
     open(os.path.join(d, "football-journey.html"), "w").write(open(jt).read().replace("__DATA__", blob))
     print("journey built: football-journey.html")
+
+if DR:
+    import urllib.parse
+    STAGE = {"U6": "Play (ages 4-6)", "U8": "Explore (ages 7-8)", "U10": "Master (ages 9-10)", "U12": "Connect (ages 11-12)",
+             "U14": "Team (ages 13-16)", "U16": "Team (ages 13-16)", "U18": "Perform (ages 17+)"}
+    CORN = ["Technical", "Tactical", "Physical", "Psychological", "Social"]
+    CN = {"Technical": "Technique", "Tactical": "Game sense", "Physical": "Body", "Psychological": "Mind", "Social": "Team"}
+    L = ["# Drill book", "", "One drill for every skill in the map, by stage and corner. Each has a setup, how it runs, coaching points, ways to make it easier or harder, and a YouTube search for demos.", ""]
+    for st in dict.fromkeys(STAGE.values()):
+        L += ["## " + st, ""]
+        for c in CORN:
+            ns = [n for n in nodes if STAGE[n["Age"]] == st and n.get("Corner") == c]
+            if not ns: continue
+            L += ["### " + CN[c], ""]
+            for n in sorted(ns, key=lambda n: (n["Category"], n["Label"])):
+                dr = DR[n["Id"]]
+                L += ["#### %s: %s" % (n["Label"], dr["name"]), "", "*%s, %s.* Pass test: %s" % (n["Category"], n["Age"], n["ExamQ"]), "",
+                      "**Setup:** " + dr["setup"], "", dr["how"], ""] + ["- " + p for p in dr["points"]] + [
+                      "", "**Easier:** " + dr["easier"] + "  ", "**Harder:** " + dr["harder"] + "  ",
+                      "[Watch demos on YouTube](https://www.youtube.com/results?search_query=%s)" % urllib.parse.quote_plus(dr["video"]), ""]
+    open(os.path.join(d, "drill-book.md"), "w").write("\n".join(L))
+    print("drill book: drill-book.md,", len(DR), "drills")

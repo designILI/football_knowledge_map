@@ -3,6 +3,7 @@
 Node cols: Id,Label,Category,Type,Paper,Tier,Description,Example,ExamQ
 Edge cols: Source,Target,Relation (prerequisite|corequisite|enables|part_of|is_a|explores|assessed_by|related)
 The LEARNING PATH is computed from `prerequisite` edges ONLY. Usage: python3 build_all.py [folder] [slug]"""
+import urllib.parse
 import csv,json,html,os,re,sys,zipfile
 from collections import deque
 sys.setrecursionlimit(100000)
@@ -167,6 +168,8 @@ ks+=['','element["tier"="1"] { border-color: #f5a623; border-width: 4; }','','co
 open(os.path.join(d,"kumu-settings.txt"),"w").write("\n".join(ks))
 
 vault=os.path.join(d,"obsidian-vault")
+DR={}
+if os.path.exists(os.path.join(d,"drills.json")): DR=json.load(open(os.path.join(d,"drills.json")))
 def safe(s): return re.sub(r'[\\/:*?"<>|]+',' - ',s).strip()
 outE={}; inE={}
 for e in edges:
@@ -180,6 +183,10 @@ for n in nodes:
     if n.get("Description"): L+=["","> "+n["Description"]]
     if n.get("Example"): L+=["","**Example:** "+n["Example"]]
     if n.get("ExamQ"): L+=["","**Coach check:** "+n["ExamQ"]]
+    dr=DR.get(n["Id"])
+    if dr:
+        L+=["","## Drill: "+dr["name"],"","**Setup:** "+dr["setup"],"",dr["how"],""]+["- "+p for p in dr["points"]]
+        L+=["","**Easier:** "+dr["easier"],"","**Harder:** "+dr["harder"],"","[Watch demos on YouTube](%s%s)"%("https://www.youtube.com/results?search_query=",urllib.parse.quote_plus(dr["video"]))]
     pre=[byid[s]["Label"] for s,r in inE.get(n["Id"],[]) if r==PRE]
     leads=[byid[t]["Label"] for t,r in outE.get(n["Id"],[]) if r==PRE]
     parts=[byid[t]["Label"] for t,r in outE.get(n["Id"],[]) if r in STRUCT]
@@ -198,7 +205,7 @@ with zipfile.ZipFile(os.path.join(d,"%s-obsidian-vault.zip"%slug),"w",zipfile.ZI
         for fn in fs: z.write(os.path.join(root,fn),os.path.relpath(os.path.join(root,fn),d))
 
 jnodes=[{"id":n["Id"],"label":n["Label"],"tier":str(n.get("Tier","") or ""),"group":g(n),"type":n["Type"],"stage":n.get("Paper",""),
-         "desc":n.get("Description",""),"example":n.get("Example",""),"examq":n.get("ExamQ","")} for n in nodes]
+         "desc":n.get("Description",""),"example":n.get("Example",""),"examq":n.get("ExamQ",""),"drill":DR.get(n["Id"])} for n in nodes]
 jedges=[{"s":e["Source"],"t":e["Target"],"r":e["Relation"]} for e in draw]
 DATA=json.dumps({"nodes":jnodes,"edges":jedges}); GCJSON=json.dumps(GC); TYJSON=json.dumps(TYPE); TITLE=slug.replace("-"," ").title()
 TPL=open(os.path.join(d,"_interactive_template.html")).read()

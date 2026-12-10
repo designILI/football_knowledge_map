@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Football journey</title>
-<meta name="claude:search" content="An illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team. Works like a sticker album or skill tree with a player card that fills as skills are collected.">
+<meta name="claude:search" content="An illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team, each with a challenge, a drill and demo videos. Works like a sticker album or skill tree with a player card that fills as skills are collected.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -103,6 +103,14 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
 .pill{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:5px 11px;font-size:14px;cursor:pointer}
 .pill.got{background:color-mix(in srgb,var(--soc) 18%,var(--card))}
 .src{font-size:14px;color:var(--mute)}
+.drill{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:16px;font-size:15px;line-height:1.45}
+.drill b{font-family:"Barlow Condensed",sans-serif;font-size:20px;display:block;margin-bottom:4px}
+.drill p{margin:6px 0}
+.drill ul{margin:6px 0;padding-left:20px}
+.dl{font-weight:700;margin-right:4px}
+.yt{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px}
+.yt svg{width:22px;height:22px}
+.yt:hover{border-color:var(--ink)}
 .collect{width:100%;margin-top:18px;border:0;border-radius:12px;padding:14px;font-weight:800;font-size:18px;font-family:"Barlow Condensed",sans-serif;letter-spacing:.02em;background:var(--c);color:var(--on);cursor:pointer}
 .collect.undo{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
 .toast{visibility:hidden;position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);background:#122018;color:#f4fbf1;border-radius:12px;padding:12px 16px;z-index:30;transition:transform .25s;max-width:min(560px,calc(100% - 32px));display:flex;gap:12px;align-items:center;font-size:15px}
@@ -238,6 +246,7 @@ const ST=[
 N.forEach(n=>n.s=B2S[n.age]);
 const PROG=[[/\bUSYS\b/,'US Youth Soccer'],[/\bUSSF\b/,'U.S. Soccer'],[/\bEUSA\b/,'Edison United'],[/\bJFA\b/,'Japan (JFA)'],[/\bKNVB\b/,'Netherlands (KNVB)'],[/\bRBFA\b/,'Belgium (RBFA)'],[/\bFCB\b/,'Spain (FC Barcelona)'],[/\bFA\b/,'England (The FA)']];
 const KEY='football-journey-v1';
+const YT='https://www.youtube.com/results?search_query=';
 let S=null;
 function sample(){const g={};N.forEach(n=>{if(n.s===0||(n.s===1&&n.type!=='subskill'))g[n.id]=1;});
  Object.keys(g).forEach(id=>by[id].pre.forEach(p=>g[p]=1));
@@ -360,6 +369,7 @@ function openSheet(id){cur=id;const n=by[id],c=CK[n.corner],s=status(id);
  <div class="bd"><p style="margin:0">${esc(n.desc)}</p>
  <div class="chal"><b>Challenge</b>${esc(n.check)}</div>
  <h4>In a game</h4><p style="margin:0">${esc(n.ex)}</p>
+ ${n.drill?`<div class="drill"><b>Drill: ${esc(n.drill.name)}</b><p><span class="dl">Setup</span> ${esc(n.drill.setup)}</p><p>${esc(n.drill.how)}</p><ul>${n.drill.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p><span class="dl">Easier</span> ${esc(n.drill.easier)}</p><p><span class="dl">Harder</span> ${esc(n.drill.harder)}</p><a class="yt" target="_blank" rel="noopener" href="${YT}${encodeURIComponent(n.drill.video)}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0033"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>Watch demos on YouTube</a></div>`:''}
  <h4>Builds on</h4>${pl(n.pre)}
  <h4>Unlocks</h4>${n.post.length?pl(n.post):'<div class="src">A finishing skill: it doesn\'t unlock anything new.</div>'}
  <h4>Where it comes from</h4><div class="src">${esc(progs.join(', ')||'Coaching judgement')}. <span style="opacity:.8">(${esc(n.src)})</span></div>
