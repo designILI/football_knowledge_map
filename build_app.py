@@ -60,9 +60,10 @@ manifest = {
 }
 open(P("manifest.webmanifest"), "w").write(json.dumps(manifest, indent=1))
 
-core = ["./"] + PAGES + ["manifest.webmanifest"] + ICONS
+GAME = ["game/engine.js", "game/rulesets.js", "game/play.js"]
+core = ["./"] + PAGES + GAME + ["manifest.webmanifest"] + ICONS
 h = hashlib.sha256()
-for f in PAGES + ["manifest.webmanifest"] + ICONS:
+for f in PAGES + GAME + ["manifest.webmanifest"] + ICONS:
     h.update(open(P(f), "rb").read())
 ver = "kw-" + h.hexdigest()[:10]
 
