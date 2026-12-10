@@ -23,8 +23,8 @@ A holistic map of what young football players learn, and when, from first kicks 
 
 | File | What it is |
 |---|---|
-| `index.html` | **Start here: the Kickwise app.** Players get a profile, a one-minute placement trial, a daily challenge with a drill, and a streak that allows two rest days a week. Stickers come in four tiers: bronze (I can do it), silver (a grown-up saw it), gold (a coach checked it) and shiny (done in a game). The Pitch path, the Album and a player card with five ratings complete the app. Several players can share one phone, and a player code backs up an album. Built from `app_template.html` by `build_trainer.py`. |
-| `football-journey.html` | **Kickwise Explorer.** The illustrated explorer, sharing stickers with the active Kickwise player. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
+| `index.html` | **Start here: the Kickwise app.** Players get a profile, a one-minute placement trial, a daily challenge with a drill, and a streak that allows two rest days a week. Stickers come in four tiers: bronze (I can do it), silver (a grown-up saw it), gold (a coach checked it) and shiny (done in a game). The app has five tabs: **Today**, **Skills** (the path), **Play** (the game), **Stickers** (the sticker book) and **Me** (player card, badges, kit and the grown-ups' tools). Several players can share one phone, and a player code backs up a sticker book. Built from `app_template.html` by `build_trainer.py`. |
+| `football-journey.html` | **Kickwise Skill explorer.** The illustrated explorer, sharing stickers with the active Kickwise player. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
 | `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
 | `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
 | `drill-book.md` | All 208 drills in one printable document, by stage and corner. |
@@ -38,11 +38,11 @@ A top-down football game where one engine runs every mode. Your **defence** (kee
 
 | Mode | How it works |
 |---|---|
-| Campaign | 8 solo levels that teach shooting, passing, curve and chips. The best run is stored with its inputs and replayed to check it. |
-| Rival league | Asynchronous PvP: attack bot defences or a friend's **defence code**, and win or lose trophies. Send back a **result code**, which the defender's app replays to check before it counts. |
+| Academy | 8 solo levels that teach shooting, passing, curve and chips. The best run is stored with its inputs and replayed to check it. |
+| League | Asynchronous PvP: attack bot defences or a friend's **defence code** and win trophies. Losing never costs trophies. Send back a **result code**, which the defender's app replays to check before it counts. |
 | Duel | Two players on one phone, same defence and same random seed, three rounds. Most stars wins. |
-| Team war | Prep phase: collect member defences into a **team pack** and swap packs with the rival captain. Battle phase: attack rival bases, up to 2 attacks each, and pool the stars. Result codes from both teams are checked by replay. |
-| Co-op raid | A weekly capital with three districts. Everyone's goals are pooled, with 3 attacks per player per week; teammates' raid codes are checked by replay. |
+| Team Match | Prep phase: collect member defences into a **team pack** and swap packs with the rival captain. Battle phase: attack rival bases, up to 2 attacks each, and pool the stars. Result codes from both teams are checked by replay. |
+| Team Quest | A weekly castle with three parts. Everyone's goals are pooled, with 3 attacks per player per week; teammates' quest codes are checked by replay. |
 | Events | Fortnightly rule modifiers, such as Curve Cup, Mini Goals, Windy Day, Feet on the floor and Strikers only, applied to the league and an event challenge. |
 
 **How it's built** (hub and spoke):
@@ -59,13 +59,13 @@ Multiplayer uses share codes, with no accounts or server. Live duels are pass-an
 
 ## Install the app
 
-Kickwise, the Explorer, the coach trainer and the full skill map make one installable web app. It works offline once opened, has its own icon and opens full screen. App shortcuts go straight to today's challenge, the coach trainer and the skill tree.
+Kickwise, the Skill explorer, the Coach planner and the Skill map make one installable web app. It works offline once opened, has its own icon and opens full screen. App shortcuts go straight to today's challenge, the Coach planner and the Skill map.
 
 - **Address:** https://designili.github.io/football_knowledge_map/ once GitHub Pages is switched on (Settings > Pages > Deploy from a branch: `main`, `/ (root)`).
 - **Android, Chrome or Edge:** tap **Install app** in the header, or use the browser menu's Install option.
 - **iPhone or iPad:** open the address in Safari, tap **Share**, then **Add to Home Screen**.
 
-Progress is saved on each device, so a phone and a laptop keep separate albums. The trainer's **Copy progress** and **Load pasted progress** buttons move a player between devices.
+Progress is saved on each device, so a phone and a laptop keep separate sticker books. The trainer's **Copy progress** and **Load pasted progress** buttons move a player between devices.
 
 ## How the trainer works
 

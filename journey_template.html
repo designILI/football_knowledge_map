@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kickwise Explorer</title>
-<meta name="claude:search" content="Kickwise Explorer: an illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team, each with a challenge, a drill and demo videos. Works like a sticker album or skill tree with a player card that fills as skills are collected, and installs as an offline app.">
+<title>Kickwise Skill explorer</title>
+<meta name="claude:search" content="Kickwise Skill explorer: an illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team, each with a challenge, a drill and demo videos. Works like a sticker album or skill tree with a player card that fills as skills are collected, and installs as an offline app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -134,10 +134,10 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
  <div class="wrap">
   <div class="head">
    <div>
-    <h1>Kickwise Explorer</h1>
+    <h1>Kickwise Skill explorer</h1>
     <p>What young players learn, and when, from first kicks to senior football. One map built from the youth programmes of the Netherlands, Belgium, England, Spain, Japan and the USA. Tap a stage on the pitch, then collect the skills your player can already do.</p>
    </div>
-   <nav class="links"><button id="install" class="inst" hidden>Install app</button><a href="./">← Kickwise app</a><a href="#album">Sticker album</a><a href="football-skills-trainer.html">Coach trainer</a><a href="football-skills-map-interactive.html">Skill tree</a><a href="#sources">Sources</a></nav>
+   <nav class="links"><button id="install" class="inst" hidden>Install app</button><a href="./">← Kickwise app</a><a href="#album">Sticker book</a><a href="football-skills-trainer.html">Coach planner</a><a href="football-skills-map-interactive.html">Skill map</a><a href="#sources">Sources</a></nav>
   </div>
   <div class="fig" id="pitch" aria-label="Six stages of the journey drawn as stripes on a pitch"></div>
  </div>
@@ -330,7 +330,7 @@ function renderCard(){
  $('#nextup').innerHTML=`<h4>Ready to learn next</h4>`+(pick.length?pick.slice(0,5).map(n=>`<button data-id="${esc(n.id)}" style="${cvar(n)};box-shadow:inset 4px 0 0 var(--c)">${esc(n.label)}</button>`).join(''):'<div class="src">Everything for this age is collected. Try a later stage.</div>');
  drawRadar();}
 $('#nextup').onclick=e=>{const b=e.target.closest('button');if(b)openSheet(b.dataset.id);};
-function renderSample(){$('#samplebar').innerHTML=S.kw&&kw()?`<div class="sample"><span>This is <b>${esc(kw().p.name)}</b>'s album from the Kickwise app. Stickers you collect here show up there too.</span></div>`:S.sample?`<div class="sample"><span>This is an example album for a 9-year-old.</span><button id="mine">Start my own album</button></div>`:'';
+function renderSample(){$('#samplebar').innerHTML=S.kw&&kw()?`<div class="sample"><span>This is <b>${esc(kw().p.name)}</b>'s sticker book from the Kickwise app. Stickers you collect here show up there too.</span></div>`:S.sample?`<div class="sample"><span>This is an example album for a 9-year-old.</span><button id="mine">Start my own album</button></div>`:'';
  const m=$('#mine');if(m)m.onclick=()=>{S={got:{},stage:B2S[S.age],age:S.age,sample:false,off:{}};save();render();toast('Fresh album. Collect the skills your player can already do.');};}
 
 /* ---------- detail sheet ---------- */

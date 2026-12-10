@@ -52,7 +52,7 @@ manifest = {
     "shortcuts": [
         {"name": "Today's challenge", "short_name": "Today", "url": "./#today",
          "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-        {"name": "Coach trainer", "short_name": "Trainer", "url": "football-skills-trainer.html#session",
+        {"name": "Coach planner", "short_name": "Planner", "url": "football-skills-trainer.html#session",
          "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
         {"name": "Full skill map", "short_name": "Skill map", "url": "football-skills-map-interactive.html",
          "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},

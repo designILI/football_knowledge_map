@@ -42,8 +42,8 @@ for tp, outf in (("journey_template.html", "football-journey.html"), ("app_templ
 
 if DR:
     import urllib.parse
-    STAGE = {"U6": "Play (ages 4-6)", "U8": "Explore (ages 7-8)", "U10": "Master (ages 9-10)", "U12": "Connect (ages 11-12)",
-             "U14": "Team (ages 13-16)", "U16": "Team (ages 13-16)", "U18": "Perform (ages 17+)"}
+    STAGE = {"U6": "Kick-off (ages 4-6)", "U8": "Explore (ages 7-8)", "U10": "Master (ages 9-10)", "U12": "Connect (ages 11-12)",
+             "U14": "Compete (ages 13-16)", "U16": "Compete (ages 13-16)", "U18": "Perform (ages 17+)"}
     CORN = ["Technical", "Tactical", "Physical", "Psychological", "Social"]
     CN = {"Technical": "Technique", "Tactical": "Game sense", "Physical": "Body", "Psychological": "Mind", "Social": "Team"}
     L = ["# Drill book", "", "One drill for every skill in the map, by stage and corner. Each has a setup, how it runs, coaching points, ways to make it easier or harder, and a YouTube search for demos.", ""]
