@@ -1,0 +1,26 @@
+@settings {
+  element-color: #98a0ad;
+  connection-color: #cfd5dd;
+  element-font-size: 12;
+}
+
+element["category"="Laws"] { color: #4c8bf5; }
+element["category"="Movement"] { color: #2fa25a; }
+element["category"="Ball mastery"] { color: #a05ff0; }
+element["category"="Dribbling"] { color: #d9772e; }
+element["category"="Receiving"] { color: #e8467c; }
+element["category"="Passing"] { color: #00a3a3; }
+element["category"="Shooting"] { color: #eab308; }
+element["category"="Heading"] { color: #6366f1; }
+element["category"="Defending"] { color: #14b8a6; }
+element["category"="Goalkeeping"] { color: #ef4444; }
+element["category"="Awareness"] { color: #0ea5e9; }
+element["category"="Tactics – individual"] { color: #84cc16; }
+element["category"="Team tactics"] { color: #92400e; }
+element["category"="Set pieces"] { color: #475569; }
+element["category"="Mental"] { color: #9d174d; }
+
+element["tier"="1"] { border-color: #f5a623; border-width: 4; }
+
+connection["type"="prerequisite"] { color: #8892a0; }
+connection["type"="related"] { color: #dfe3e9; }

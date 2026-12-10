@@ -1,0 +1,3810 @@
+{
+  "elements": [
+    {
+      "label": "Basic laws of the game",
+      "type": "law",
+      "attributes": {
+        "category": "Laws",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Ball in/out of play, goals, restarts and the roles of referee and assistants.",
+        "example": "Knowing a throw-in is awarded against the team that touched it last.",
+        "exam question": "Player can name the restart for 5 different stoppages."
+      }
+    },
+    {
+      "label": "Fouls & fair challenges",
+      "type": "law",
+      "attributes": {
+        "category": "Laws",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "What makes a challenge careless, reckless or excessive force, and handball basics.",
+        "example": "Playing the ball first vs. going through the player.",
+        "exam question": "Player can explain why 3 video clips are or aren't fouls."
+      }
+    },
+    {
+      "label": "Offside law",
+      "type": "law",
+      "attributes": {
+        "category": "Laws",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "A player is offside if involved in play while nearer the goal line than ball and second-last defender when passed to.",
+        "example": "Level with the last defender = onside.",
+        "exam question": "Player correctly calls 8/10 offside freeze-frames."
+      }
+    },
+    {
+      "label": "Balance & body control",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Staying stable on one leg and while moving, the base of every technique.",
+        "example": "Standing on one foot while the other strikes a ball.",
+        "exam question": "Hold single-leg balance 20 s each side, eyes open."
+      }
+    },
+    {
+      "label": "Foot-eye coordination",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Timing foot movements to a moving object.",
+        "example": "Tapping a rolling ball with alternate feet.",
+        "exam question": "Taps a rolling ball 10 times without missing."
+      }
+    },
+    {
+      "label": "Running technique",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Efficient arm drive, posture and foot strike.",
+        "example": "Running tall on the balls of the feet.",
+        "exam question": "Smooth 20 m run with relaxed shoulders."
+      }
+    },
+    {
+      "label": "Acceleration",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Reaching top speed quickly over the first 5\u201310 m.",
+        "example": "Exploding past a defender after a touch.",
+        "exam question": "Timed 10 m sprint improves over a block."
+      }
+    },
+    {
+      "label": "Agility & change of direction",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Decelerating, planting and re-accelerating in a new direction.",
+        "example": "Cutting sharply at a cone without slipping.",
+        "exam question": "Completes a 5-10-5 shuttle under target time."
+      }
+    },
+    {
+      "label": "Jumping & landing",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "One- and two-footed take-off and safe landing.",
+        "example": "Leaping from a run to meet a high ball.",
+        "exam question": "Lands softly, knees over toes, 5/5 jumps."
+      }
+    },
+    {
+      "label": "Core & body strength",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Trunk and leg strength to hold position in contact.",
+        "example": "Staying upright when nudged in a duel.",
+        "exam question": "Holds a 45 s plank; stays balanced when pushed."
+      }
+    },
+    {
+      "label": "Aerobic endurance",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Sustaining effort across a full match.",
+        "example": "Still pressing in the final 10 minutes.",
+        "exam question": "Hits age-appropriate beep/yo-yo test level."
+      }
+    },
+    {
+      "label": "Repeated sprint ability",
+      "type": "skill",
+      "attributes": {
+        "category": "Movement",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Recovering fast enough to sprint again and again.",
+        "example": "Six recovery runs in a high-press spell.",
+        "exam question": "6 x 30 m sprints with < 10% drop-off."
+      }
+    },
+    {
+      "label": "Foot surfaces",
+      "type": "concept",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Inside, outside, sole, laces and heel each move the ball differently.",
+        "example": "Choosing the sole to stop, the laces to drive.",
+        "exam question": "Names and demonstrates all 5 surfaces."
+      }
+    },
+    {
+      "label": "Toe taps & sole rolls",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Light alternating sole contacts to keep the ball under control.",
+        "example": "Rolling the ball across the body with the sole.",
+        "exam question": "30 clean toe taps in 20 s."
+      }
+    },
+    {
+      "label": "Inside\u2013outside touches",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Moving the ball side to side with inside then outside of one foot.",
+        "example": "Shifting the ball past a defender's foot.",
+        "exam question": "20 touches each foot without losing the ball."
+      }
+    },
+    {
+      "label": "Pull-back (drag-back)",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Dragging the ball back with the sole to stop or reverse.",
+        "example": "Stopping dead as a defender over-commits.",
+        "exam question": "Pull-back and go in 3 directions cleanly."
+      }
+    },
+    {
+      "label": "Juggling \u2013 feet",
+      "type": "skill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Keeping the ball up with the laces, building touch and timing.",
+        "example": "10 kick-ups alternating feet.",
+        "exam question": "Age-target juggles (e.g. 20+) without dropping."
+      }
+    },
+    {
+      "label": "Juggling \u2013 thigh & head",
+      "type": "skill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Mixing thigh and head into juggling for full-body touch.",
+        "example": "Foot\u2013thigh\u2013head\u2013foot sequence.",
+        "exam question": "Completes the sequence 3 times in a row."
+      }
+    },
+    {
+      "label": "Two-footedness",
+      "type": "skill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Being comfortable using the weaker foot for basic actions.",
+        "example": "Dribbling a slalom with the left foot only.",
+        "exam question": "Weak-foot slalom within 20% of strong foot."
+      }
+    },
+    {
+      "label": "Inside hook turn",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Hooking the ball back with the inside of the foot to turn 180\u00b0.",
+        "example": "Turning away from a closing defender.",
+        "exam question": "Turns at a cone and exits at pace, both feet."
+      }
+    },
+    {
+      "label": "Outside hook turn",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Turning with the outside of the foot, keeping body between ball and opponent.",
+        "example": "Turning toward the touchline under pressure.",
+        "exam question": "Clean turn both directions at jogging pace."
+      }
+    },
+    {
+      "label": "Cruyff turn",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Faking a pass/cross, then dragging the ball behind the standing leg.",
+        "example": "Wide player fakes a cross and cuts back inside.",
+        "exam question": "Performs it at speed beside a passive defender."
+      }
+    },
+    {
+      "label": "Step-over turn",
+      "type": "subskill",
+      "attributes": {
+        "category": "Ball mastery",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Stepping over the ball and turning with the other foot's outside.",
+        "example": "Escaping a defender who is tight behind.",
+        "exam question": "Executes both sides without breaking stride."
+      }
+    },
+    {
+      "label": "Close-control dribbling",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Moving with frequent small touches, ball always within reach.",
+        "example": "Weaving through a crowded area.",
+        "exam question": "Cone slalom with no cones touched."
+      }
+    },
+    {
+      "label": "Running with the ball",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Fewer, longer touches to cover space at speed.",
+        "example": "Carrying 30 m into open space on a counter.",
+        "exam question": "30 m with ball within 1 s of 30 m without."
+      }
+    },
+    {
+      "label": "Dribbling with head up",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Controlling by feel so the eyes can read the field.",
+        "example": "Calling out coach's raised fingers while dribbling.",
+        "exam question": "Reads 4/5 visual signals mid-dribble."
+      }
+    },
+    {
+      "label": "Change of pace",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Slowing to lure a defender, then exploding past.",
+        "example": "Lull a full-back then accelerate down the line.",
+        "exam question": "Beats a passive defender with pace change alone."
+      }
+    },
+    {
+      "label": "Change of direction with ball",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Cutting sharply with the ball to unbalance a defender.",
+        "example": "Cutting inside onto the stronger foot.",
+        "exam question": "Box drill: 4 sharp cuts without losing the ball."
+      }
+    },
+    {
+      "label": "Body feint / shoulder drop",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Selling a fake with the body before going the other way.",
+        "example": "Dropping the left shoulder, going right.",
+        "exam question": "Defender commits the wrong way in 3/5 reps."
+      }
+    },
+    {
+      "label": "Step-over (dribbling move)",
+      "type": "subskill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Circling a foot over the ball to fake direction.",
+        "example": "Winger step-over before going outside.",
+        "exam question": "Fluent at speed, both feet."
+      }
+    },
+    {
+      "label": "Scissors",
+      "type": "subskill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Inside-to-outside step around the ball to fake direction.",
+        "example": "Double scissors to freeze a defender.",
+        "exam question": "Completes it then accelerates away."
+      }
+    },
+    {
+      "label": "Elastico (flip-flap)",
+      "type": "subskill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Outside then quick inside touch with the same foot.",
+        "example": "Snapping past a defender who lunges.",
+        "exam question": "Performs it at walking pace past a cone, then jogging."
+      }
+    },
+    {
+      "label": "La croqueta",
+      "type": "subskill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Quick foot-to-foot shift across the body past a lunge.",
+        "example": "Gliding past a tackle in midfield.",
+        "exam question": "Sidesteps a lunging pad 4/5 times."
+      }
+    },
+    {
+      "label": "Beating a defender 1v1",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Combining feints and pace changes to get past a defender.",
+        "example": "Winger isolates the full-back and goes past.",
+        "exam question": "Wins > 40% of live 1v1s to an end line."
+      }
+    },
+    {
+      "label": "Shielding the ball",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Using the body as a barrier between opponent and ball.",
+        "example": "Holding the ball near the corner flag to waste time.",
+        "exam question": "Keeps ball 10 s inside a grid vs. active defender."
+      }
+    },
+    {
+      "label": "Dribbling out of pressure",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Turning and carrying away from tight pressure into space.",
+        "example": "Midfielder spins out of a two-player press.",
+        "exam question": "Escapes a 2v1 squeeze 3/5 times."
+      }
+    },
+    {
+      "label": "Carrying through lines",
+      "type": "skill",
+      "attributes": {
+        "category": "Dribbling",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Driving with the ball through gaps between opposition lines.",
+        "example": "Centre-back steps into midfield with the ball.",
+        "exam question": "Carries past a line then releases a pass."
+      }
+    },
+    {
+      "label": "Receiving with inside of foot",
+      "type": "skill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Stopping a rolling ball with the inside of the foot.",
+        "example": "Controlling a teammate's ground pass.",
+        "exam question": "10/10 clean stops from 10 m passes."
+      }
+    },
+    {
+      "label": "Receiving with the sole",
+      "type": "subskill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Trapping the ball dead under the sole.",
+        "example": "Futsal-style stop in tight areas.",
+        "exam question": "Stops 8/10 driven passes dead."
+      }
+    },
+    {
+      "label": "Cushioned touch",
+      "type": "skill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Withdrawing the foot on contact to kill pace.",
+        "example": "Taking the sting out of a hard pass.",
+        "exam question": "Ball stays within 1 m on 8/10 firm passes."
+      }
+    },
+    {
+      "label": "Directional first touch",
+      "type": "skill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "First touch that moves the ball where the next action needs it.",
+        "example": "Touching away from a defender into space.",
+        "exam question": "First touch through a cone gate 8/10."
+      }
+    },
+    {
+      "label": "Receiving on the half-turn",
+      "type": "skill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Open body shape so you can see forward and receive across the body.",
+        "example": "Central midfielder receives and plays forward in one movement.",
+        "exam question": "Receives on back foot and faces forward in \u2264 2 touches."
+      }
+    },
+    {
+      "label": "Thigh control",
+      "type": "subskill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Cushioning a dropping ball with the thigh.",
+        "example": "Controlling a lofted pass at waist height.",
+        "exam question": "7/10 thigh controls land within reach."
+      }
+    },
+    {
+      "label": "Chest control",
+      "type": "subskill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Leaning back and cushioning a high ball with the chest.",
+        "example": "Striker chests down a long ball.",
+        "exam question": "7/10 chest controls land at the feet."
+      }
+    },
+    {
+      "label": "Instep control of dropping ball",
+      "type": "subskill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Killing a ball from the air with the laces or inside.",
+        "example": "Bringing down a 40 m switch.",
+        "exam question": "6/10 aerial balls controlled with one touch."
+      }
+    },
+    {
+      "label": "Receiving under pressure",
+      "type": "skill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Protecting and controlling the ball with a defender tight.",
+        "example": "Receiving with a defender on your back.",
+        "exam question": "Keeps possession 4/5 times vs. active pressure."
+      }
+    },
+    {
+      "label": "Hold-up play (back to goal)",
+      "type": "skill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Securing long balls with back to goal so teammates can join.",
+        "example": "Target striker holds off a centre-back.",
+        "exam question": "Holds ball 3+ s and lays off 3/5 times."
+      }
+    },
+    {
+      "label": "Lay-off / set pass",
+      "type": "subskill",
+      "attributes": {
+        "category": "Receiving",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Playing a first-time cushioned pass back to a supporting player.",
+        "example": "Striker sets the ball for an arriving midfielder.",
+        "exam question": "8/10 lay-offs land in the runner's stride."
+      }
+    },
+    {
+      "label": "Short pass \u2013 inside of foot",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Side-foot pass with locked ankle and standing foot beside the ball.",
+        "example": "10 m pass to a teammate's feet.",
+        "exam question": "8/10 passes through a 1 m gate at 10 m."
+      }
+    },
+    {
+      "label": "Passing accuracy",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Consistently hitting a target foot.",
+        "example": "Passing to the teammate's far foot.",
+        "exam question": "8/10 to a marked foot at 15 m."
+      }
+    },
+    {
+      "label": "Pass weight",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Pace that the receiver can control and use.",
+        "example": "Softer to feet, firmer into space.",
+        "exam question": "Receiver needs no adjustment on 8/10."
+      }
+    },
+    {
+      "label": "Weak-foot passing",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Passing reliably with the weaker foot.",
+        "example": "Left-foot pass to a left-side teammate.",
+        "exam question": "6/10 weak-foot passes through gate."
+      }
+    },
+    {
+      "label": "One-touch passing",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Redirecting a moving ball first time.",
+        "example": "Quick combinations in a rondo.",
+        "exam question": "20 one-touch passes in pairs without error."
+      }
+    },
+    {
+      "label": "Wall pass (give-and-go)",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Pass, run, and receive the first-time return behind a defender.",
+        "example": "1-2 around a defender at the edge of the box.",
+        "exam question": "Completes 1-2 past a passive defender 4/5."
+      }
+    },
+    {
+      "label": "Driven pass (laces)",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Low, hard pass struck with the laces over the ball.",
+        "example": "Driving a ball into a striker's feet 30 m away.",
+        "exam question": "Ball stays below knee height to 25 m, 6/10."
+      }
+    },
+    {
+      "label": "Lofted pass",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Striking under the ball to lift it over opponents.",
+        "example": "Clipping a ball over a midfield line.",
+        "exam question": "Lands in a 5 m box at 30 m, 5/10."
+      }
+    },
+    {
+      "label": "Chip pass",
+      "type": "subskill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Stabbing under the ball for steep lift and backspin over short distances.",
+        "example": "Chipping over a defender to a runner.",
+        "exam question": "Clears a 1.5 m barrier at 10 m, 6/10."
+      }
+    },
+    {
+      "label": "Outside-of-foot pass",
+      "type": "subskill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Passing with the outside of the foot, often with curve.",
+        "example": "Trivela pass bending around a defender.",
+        "exam question": "6/10 outside-foot passes on target at 15 m."
+      }
+    },
+    {
+      "label": "Through ball",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Pass into space behind defenders for a runner.",
+        "example": "Slipping a striker in behind the back line.",
+        "exam question": "Runner reaches 4/6 balls before keeper/defender."
+      }
+    },
+    {
+      "label": "Switching play",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Long pass to move the ball quickly to the far side.",
+        "example": "Diagonal to an isolated winger.",
+        "exam question": "Reaches the far channel 5/10 in game."
+      }
+    },
+    {
+      "label": "Crossing",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Delivering the ball from wide into the box.",
+        "example": "Whipped cross between keeper and defenders.",
+        "exam question": "5/10 crosses land in the target zone."
+      }
+    },
+    {
+      "label": "Cut-back",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Pulling the ball back from the byline to a runner.",
+        "example": "Byline cut-back to the penalty spot.",
+        "exam question": "Arrives in the runner's stride 6/10."
+      }
+    },
+    {
+      "label": "Disguised / no-look pass",
+      "type": "subskill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Hiding pass intention with body shape or eyes.",
+        "example": "Looking right, passing left.",
+        "exam question": "Defender moves the wrong way 3/5 reps."
+      }
+    },
+    {
+      "label": "Line-breaking pass",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Pass that bypasses an opposition line to a player between lines.",
+        "example": "Centre-back fizzes a pass into the No. 10.",
+        "exam question": "Completes 3+ per game in match analysis."
+      }
+    },
+    {
+      "label": "Passing under pressure",
+      "type": "skill",
+      "attributes": {
+        "category": "Passing",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Keeping accuracy when tightly pressed.",
+        "example": "Escaping a press with a quick pass.",
+        "exam question": "80% pass accuracy in a tight rondo."
+      }
+    },
+    {
+      "label": "Placement shot (side-foot)",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Side-footing the ball into a corner for accuracy over power.",
+        "example": "Passing the ball into the bottom corner.",
+        "exam question": "7/10 into corner targets from 12 m."
+      }
+    },
+    {
+      "label": "Instep drive (laces)",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Powerful shot with laces, body over the ball to keep it low.",
+        "example": "Driven shot from the edge of the box.",
+        "exam question": "6/10 on target, below crossbar, from 18 m."
+      }
+    },
+    {
+      "label": "First-time finish",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Shooting without a controlling touch.",
+        "example": "Side-footing a cut-back first time.",
+        "exam question": "5/10 goals from cut-backs vs. keeper."
+      }
+    },
+    {
+      "label": "Volley",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Striking the ball before it bounces.",
+        "example": "Volleying a dropping clearance.",
+        "exam question": "5/10 volleys on target."
+      }
+    },
+    {
+      "label": "Half-volley",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Striking just as the ball rises off the ground.",
+        "example": "Half-volley from a bouncing cross.",
+        "exam question": "5/10 on target."
+      }
+    },
+    {
+      "label": "Curled finish",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Bending the ball around the keeper into the far corner.",
+        "example": "Cutting in and curling to the far post.",
+        "exam question": "5/10 far-corner curls from the box edge."
+      }
+    },
+    {
+      "label": "Chip finish",
+      "type": "subskill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Lifting the ball over an advancing keeper.",
+        "example": "Dinking over a rushing goalkeeper.",
+        "exam question": "4/10 chips score vs. advancing keeper."
+      }
+    },
+    {
+      "label": "Weak-foot finishing",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Finishing with the weaker foot.",
+        "example": "Left-foot finish when the chance falls left.",
+        "exam question": "5/10 on target, weak foot, 12 m."
+      }
+    },
+    {
+      "label": "Finishing 1v1 vs keeper",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Choosing to shoot early, round, or chip when through on goal.",
+        "example": "Through on goal from halfway.",
+        "exam question": "Scores 5/10 live breakaways."
+      }
+    },
+    {
+      "label": "Long-range shooting",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Scoring from 20 m+ with power and accuracy.",
+        "example": "Strike from 25 m into the top corner.",
+        "exam question": "4/10 on target from 25 m."
+      }
+    },
+    {
+      "label": "Attacking header",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Heading towards goal, ideally downward.",
+        "example": "Glancing header from a corner.",
+        "exam question": "5/10 headers on target from crosses."
+      }
+    },
+    {
+      "label": "Penalty kick",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Consistent routine and placement from 11 m.",
+        "example": "Picking a corner and committing.",
+        "exam question": "8/10 penalties scored vs. keeper."
+      }
+    },
+    {
+      "label": "Direct free kick",
+      "type": "skill",
+      "attributes": {
+        "category": "Shooting",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Bending or driving a dead ball over/around a wall.",
+        "example": "Curling over a 4-man wall.",
+        "exam question": "3/10 on target over a mannequin wall."
+      }
+    },
+    {
+      "label": "Heading technique",
+      "type": "skill",
+      "attributes": {
+        "category": "Heading",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Forehead contact, eyes open, neck firm. Follow your national body's youth heading guidelines (limited/no heading for young players).",
+        "example": "Heading a gently tossed ball back to a partner.",
+        "exam question": "8/10 clean forehead contacts."
+      }
+    },
+    {
+      "label": "Jumping header",
+      "type": "skill",
+      "attributes": {
+        "category": "Heading",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Timing a jump to meet the ball at the highest point.",
+        "example": "Rising to meet a goal kick.",
+        "exam question": "Meets ball at peak of jump 6/10."
+      }
+    },
+    {
+      "label": "Power & direction heading",
+      "type": "skill",
+      "attributes": {
+        "category": "Heading",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Using neck and trunk to direct the header with force.",
+        "example": "Glancing a header into the far corner.",
+        "exam question": "Heads to a chosen target 6/10."
+      }
+    },
+    {
+      "label": "Flick-on",
+      "type": "subskill",
+      "attributes": {
+        "category": "Heading",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Glancing the ball backwards to extend its path.",
+        "example": "Near-post flick-on from a corner.",
+        "exam question": "Ball continues in intended direction 5/10."
+      }
+    },
+    {
+      "label": "Defensive header",
+      "type": "skill",
+      "attributes": {
+        "category": "Heading",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Heading high, far and wide to clear danger.",
+        "example": "Centre-back clearing a cross.",
+        "exam question": "Clears 15 m+ out of the box 7/10."
+      }
+    },
+    {
+      "label": "Aerial duel",
+      "type": "skill",
+      "attributes": {
+        "category": "Heading",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Winning headers under physical contest, legally.",
+        "example": "Winning a 50-50 from a goal kick.",
+        "exam question": "Wins > 50% of contested headers in practice."
+      }
+    },
+    {
+      "label": "Defensive stance",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Side-on, knees bent, weight on balls of the feet.",
+        "example": "Standing half-turned to the attacker.",
+        "exam question": "Holds stance and moves laterally for 10 s."
+      }
+    },
+    {
+      "label": "Closing down",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Sprinting to the ball carrier then slowing to arrive balanced.",
+        "example": "Closing a full-back down and braking at 1\u20132 m.",
+        "exam question": "Arrives balanced (not lunging) 8/10."
+      }
+    },
+    {
+      "label": "Jockeying",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Backing off at arm's length, delaying the attacker.",
+        "example": "Delaying a winger until help arrives.",
+        "exam question": "Delays attacker 5 s without being beaten."
+      }
+    },
+    {
+      "label": "Showing one way",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Angling the body to force the attacker to the weaker side or touchline.",
+        "example": "Showing a winger onto their weak foot.",
+        "exam question": "Attacker goes the shown way 4/5 times."
+      }
+    },
+    {
+      "label": "Poke tackle",
+      "type": "subskill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Toe-poking the ball away when it's exposed.",
+        "example": "Nicking the ball off a loose touch.",
+        "exam question": "Wins 3/5 loose touches cleanly."
+      }
+    },
+    {
+      "label": "Block tackle",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Putting the inside of the foot through the ball with body weight.",
+        "example": "50-50 in midfield.",
+        "exam question": "Wins 3/5 block tackles legally."
+      }
+    },
+    {
+      "label": "Tackle timing",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Choosing the moment to tackle: on a heavy touch or when the ball is exposed.",
+        "example": "Waiting for the attacker's touch to go long.",
+        "exam question": "Tackle success > 60% in 1v1 drills."
+      }
+    },
+    {
+      "label": "Slide tackle",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Sliding to win or block the ball as a last resort.",
+        "example": "Recovery slide to stop a cross.",
+        "exam question": "Wins the ball without contact 4/5 on soft surface."
+      }
+    },
+    {
+      "label": "Interception",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Reading and stepping in front of a pass.",
+        "example": "Stepping in front of a striker to cut out a pass.",
+        "exam question": "Intercepts 3+ passes in a 5-min SSG."
+      }
+    },
+    {
+      "label": "Physical duel / shoulder charge",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Using legal shoulder-to-shoulder contact to win the ball.",
+        "example": "Muscling a striker off a long ball.",
+        "exam question": "Wins 50%+ of shoulder duels legally."
+      }
+    },
+    {
+      "label": "Recovery run",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Sprinting back goal-side after losing position.",
+        "example": "Full-back racing back on a counter.",
+        "exam question": "Gets goal-side within 5 s, 4/5."
+      }
+    },
+    {
+      "label": "1v1 defending",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Combining stance, showing and timing to stop an attacker.",
+        "example": "Shutting down a winger with no cover.",
+        "exam question": "Stops > 60% of live 1v1s."
+      }
+    },
+    {
+      "label": "Marking (goal-side)",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Staying between opponent and goal, seeing ball and player.",
+        "example": "Tracking a striker's run into the box.",
+        "exam question": "Stays goal-side through 5 movement reps."
+      }
+    },
+    {
+      "label": "Blocking shots & crosses",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Getting body in line to block, arms behind.",
+        "example": "Blocking a shot from the edge of the box.",
+        "exam question": "Blocks 3/5 without handball."
+      }
+    },
+    {
+      "label": "Clearances",
+      "type": "skill",
+      "attributes": {
+        "category": "Defending",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Getting the ball high, far and wide when under pressure.",
+        "example": "Volleying a loose ball into the stands.",
+        "exam question": "Clears 30 m+ out wide 7/10 under pressure."
+      }
+    },
+    {
+      "label": "GK set position",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Ready stance: feet shoulder-width, weight forward, hands ready.",
+        "example": "Setting as the striker shoots.",
+        "exam question": "Set before every shot in a 10-shot drill."
+      }
+    },
+    {
+      "label": "W / contour catch",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Catching chest-height and above with thumbs-behind-ball W shape.",
+        "example": "Catching a shot at head height.",
+        "exam question": "9/10 clean catches at medium pace."
+      }
+    },
+    {
+      "label": "Scoop catch (low balls)",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Getting body behind ground and low balls and scooping them up.",
+        "example": "Gathering a low shot to the stomach.",
+        "exam question": "10/10 low balls gathered with body behind."
+      }
+    },
+    {
+      "label": "GK footwork",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Shuffles and crossovers to stay set while moving across goal.",
+        "example": "Moving across goal as the ball is switched.",
+        "exam question": "Stays square across 5 positions."
+      }
+    },
+    {
+      "label": "Positioning & angles",
+      "type": "concept",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Positioning on the line between ball and goal centre and closing angles.",
+        "example": "Stepping out to narrow the near post.",
+        "exam question": "Correct position for 8/10 ball positions."
+      }
+    },
+    {
+      "label": "Collapse dive",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Dropping sideways onto the ball for shots close to the body.",
+        "example": "Saving a low shot just wide of the feet.",
+        "exam question": "Saves 8/10 low shots both sides."
+      }
+    },
+    {
+      "label": "Extension dive",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Pushing off the near foot to reach shots towards corners.",
+        "example": "Full-stretch save to the top corner.",
+        "exam question": "Reaches 6/10 corner shots."
+      }
+    },
+    {
+      "label": "Parrying & deflecting",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Pushing shots wide/over when they can't be held.",
+        "example": "Tipping a long shot over the bar.",
+        "exam question": "Parries land away from danger 7/10."
+      }
+    },
+    {
+      "label": "Claiming crosses & high balls",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Attacking crosses at the highest point, calling 'keeper'.",
+        "example": "Catching a corner above crowded players.",
+        "exam question": "Claims 7/10 crosses in traffic."
+      }
+    },
+    {
+      "label": "Punching",
+      "type": "subskill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Punching high, far and wide when catching is unsafe.",
+        "example": "Two-fist punch out of a crowded six-yard box.",
+        "exam question": "Punches clear the box 6/10."
+      }
+    },
+    {
+      "label": "Smothering 1v1s",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Closing down and making a big shape to stop a breakaway.",
+        "example": "Spreading to block a one-on-one.",
+        "exam question": "Stops 4/10 breakaways."
+      }
+    },
+    {
+      "label": "Throw & roll distribution",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Overarm, sidearm and bowling distribution to start attacks.",
+        "example": "Javelin throw to a winger on the halfway line.",
+        "exam question": "Lands at teammate's feet 8/10 to 30 m."
+      }
+    },
+    {
+      "label": "Goal kicks, punts & drop-kicks",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Long kicking from the ground and from hands.",
+        "example": "Drop-kick to the striker.",
+        "exam question": "Reaches target zone 6/10."
+      }
+    },
+    {
+      "label": "Playing with the feet",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Receiving back-passes and passing out under pressure.",
+        "example": "Keeper plays around a pressing striker.",
+        "exam question": "90% pass completion in build-up drill."
+      }
+    },
+    {
+      "label": "Commanding the box",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Organising defenders and dominating the area.",
+        "example": "Calling the wall and marking at corners.",
+        "exam question": "Clear, early calls every set piece."
+      }
+    },
+    {
+      "label": "Penalty saving",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Reading the taker's run-up and hips, staying big.",
+        "example": "Reading hip angle and diving early enough.",
+        "exam question": "Saves 2/10 penalties in practice."
+      }
+    },
+    {
+      "label": "Sweeper-keeper",
+      "type": "skill",
+      "attributes": {
+        "category": "Goalkeeping",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Coming off the line to clear balls played behind a high line.",
+        "example": "Rushing out to clear a through ball.",
+        "exam question": "Correct come/stay decision 8/10."
+      }
+    },
+    {
+      "label": "Scanning (checking shoulders)",
+      "type": "skill",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Looking around before receiving to build a picture of the field.",
+        "example": "Two shoulder checks before the ball arrives.",
+        "exam question": "Scans 2+ times before 8/10 receptions."
+      }
+    },
+    {
+      "label": "Judging ball flight",
+      "type": "skill",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Predicting where a high or bouncing ball will land.",
+        "example": "Getting under a lofted pass early.",
+        "exam question": "Arrives at landing spot on 8/10 throws."
+      }
+    },
+    {
+      "label": "Recognising space",
+      "type": "concept",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Seeing where gaps and free areas are on the pitch.",
+        "example": "Spotting space behind a full-back.",
+        "exam question": "Points to the biggest open space when play freezes."
+      }
+    },
+    {
+      "label": "Reading body cues",
+      "type": "skill",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Reading opponents' hips, plant foot and eyes to predict actions.",
+        "example": "Seeing the attacker's hips open before a pass.",
+        "exam question": "Predicts direction correctly 7/10 clips."
+      }
+    },
+    {
+      "label": "Reading teammates' runs",
+      "type": "skill",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Seeing when and where a teammate will run.",
+        "example": "Noticing the striker curling behind the centre-back.",
+        "exam question": "Identifies run before it starts 6/10."
+      }
+    },
+    {
+      "label": "Anticipation",
+      "type": "skill",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Moving before the ball is played based on what you read.",
+        "example": "Starting to step in before the pass leaves the foot.",
+        "exam question": "First to the second ball 6/10 in SSG."
+      }
+    },
+    {
+      "label": "Decision-making: pass, dribble or shoot",
+      "type": "skill",
+      "attributes": {
+        "category": "Awareness",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Choosing the best option at the right time.",
+        "example": "Passing instead of shooting from a tight angle.",
+        "exam question": "Coach agrees with 7/10 choices in video review."
+      }
+    },
+    {
+      "label": "Support angles",
+      "type": "principle",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Offering a passing angle off the ball carrier's line of pressure.",
+        "example": "Moving to a diagonal so the pass isn't blocked.",
+        "exam question": "Always offers a clear angle in a 3v1 rondo."
+      }
+    },
+    {
+      "label": "Creating space (check away, check back)",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Moving away from the ball to pull a marker, then returning to receive.",
+        "example": "Striker drifts off then darts short.",
+        "exam question": "Gets free from a marker 3/5 times."
+      }
+    },
+    {
+      "label": "Off-the-ball runs",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Well-timed runs into space to receive or drag defenders.",
+        "example": "Diagonal run behind the full-back.",
+        "exam question": "Makes a forward run on 4/5 transitions."
+      }
+    },
+    {
+      "label": "Timing runs to stay onside",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Development",
+        "tier": "2",
+        "description": "Bending or delaying runs to stay level until the pass.",
+        "example": "Curving along the line before bursting.",
+        "exam question": "Onside on 8/10 through-ball runs."
+      }
+    },
+    {
+      "label": "Width & depth",
+      "type": "principle",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Stretching the opponent wide and long to open space.",
+        "example": "Winger stays touchline-wide.",
+        "exam question": "Team holds width in a 6v6 without prompting."
+      }
+    },
+    {
+      "label": "Overlap & underlap",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Running around (overlap) or inside (underlap) the ball carrier.",
+        "example": "Full-back overlaps the winger.",
+        "exam question": "Times overlap to arrive as winger releases."
+      }
+    },
+    {
+      "label": "Third-man runs",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "A run timed for a pass from a player who isn't the original passer.",
+        "example": "A\u2192B lay-off, C already running onto B's pass.",
+        "exam question": "Completes a third-man pattern 3/5 live."
+      }
+    },
+    {
+      "label": "Movement in the box",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Near-post, far-post and cut-back zones; losing the marker.",
+        "example": "Darting to the near post ahead of the defender.",
+        "exam question": "Gets to a scoring zone free on 5/10 crosses."
+      }
+    },
+    {
+      "label": "Combination play",
+      "type": "skill",
+      "attributes": {
+        "category": "Tactics \u2013 individual",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Linking quick passes and runs to break defences.",
+        "example": "1-2, overlap and cross in one move.",
+        "exam question": "Unlocks a 4v3 to goal 3/5 times."
+      }
+    },
+    {
+      "label": "Positions & roles",
+      "type": "concept",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "What each position is responsible for in and out of possession.",
+        "example": "A full-back's job when the team attacks.",
+        "exam question": "Explains duties of 4 positions."
+      }
+    },
+    {
+      "label": "Formations",
+      "type": "concept",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "How players are arranged (4-3-3, 4-4-2, 3-5-2\u2026) and why.",
+        "example": "Recognising a 4-4-2 out of possession.",
+        "exam question": "Draws a formation and names its weak spaces."
+      }
+    },
+    {
+      "label": "Lines & half-spaces",
+      "type": "concept",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Seeing the opponent's lines (defence, midfield, attack) and the channels between them.",
+        "example": "Finding space between their midfield and defence.",
+        "exam question": "Identifies 'between the lines' space in video."
+      }
+    },
+    {
+      "label": "Principles of attack",
+      "type": "principle",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Penetration, support, width, mobility, improvisation.",
+        "example": "Choosing penetration first, then support.",
+        "exam question": "Names and spots all 5 in a clip."
+      }
+    },
+    {
+      "label": "Principles of defence",
+      "type": "principle",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Pressure, cover, balance, delay, compactness.",
+        "example": "First defender presses, second covers.",
+        "exam question": "Takes correct 1st/2nd/3rd defender role in 3v3."
+      }
+    },
+    {
+      "label": "Cover & balance",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Development",
+        "tier": "1",
+        "description": "Second defender covers the first; third balances the far side.",
+        "example": "CB covers behind the full-back who presses.",
+        "exam question": "Correct cover angle 8/10 in 2v2."
+      }
+    },
+    {
+      "label": "Compactness & shape",
+      "type": "principle",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Keeping short distances between and across lines.",
+        "example": "Back four and midfield 10\u201315 m apart.",
+        "exam question": "Unit stays compact while shifting across."
+      }
+    },
+    {
+      "label": "Back-line unit & offside trap",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Stepping up and dropping as one line.",
+        "example": "Back four steps up together on a back pass.",
+        "exam question": "Line stays flat on 8/10 cues."
+      }
+    },
+    {
+      "label": "Zonal vs man marking",
+      "type": "concept",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Defending spaces vs. defending specific players, and hybrids.",
+        "example": "Zonal at corners, man-marking the playmaker.",
+        "exam question": "Explains pros/cons and executes both."
+      }
+    },
+    {
+      "label": "Pressing & pressing triggers",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Coordinated pressure on cues like a back pass or poor touch.",
+        "example": "Striker curves run to cut the CB-CB pass.",
+        "exam question": "Team presses together on 4/5 triggers."
+      }
+    },
+    {
+      "label": "Low-block defending",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Sitting deep and narrow to deny space in front of goal.",
+        "example": "Protecting a lead with two banks of four.",
+        "exam question": "Concedes no clear chance in a 10-min block drill."
+      }
+    },
+    {
+      "label": "Keeping possession",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Circulating the ball patiently with good angles and movement.",
+        "example": "Rondos and positional games.",
+        "exam question": "Keeps 10+ passes in a 5v3."
+      }
+    },
+    {
+      "label": "Building from the back",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Playing out from keeper and defenders through the thirds.",
+        "example": "CBs split wide, pivot drops in.",
+        "exam question": "Progresses past first press 3/5."
+      }
+    },
+    {
+      "label": "Transitions",
+      "type": "principle",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Reacting instantly when the ball changes possession.",
+        "example": "Losing the ball \u2192 immediate reaction.",
+        "exam question": "Team reacts within 2 s on 4/5 turnovers."
+      }
+    },
+    {
+      "label": "Counter-attacking",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "1",
+        "description": "Attacking fast before the opponent re-organises.",
+        "example": "Win the ball, three passes, shot.",
+        "exam question": "Shoots within 10 s on 3/5 regains."
+      }
+    },
+    {
+      "label": "Counter-pressing",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Pressing instantly after losing the ball to win it back high.",
+        "example": "Swarming the ball within 5 s of losing it.",
+        "exam question": "Regains within 6 s on 3/5 losses."
+      }
+    },
+    {
+      "label": "Overloads & superiority",
+      "type": "principle",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Creating extra numbers or better positions in one area.",
+        "example": "Full-back inverts to make a 3v2 in midfield.",
+        "exam question": "Creates a free player in 4/5 build-ups."
+      }
+    },
+    {
+      "label": "Game management",
+      "type": "skill",
+      "attributes": {
+        "category": "Team tactics",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Adapting tempo and risk to the score and time.",
+        "example": "Slowing the game when 1-0 up late on.",
+        "exam question": "Coach-rated good decisions in final 10 min."
+      }
+    },
+    {
+      "label": "Throw-in technique",
+      "type": "skill",
+      "attributes": {
+        "category": "Set pieces",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Legal throw: both feet down, both hands, from behind the head.",
+        "example": "Quick throw to a teammate's feet.",
+        "exam question": "10/10 legal throws."
+      }
+    },
+    {
+      "label": "Corner delivery",
+      "type": "skill",
+      "attributes": {
+        "category": "Set pieces",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Inswinging/outswinging corners into target zones.",
+        "example": "Inswinger to the near post.",
+        "exam question": "5/10 corners into a chosen zone."
+      }
+    },
+    {
+      "label": "Attacking corners",
+      "type": "skill",
+      "attributes": {
+        "category": "Set pieces",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Runs, screens and timing to score from corners.",
+        "example": "Near-post run to flick on.",
+        "exam question": "Team scores/creates on 2/10 rehearsed corners."
+      }
+    },
+    {
+      "label": "Defending corners",
+      "type": "skill",
+      "attributes": {
+        "category": "Set pieces",
+        "paper": "Advanced",
+        "tier": "2",
+        "description": "Zonal and man assignments for defending corners.",
+        "example": "Zonal line at the 6-yard box plus markers.",
+        "exam question": "Clears 8/10 practice corners."
+      }
+    },
+    {
+      "label": "Free-kick routines",
+      "type": "skill",
+      "attributes": {
+        "category": "Set pieces",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Rehearsed indirect and direct free-kick patterns.",
+        "example": "Dummy run then square pass for a shot.",
+        "exam question": "Executes 2 rehearsed routines correctly."
+      }
+    },
+    {
+      "label": "Defending free kicks (the wall)",
+      "type": "skill",
+      "attributes": {
+        "category": "Set pieces",
+        "paper": "Development",
+        "tier": "-",
+        "description": "Keeper sets the wall; players hold line and jump together.",
+        "example": "Keeper lines the wall over the near post.",
+        "exam question": "Wall set in < 10 s with correct numbers."
+      }
+    },
+    {
+      "label": "Communication",
+      "type": "skill",
+      "attributes": {
+        "category": "Mental",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Short, clear, early calls: 'man on', 'time', 'keeper'.",
+        "example": "Calling 'turn!' to a teammate with time.",
+        "exam question": "Gives 1+ useful call per minute in SSG."
+      }
+    },
+    {
+      "label": "Concentration",
+      "type": "skill",
+      "attributes": {
+        "category": "Mental",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Staying switched on through stoppages and long spells.",
+        "example": "Tracking a runner after 80 minutes.",
+        "exam question": "No switch-off goals in 3 matches."
+      }
+    },
+    {
+      "label": "Composure under pressure",
+      "type": "skill",
+      "attributes": {
+        "category": "Mental",
+        "paper": "Foundation",
+        "tier": "1",
+        "description": "Staying calm and executing when the stakes are high.",
+        "example": "Passing calmly while being pressed late on.",
+        "exam question": "Technique holds up in pressure drills."
+      }
+    },
+    {
+      "label": "Resilience after mistakes",
+      "type": "skill",
+      "attributes": {
+        "category": "Mental",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Recovering quickly from errors.",
+        "example": "Asking for the ball again after giving it away.",
+        "exam question": "Next action after an error is positive."
+      }
+    },
+    {
+      "label": "Courage in challenges",
+      "type": "skill",
+      "attributes": {
+        "category": "Mental",
+        "paper": "Foundation",
+        "tier": "2",
+        "description": "Willingness to block, head and go into duels safely.",
+        "example": "Throwing the body in front of a shot.",
+        "exam question": "Commits to 50-50s in practice."
+      }
+    },
+    {
+      "label": "Leadership & organising",
+      "type": "skill",
+      "attributes": {
+        "category": "Mental",
+        "paper": "Advanced",
+        "tier": "-",
+        "description": "Organising teammates and setting standards.",
+        "example": "Captain reorganising the shape after a sub.",
+        "exam question": "Teammates follow their calls."
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "Basic laws of the game",
+      "to": "Fouls & fair challenges",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Basic laws of the game",
+      "to": "Offside law",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Foot-eye coordination",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running technique",
+      "to": "Acceleration",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Agility & change of direction",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running technique",
+      "to": "Agility & change of direction",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Jumping & landing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running technique",
+      "to": "Aerobic endurance",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Acceleration",
+      "to": "Repeated sprint ability",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Aerobic endurance",
+      "to": "Repeated sprint ability",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot-eye coordination",
+      "to": "Foot surfaces",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Toe taps & sole rolls",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Toe taps & sole rolls",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Toe taps & sole rolls",
+      "to": "Inside\u2013outside touches",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Toe taps & sole rolls",
+      "to": "Pull-back (drag-back)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Juggling \u2013 feet",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot-eye coordination",
+      "to": "Juggling \u2013 feet",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Juggling \u2013 feet",
+      "to": "Juggling \u2013 thigh & head",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Two-footedness",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside\u2013outside touches",
+      "to": "Inside hook turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Agility & change of direction",
+      "to": "Inside hook turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside\u2013outside touches",
+      "to": "Outside hook turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Agility & change of direction",
+      "to": "Outside hook turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside hook turn",
+      "to": "Cruyff turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Pull-back (drag-back)",
+      "to": "Cruyff turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Outside hook turn",
+      "to": "Step-over turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Toe taps & sole rolls",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside\u2013outside touches",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running technique",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Close-control dribbling",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Acceleration",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Close-control dribbling",
+      "to": "Dribbling with head up",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Dribbling with head up",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Change of pace",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Close-control dribbling",
+      "to": "Change of direction with ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Agility & change of direction",
+      "to": "Change of direction with ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside hook turn",
+      "to": "Change of direction with ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Change of direction with ball",
+      "to": "Body feint / shoulder drop",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Body feint / shoulder drop",
+      "to": "Step-over (dribbling move)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Step-over turn",
+      "to": "Step-over (dribbling move)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Step-over (dribbling move)",
+      "to": "Scissors",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Body feint / shoulder drop",
+      "to": "Elastico (flip-flap)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside\u2013outside touches",
+      "to": "Elastico (flip-flap)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Body feint / shoulder drop",
+      "to": "La croqueta",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Two-footedness",
+      "to": "La croqueta",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Body feint / shoulder drop",
+      "to": "Beating a defender 1v1",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Change of pace",
+      "to": "Beating a defender 1v1",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Close-control dribbling",
+      "to": "Shielding the ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Core & body strength",
+      "to": "Shielding the ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Shielding the ball",
+      "to": "Dribbling out of pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside hook turn",
+      "to": "Dribbling out of pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Outside hook turn",
+      "to": "Dribbling out of pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Dribbling with head up",
+      "to": "Dribbling out of pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Carrying through lines",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Dribbling with head up",
+      "to": "Carrying through lines",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lines & half-spaces",
+      "to": "Carrying through lines",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Receiving with inside of foot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Receiving with inside of foot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Toe taps & sole rolls",
+      "to": "Receiving with the sole",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Receiving with inside of foot",
+      "to": "Cushioned touch",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Cushioned touch",
+      "to": "Directional first touch",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Close-control dribbling",
+      "to": "Directional first touch",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Directional first touch",
+      "to": "Receiving on the half-turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Receiving on the half-turn",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Juggling \u2013 thigh & head",
+      "to": "Thigh control",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Cushioned touch",
+      "to": "Thigh control",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Thigh control",
+      "to": "Chest control",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Chest control",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Juggling \u2013 feet",
+      "to": "Instep control of dropping ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Cushioned touch",
+      "to": "Instep control of dropping ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Instep control of dropping ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Receiving on the half-turn",
+      "to": "Receiving under pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Shielding the ball",
+      "to": "Receiving under pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Receiving under pressure",
+      "to": "Hold-up play (back to goal)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Chest control",
+      "to": "Hold-up play (back to goal)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Cushioned touch",
+      "to": "Lay-off / set pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Lay-off / set pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Short pass \u2013 inside of foot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Short pass \u2013 inside of foot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Passing accuracy",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Passing accuracy",
+      "to": "Pass weight",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Weak-foot passing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Two-footedness",
+      "to": "Weak-foot passing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Pass weight",
+      "to": "One-touch passing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Cushioned touch",
+      "to": "One-touch passing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "One-touch passing",
+      "to": "Wall pass (give-and-go)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Creating space (check away, check back)",
+      "to": "Wall pass (give-and-go)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Passing accuracy",
+      "to": "Driven pass (laces)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Driven pass (laces)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Passing accuracy",
+      "to": "Lofted pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot surfaces",
+      "to": "Lofted pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lofted pass",
+      "to": "Chip pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Outside-of-foot pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Inside\u2013outside touches",
+      "to": "Outside-of-foot pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Pass weight",
+      "to": "Through ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Reading teammates' runs",
+      "to": "Through ball",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lofted pass",
+      "to": "Switching play",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Switching play",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Driven pass (laces)",
+      "to": "Crossing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lofted pass",
+      "to": "Crossing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Crossing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Cut-back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Cut-back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Cut-back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Pass weight",
+      "to": "Disguised / no-look pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Body feint / shoulder drop",
+      "to": "Disguised / no-look pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Driven pass (laces)",
+      "to": "Line-breaking pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Through ball",
+      "to": "Line-breaking pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lines & half-spaces",
+      "to": "Line-breaking pass",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "One-touch passing",
+      "to": "Passing under pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Receiving on the half-turn",
+      "to": "Passing under pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Passing accuracy",
+      "to": "Placement shot (side-foot)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Driven pass (laces)",
+      "to": "Instep drive (laces)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Instep drive (laces)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "First-time finish",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "One-touch passing",
+      "to": "First-time finish",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Volley",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep control of dropping ball",
+      "to": "Volley",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Half-volley",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Half-volley",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "Curled finish",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Curled finish",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Chip pass",
+      "to": "Chip finish",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "Chip finish",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "Weak-foot finishing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Two-footedness",
+      "to": "Weak-foot finishing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "Finishing 1v1 vs keeper",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Finishing 1v1 vs keeper",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Decision-making: pass, dribble or shoot",
+      "to": "Finishing 1v1 vs keeper",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Long-range shooting",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Curled finish",
+      "to": "Long-range shooting",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Power & direction heading",
+      "to": "Attacking header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jumping header",
+      "to": "Attacking header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Attacking header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "Penalty kick",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Penalty kick",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Composure under pressure",
+      "to": "Penalty kick",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Curled finish",
+      "to": "Direct free kick",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Long-range shooting",
+      "to": "Direct free kick",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Heading technique",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Heading technique",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Heading technique",
+      "to": "Jumping header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jumping & landing",
+      "to": "Jumping header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Heading technique",
+      "to": "Power & direction heading",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Heading technique",
+      "to": "Flick-on",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Flick-on",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jumping header",
+      "to": "Defensive header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Power & direction heading",
+      "to": "Defensive header",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jumping header",
+      "to": "Aerial duel",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Core & body strength",
+      "to": "Aerial duel",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Fouls & fair challenges",
+      "to": "Aerial duel",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "Defensive stance",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Agility & change of direction",
+      "to": "Defensive stance",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive stance",
+      "to": "Closing down",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Acceleration",
+      "to": "Closing down",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive stance",
+      "to": "Jockeying",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jockeying",
+      "to": "Showing one way",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Closing down",
+      "to": "Showing one way",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jockeying",
+      "to": "Poke tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive stance",
+      "to": "Block tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Core & body strength",
+      "to": "Block tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Fouls & fair challenges",
+      "to": "Block tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jockeying",
+      "to": "Tackle timing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Reading body cues",
+      "to": "Tackle timing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Block tackle",
+      "to": "Slide tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Tackle timing",
+      "to": "Slide tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Fouls & fair challenges",
+      "to": "Slide tackle",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Anticipation",
+      "to": "Interception",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Acceleration",
+      "to": "Interception",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Core & body strength",
+      "to": "Physical duel / shoulder charge",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive stance",
+      "to": "Physical duel / shoulder charge",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Fouls & fair challenges",
+      "to": "Physical duel / shoulder charge",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Repeated sprint ability",
+      "to": "Recovery run",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Recovery run",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Showing one way",
+      "to": "1v1 defending",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Tackle timing",
+      "to": "1v1 defending",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Poke tackle",
+      "to": "1v1 defending",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive stance",
+      "to": "Marking (goal-side)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Marking (goal-side)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive stance",
+      "to": "Blocking shots & crosses",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Tackle timing",
+      "to": "Blocking shots & crosses",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Courage in challenges",
+      "to": "Blocking shots & crosses",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Clearances",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive header",
+      "to": "Clearances",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Decision-making: pass, dribble or shoot",
+      "to": "Clearances",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Balance & body control",
+      "to": "GK set position",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "GK set position",
+      "to": "W / contour catch",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot-eye coordination",
+      "to": "W / contour catch",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "GK set position",
+      "to": "Scoop catch (low balls)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "GK set position",
+      "to": "GK footwork",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Agility & change of direction",
+      "to": "GK footwork",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "GK footwork",
+      "to": "Positioning & angles",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "W / contour catch",
+      "to": "Collapse dive",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scoop catch (low balls)",
+      "to": "Collapse dive",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Collapse dive",
+      "to": "Extension dive",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jumping & landing",
+      "to": "Extension dive",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Extension dive",
+      "to": "Parrying & deflecting",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "W / contour catch",
+      "to": "Claiming crosses & high balls",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jumping & landing",
+      "to": "Claiming crosses & high balls",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Claiming crosses & high balls",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Claiming crosses & high balls",
+      "to": "Punching",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Positioning & angles",
+      "to": "Smothering 1v1s",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Collapse dive",
+      "to": "Smothering 1v1s",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Courage in challenges",
+      "to": "Smothering 1v1s",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "W / contour catch",
+      "to": "Throw & roll distribution",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lofted pass",
+      "to": "Goal kicks, punts & drop-kicks",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Instep drive (laces)",
+      "to": "Goal kicks, punts & drop-kicks",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Playing with the feet",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Directional first touch",
+      "to": "Playing with the feet",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Playing with the feet",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Claiming crosses & high balls",
+      "to": "Commanding the box",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Communication",
+      "to": "Commanding the box",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Extension dive",
+      "to": "Penalty saving",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Reading body cues",
+      "to": "Penalty saving",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Playing with the feet",
+      "to": "Sweeper-keeper",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Positioning & angles",
+      "to": "Sweeper-keeper",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Anticipation",
+      "to": "Sweeper-keeper",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot-eye coordination",
+      "to": "Judging ball flight",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Recognising space",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Reading body cues",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Reading teammates' runs",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Recognising space",
+      "to": "Reading teammates' runs",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Reading body cues",
+      "to": "Anticipation",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Anticipation",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Scanning (checking shoulders)",
+      "to": "Decision-making: pass, dribble or shoot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Recognising space",
+      "to": "Decision-making: pass, dribble or shoot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Passing accuracy",
+      "to": "Decision-making: pass, dribble or shoot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Close-control dribbling",
+      "to": "Decision-making: pass, dribble or shoot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Placement shot (side-foot)",
+      "to": "Decision-making: pass, dribble or shoot",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Recognising space",
+      "to": "Support angles",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Short pass \u2013 inside of foot",
+      "to": "Support angles",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Recognising space",
+      "to": "Creating space (check away, check back)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Agility & change of direction",
+      "to": "Creating space (check away, check back)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Creating space (check away, check back)",
+      "to": "Off-the-ball runs",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Reading body cues",
+      "to": "Off-the-ball runs",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Timing runs to stay onside",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Offside law",
+      "to": "Timing runs to stay onside",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Support angles",
+      "to": "Width & depth",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Overlap & underlap",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Width & depth",
+      "to": "Overlap & underlap",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Third-man runs",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Wall pass (give-and-go)",
+      "to": "Third-man runs",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Movement in the box",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Judging ball flight",
+      "to": "Movement in the box",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Wall pass (give-and-go)",
+      "to": "Combination play",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Overlap & underlap",
+      "to": "Combination play",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Third-man runs",
+      "to": "Combination play",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Basic laws of the game",
+      "to": "Positions & roles",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Positions & roles",
+      "to": "Formations",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Width & depth",
+      "to": "Formations",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Formations",
+      "to": "Lines & half-spaces",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Recognising space",
+      "to": "Lines & half-spaces",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Width & depth",
+      "to": "Principles of attack",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Support angles",
+      "to": "Principles of attack",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Principles of attack",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Jockeying",
+      "to": "Principles of defence",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Marking (goal-side)",
+      "to": "Principles of defence",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Principles of defence",
+      "to": "Cover & balance",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Cover & balance",
+      "to": "Compactness & shape",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Formations",
+      "to": "Compactness & shape",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Compactness & shape",
+      "to": "Back-line unit & offside trap",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Offside law",
+      "to": "Back-line unit & offside trap",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Communication",
+      "to": "Back-line unit & offside trap",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Compactness & shape",
+      "to": "Zonal vs man marking",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Marking (goal-side)",
+      "to": "Zonal vs man marking",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Compactness & shape",
+      "to": "Pressing & pressing triggers",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Closing down",
+      "to": "Pressing & pressing triggers",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Reading body cues",
+      "to": "Pressing & pressing triggers",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Repeated sprint ability",
+      "to": "Pressing & pressing triggers",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Compactness & shape",
+      "to": "Low-block defending",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Blocking shots & crosses",
+      "to": "Low-block defending",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Support angles",
+      "to": "Keeping possession",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "One-touch passing",
+      "to": "Keeping possession",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Receiving on the half-turn",
+      "to": "Keeping possession",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Keeping possession",
+      "to": "Building from the back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Formations",
+      "to": "Building from the back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Passing under pressure",
+      "to": "Building from the back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Playing with the feet",
+      "to": "Building from the back",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Principles of attack",
+      "to": "Transitions",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Principles of defence",
+      "to": "Transitions",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Transitions",
+      "to": "Counter-attacking",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Counter-attacking",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Through ball",
+      "to": "Counter-attacking",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Counter-attacking",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Transitions",
+      "to": "Counter-pressing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Pressing & pressing triggers",
+      "to": "Counter-pressing",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Keeping possession",
+      "to": "Overloads & superiority",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Third-man runs",
+      "to": "Overloads & superiority",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Lines & half-spaces",
+      "to": "Overloads & superiority",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Transitions",
+      "to": "Game management",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Low-block defending",
+      "to": "Game management",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Keeping possession",
+      "to": "Game management",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Composure under pressure",
+      "to": "Game management",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Basic laws of the game",
+      "to": "Throw-in technique",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Foot-eye coordination",
+      "to": "Throw-in technique",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Crossing",
+      "to": "Corner delivery",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Movement in the box",
+      "to": "Attacking corners",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Attacking header",
+      "to": "Attacking corners",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Corner delivery",
+      "to": "Attacking corners",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Zonal vs man marking",
+      "to": "Defending corners",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Defensive header",
+      "to": "Defending corners",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Commanding the box",
+      "to": "Defending corners",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Pass weight",
+      "to": "Free-kick routines",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Free-kick routines",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Positioning & angles",
+      "to": "Defending free kicks (the wall)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Communication",
+      "to": "Defending free kicks (the wall)",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Concentration",
+      "to": "Composure under pressure",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Communication",
+      "to": "Leadership & organising",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Composure under pressure",
+      "to": "Leadership & organising",
+      "direction": "directed",
+      "type": "prerequisite"
+    },
+    {
+      "from": "Formations",
+      "to": "Leadership & organising",
+      "direction": "directed",
+      "type": "prerequisite"
+    }
+  ]
+}
