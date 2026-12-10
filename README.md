@@ -34,6 +34,8 @@ A holistic map of what young football players learn, and when, from first kicks 
 
 ## The Kickwise game (Play tab)
 
+**Coins and the Locker.** Coins are worked out from progress: every sticker tier, training day, game star and tour stamp adds to them. In **Me → Locker** a player spends them on shirts, boots, extras (headbands, sweatbands, keeper gloves, captain's armband) and goal celebrations, and picks their own look. The drawn footballer wears it all, and the game uses the player's shirt colours and celebration. Rare items also need a level, a streak or a gold or shiny sticker.
+
 A top-down football game where one engine runs every mode. Your **defence** (keeper, blockers, pressers, walls) is your base: other players attack it while you're offline. Your **squad** (Striker, Winger who can curve, Playmaker who can chip) unlocks from real skill stickers, so practice in the real world powers the game.
 
 | Mode | How it works |
@@ -44,11 +46,13 @@ A top-down football game where one engine runs every mode. Your **defence** (kee
 | Team Match | Prep phase: collect member defences into a **team pack** and swap packs with the rival captain. Battle phase: attack rival bases, up to 2 attacks each, and pool the stars. Result codes from both teams are checked by replay. |
 | Team Quest | A weekly castle with three parts. Everyone's goals are pooled, with 3 attacks per player per week; teammates' quest codes are checked by replay. |
 | Events | Fortnightly rule modifiers, such as Curve Cup, Mini Goals, Windy Day, Feet on the floor and Strikers only, applied to the league and an event challenge. |
+| World Tour | Travel from the local park to Rio, Amsterdam, Barcelona, Munich, Tokyo, Buenos Aires and London. Each place has its own pitch (sand, street concrete, rain) and rule twist, three local matches, and a real skill from that country's football style. Tickets need stickers and coins; winning all three matches earns a passport stamp and a souvenir kit. |
 
 **How it's built** (hub and spoke):
 - `game/engine.js` is the core simulation. It's deterministic (fixed time step, seeded random numbers, integer inputs), so any attack can be replayed from its inputs. It knows nothing about modes.
 - `game/rulesets.js` holds every mode, event and campaign level as a data layer merged onto `BASE` with `KWEngine.resolve(BASE, mode, event, level)`. To add a mode or event, add an entry here; the engine doesn't change.
 - `game/play.js` is the Play tab: the hub, the canvas game, the defence builder and one screen per mode.
+- `game/career.js` holds coins, the Locker items, the drawn footballer and the World Tour screens.
 - `node game/test.js` checks that runs are deterministic, that replays reject inflated scores, that every event changes the rules, that defences are validated, and that every campaign level can be beaten.
 
 Multiplayer uses share codes, with no accounts or server. Live duels are pass-and-play for now. Because the engine only needs the inputs, a server can sync duels, leagues and wars later without changing it.

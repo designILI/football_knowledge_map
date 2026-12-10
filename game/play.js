@@ -34,10 +34,10 @@ function checkResult(o, def) {
 
 /* ---------- drawing ---------- */
 function sizeCanvas(cv) { const w = cv.parentElement.clientWidth, h = Math.round(w * VH / VW), d = devicePixelRatio || 1; cv.width = w * d; cv.height = h * d; cv.style.height = h + 'px'; const c = cv.getContext('2d'); c.setTransform(d * w / VW, 0, 0, d * w / VW, -VX0 * d * w / VW, 0); return c; }
-function drawPitch(c, rs) {
-  const W = rs.pitch.w, gw = rs.goal.w, cx = W / 2;
-  for (let i = 0; i < 9; i++) { c.fillStyle = i % 2 ? '#1f7a3c' : '#1b6e35'; c.fillRect(0, i * 4, W, 4); }
-  c.strokeStyle = '#ffffffcc'; c.lineWidth = 0.18;
+function drawPitch(c, rs, look) {
+  const W = rs.pitch.w, gw = rs.goal.w, cx = W / 2, L = look || { g1: '#1f7a3c', g2: '#1b6e35', line: '#ffffffcc' };
+  for (let i = 0; i < 9; i++) { c.fillStyle = i % 2 ? L.g1 : L.g2; c.fillRect(0, i * 4, W, 4); }
+  c.strokeStyle = L.line; c.fillStyle = L.line; c.lineWidth = 0.18;
   c.strokeRect(cx - 20.16, 0, 40.32, 16.5); c.strokeRect(cx - 9.16, 0, 18.32, 5.5);
   c.beginPath(); c.arc(cx, 11, 0.2, 0, 7); c.fill();
   c.beginPath(); c.moveTo(0, 0.05); c.lineTo(W, 0.05); c.stroke();
@@ -48,22 +48,27 @@ function drawPitch(c, rs) {
 }
 function dot(c, x, y, r, fill, ring) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = fill; c.fill(); if (ring) { c.lineWidth = 0.2; c.strokeStyle = ring; c.stroke(); } }
 function label(c, x, y, t, col) { c.fillStyle = col || '#fff'; c.font = '800 1.25px Barlow, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, x, y + 0.05); }
+/* defenders are red unless the player's own shirt is red or orange: then they switch to indigo */
+let DEFC = ['#e23b3b', '#b52323'];
+function defColsFor(hex) { const n = parseInt(String(hex).slice(1), 16), r = n >> 16 & 255, g = n >> 8 & 255, b = n & 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+  if (mx - mn < 60) return ['#e23b3b', '#b52323']; let h = mx === r ? ((g - b) / (mx - mn)) * 60 : mx === g ? (2 + (b - r) / (mx - mn)) * 60 : (4 + (r - g) / (mx - mn)) * 60; if (h < 0) h += 360;
+  return h < 45 || h > 320 ? ['#4b4fc9', '#33369a'] : ['#e23b3b', '#b52323']; }
 function drawDefence(c, rs, d, presses) {
   let pi = 0;
   d.pieces.forEach(p => {
     const t = rs.def[p.t];
-    if (p.t === 'wall') for (let k = 0; k < t.n; k++) dot(c, p.x + (k - (t.n - 1) / 2) * t.gap, p.y, t.r, '#e23b3b', '#fff');
-    else if (p.t === 'press') { const q = presses && presses[pi++]; dot(c, q ? q[0] : p.x, q ? q[1] : p.y, t.r, '#e23b3b', '#ffe14d'); label(c, q ? q[0] : p.x, q ? q[1] : p.y, '!', '#ffe14d'); }
-    else dot(c, p.x, p.y, t.r, '#b52323', '#fff');
+    if (p.t === 'wall') for (let k = 0; k < t.n; k++) dot(c, p.x + (k - (t.n - 1) / 2) * t.gap, p.y, t.r, DEFC[0], '#fff');
+    else if (p.t === 'press') { const q = presses && presses[pi++]; dot(c, q ? q[0] : p.x, q ? q[1] : p.y, t.r, DEFC[0], '#ffe14d'); label(c, q ? q[0] : p.x, q ? q[1] : p.y, '!', '#ffe14d'); }
+    else dot(c, p.x, p.y, t.r, DEFC[1], '#fff');
   });
 }
 function drawKeeper(c, x, y, style) { dot(c, x, y, 0.95, style === 'sweeper' ? '#ff9f1c' : '#ffe14d', '#122018'); label(c, x, y, 'GK', '#122018'); }
-function drawAttackers(c, at, kit, carrier) { at.att.forEach((a, i) => { dot(c, a.x, a.y, 1.05, kit, i === carrier ? '#ffe14d' : '#ffffffaa'); label(c, a.x, a.y, at.units[i].name[0]); }); }
+function drawAttackers(c, at, kit, carrier, kit2, txt) { at.att.forEach((a, i) => { dot(c, a.x, a.y, 1.05, kit, i === carrier ? '#ffe14d' : (kit2 || '#ffffffaa')); label(c, a.x, a.y, at.units[i].name[0], txt); }); }
 function drawBall(c, x, y, h) { const s = 1 + h * 0.15; if (h > 0) dot(c, x + h * 0.3, y + h * 0.3, 0.3, '#0005'); dot(c, x, y - h * 0.5, 0.5 * s, '#fff', '#122018'); }
 
 /* ---------- the game screen (shared by every mode) ---------- */
 function playGame(o) {
-  const p = P(), kit = KITS[p.kit][1], at = new E.Attack(o.rs, o.defence, o.squad, o.seed);
+  const p = P(), sh = shirtOf(p, CK(p).wear.shirt), kit = sh.c1, kit2 = sh.c2, txt = ['#fff', '#f4f4f4', '#ffd400', '#ffc93c', '#7cc4f2'].includes(sh.c1) ? '#221d42' : '#fff', look = o.look || lookOf(p), cel = (IT[CK(p).wear.cel] || IT.c_fist).t, _d = (DEFC = defColsFor(kit)), at = new E.Attack(o.rs, o.defence, o.squad, o.seed);
   let spin = 0, chip = 0, busy = false, drag = null, msg = '';
   full(`<div class="in" style="max-width:640px;gap:10px">
    <div class="row" style="align-items:flex-start"><div><h1 style="font-size:30px">${esc(o.title)}</h1><p class="small" style="margin:2px 0 0">${esc(o.sub || '')}</p></div><button class="btn sec" id="gq" style="flex:none;width:auto;min-height:40px;padding:8px 14px">Quit</button></div>
@@ -80,8 +85,8 @@ function playGame(o) {
     document.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { spin = +b.dataset.sp; ctl(); });
     const ch = document.getElementById('chip'); if (ch) ch.onclick = () => { chip = chip ? 0 : 1; ctl(); }; };
   const draw = (f) => {
-    const st = at.state; drawPitch(c, o.rs); drawDefence(c, o.rs, o.defence, f ? f[5] : st.bodies.filter(b => b.t === 'press').map(b => [b.x, b.y]));
-    drawKeeper(c, f ? f[3] : st.keeper.x, f ? f[4] : st.keeper.y, o.defence.keeper); drawAttackers(c, at, kit, st.carrier);
+    const st = at.state; drawPitch(c, o.rs, look); drawDefence(c, o.rs, o.defence, f ? f[5] : st.bodies.filter(b => b.t === 'press').map(b => [b.x, b.y]));
+    drawKeeper(c, f ? f[3] : st.keeper.x, f ? f[4] : st.keeper.y, o.defence.keeper); drawAttackers(c, at, kit, st.carrier, kit2, txt);
     const bx = f ? f[0] : st.ball.x, by = f ? f[1] : st.ball.y; drawBall(c, bx, by, f ? f[2] : 0);
     if (drag && drag.p > 0.04) { const L = 4 + drag.p * 14; c.setLineDash([0.5, 0.5]); c.strokeStyle = drag.p > 0.85 ? '#ff6a1f' : '#ffe14d'; c.lineWidth = 0.25; c.beginPath(); c.moveTo(bx, by); c.lineTo(bx + drag.ux * L, by + drag.uy * L); c.stroke(); c.setLineDash([]); dot(c, bx + drag.ux * L, by + drag.uy * L, 0.3, c.strokeStyle); }
   };
@@ -96,7 +101,7 @@ function playGame(o) {
   function kick(inp) {
     busy = true; const r = at.kick(inp); let i = 0; const t0 = performance.now(), fr = r.frames;
     const anim = now => { i = Math.min(fr.length - 1, Math.floor((now - t0) / 33)); draw(fr[i]); if (i < fr.length - 1) requestAnimationFrame(anim); else end(); };
-    const end = () => { say(OUT[r.outcome] || r.outcome, r.outcome === 'goal' ? 1300 : 1000); if (r.outcome === 'goal') confetti();
+    const end = () => { say(r.outcome === 'goal' ? 'GOAL! ' + cel : OUT[r.outcome] || r.outcome, r.outcome === 'goal' ? 1300 : 1000); if (r.outcome === 'goal') confetti();
       setTimeout(() => { busy = false; chip = 0; spin = 0; hud(); ctl(); draw(); if (at.done) finish(); }, r.outcome === 'goal' ? 1300 : 1000); };
     requestAnimationFrame(anim);
   }
@@ -107,29 +112,30 @@ function playGame(o) {
 }
 function resultScreen(title, res, lines, buttons) {
   full(`<div class="in cel">${starsH(res.stars)}<h1>${esc(title)}</h1>
-   <p>${res.goals} goal${res.goals === 1 ? '' : 's'} · ${res.score} points</p>${lines || ''}<div class="stack">${buttons}</div></div>`);
+   <p>${res.goals} goal${res.goals === 1 ? '' : 's'} · ${res.score} points</p>${lines || ''}${(cg => cg ? `<div class="xp">+${cg} coins</div>` : '')(coinGain(P()))}<div class="stack">${buttons}</div></div>`);
   if (res.stars) confetti();
 }
 
 /* ---------- hub ---------- */
 function vPlay(p) {
   const g = G(p), lg = league(g.tr), ev = curEvent();
-  if (playView !== 'hub' && SPOKES[playView]) return SPOKES[playView](p, g);
+  if (playView !== 'hub') { const [v, a] = playView.split('.'); if (v === 'tour' && a) return vPlace(p, g, a); if (SPOKES[v]) return SPOKES[v](p, g); }
   const campStars = Object.values(g.camp).reduce((a, x) => a + x.st, 0);
   const sq = squadFor(p);
-  const MC = { campaign: 'var(--sky)', league: 'var(--tang)', duel: 'var(--berry)', war: 'var(--grass)', raid: 'var(--mint)' };
-  const mode = (k, extra) => { const m = RL.MODES[k]; return `<button class="mode" data-pv="${k}" style="--mc:${MC[k]}">${ic(m.icon)}<b>${esc(m.name)}</b><small>${esc(extra || m.blurb)}</small></button>`; };
+  const MC = { campaign: 'var(--sky)', tour: 'var(--sun)', league: 'var(--tang)', duel: 'var(--berry)', war: 'var(--grass)', raid: 'var(--mint)' };
+  const mode = (k, extra) => { const m = RL.MODES[k]; return `<button class="mode ${k === 'tour' ? 'dark' : ''}" data-pv="${k}" style="--mc:${MC[k]}">${ic(m.icon)}<b>${esc(m.name)}</b><small>${esc(extra || m.blurb)}</small></button>`; };
   $('#view').innerHTML = `<div class="stack">
-   <div class="pagehd"><h1>Play</h1><span class="count" style="color:${lg[2]}">${ic('trophy')} ${g.tr}</span></div>
-   <p class="lede">${esc(lg[1])}. Win real skill stickers to make your squad stronger.</p>
+   <div class="pagehd"><h1>Play</h1><span class="count"><span style="color:${lg[2]}">${ic('trophy')} ${g.tr}</span> ${coinH(coins(p))}</span></div>
+   <p class="lede">${esc(lg[1])} · playing in ${esc(placeOf(CK(p).at).name)}. Win real skill stickers to make your squad stronger.</p>
    <section class="card chal dark" style="--c:var(--sun)">${ic(ev.icon, 'big')}<h2>${esc(ev.name)}</h2><div class="meta"><span>Event</span>${ev.to ? '<span>Until ' + ev.to.slice(5).replace('-', '/') + '</span>' : ''}</div><p>${esc(ev.blurb)}${g.ev[ev.id] ? ' Your best: ' + g.ev[ev.id].sc + ' points.' : ''}</p><button class="btn" data-pv="event">Play the event</button></section>
    <div class="modes">
    ${mode('campaign', `${campStars} of ${RL.LEVELS.length * 3} stars. Solo levels that teach every trick.`)}
+   ${mode('tour', `${stamps(p).length} of ${RL.PLACES.length} stamps. Travel to football countries and win their kits.`)}
    ${mode('league')}
    ${mode('duel', 'Pass the phone. Same defence, most stars wins.')}
    ${mode('war')}
+   ${mode('raid')}
    </div>
-   ${mode('raid').replace('class="mode"', 'class="mode" style="--mc:var(--mint);min-height:0"')}
    <section class="card"><div class="row"><h2 class="sec" style="flex:none;margin:0">Your squad</h2><button class="btn ghost" data-pv="defence" style="flex:none;width:auto">${ic('wall')} My defence</button></div>
     <div class="stack" style="margin-top:10px">${['striker', 'winger', 'playmaker'].map(u => { const t = RL.BASE.unitTypes[u], on = unlocked(p, u);
       return `<div class="row" style="gap:12px"><span class="av" style="--kit:${on ? KITS[p.kit][1] : '#888'};flex:none">${t.name[0]}</span><div style="flex:1"><b>${t.name}</b>${t.ab.length ? ` · can ${t.ab.join(', ')}` : ' · full power'}<div class="mute small">${on ? 'In your squad' : 'Locked: ' + esc(RL.UNLOCKS[u].how)}</div></div></div>`; }).join('')}</div>
@@ -217,7 +223,7 @@ const SPOKES = {
       document.getElementById('derr').textContent = v.ok ? '' : v.err[0];
       document.querySelectorAll('[data-tool]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tool === tool));
       const kb = document.querySelector('[data-kp]'); kb.textContent = (d.keeper === 'sweeper' ? 'Sweeper keeper · 2' : 'Line keeper · 0'); kb.setAttribute('aria-pressed', d.keeper === 'sweeper');
-      drawPitch(c, rs); drawDefence(c, rs, d); drawKeeper(c, rs.pitch.w / 2, 0.6, d.keeper);
+      DEFC = ['#e23b3b', '#b52323']; drawPitch(c, rs); drawDefence(c, rs, d); drawKeeper(c, rs.pitch.w / 2, 0.6, d.keeper);
       rs.spawn.forEach(s => { dot(c, s[0], s[1], 0.8, '#ffffff33', '#ffffff88'); }); return v; };
     document.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => { tool = b.dataset.tool; upd(); });
     document.querySelector('[data-kp]').onclick = () => { d.keeper = d.keeper === 'sweeper' ? 'line' : 'sweeper'; upd(); };

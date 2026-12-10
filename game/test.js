@@ -57,5 +57,17 @@ for (const L of R.LEVELS) {
   for (let lv = 0; lv < 6; lv++) for (let s = 0; s < 20; s++) ok(E.validateDefence(rs, R.botDefence(s, lv, E.rng)).ok, 'bot ' + lv + '/' + s);
   R.raidFor('2026-W50', E.rng).forEach(d => ok(E.validateDefence(rsFor(R.MODES.raid), d.defence).ok, 'raid ' + d.id));
 }
+// 5. World Tour: every place changes nothing it shouldn't, every match validates and can be won
+for (const pl of R.PLACES) {
+  const rs = E.resolve(R.BASE, R.MODES.tour, null, { id: pl.id, rules: pl.rules });
+  pl.matches.forEach((m, i) => {
+    const def = R.tourDefence(pl, i, E.rng), v = E.validateDefence(rs, def);
+    ok(v.ok, pl.id + ' match ' + i + ' defence ' + v.err);
+    const f = search(rs, def, ['striker', 'winger', 'playmaker'], rs.touches);
+    ok(f, pl.id + ' match ' + i + ' has a scoring attack');
+    if (!f) console.log('tour', pl.id, i, 'NO GOAL FOUND', JSON.stringify(def));
+  });
+}
+console.log('tour: ' + R.PLACES.length + ' places checked');
 console.log(fail ? fail + ' FAILED' : 'all tests passed');
 process.exit(fail ? 1 : 0);
