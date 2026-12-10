@@ -127,7 +127,7 @@
       "label": "Repeated sprint ability",
       "category": "Movement",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "2",
       "description": "Recovering fast enough to sprint again and again.",
       "example": "Six recovery runs in a high-press spell.",
@@ -798,7 +798,7 @@
       "label": "Weak-foot finishing",
       "category": "Shooting",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Finishing with the weaker foot.",
       "example": "Left-foot finish when the chance falls left.",
@@ -831,7 +831,7 @@
       "label": "Attacking header",
       "category": "Shooting",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "2",
       "description": "Heading towards goal, ideally downward.",
       "example": "Glancing header from a corner.",
@@ -908,7 +908,7 @@
       "label": "Defensive header",
       "category": "Heading",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "2",
       "description": "Heading high, far and wide to clear danger.",
       "example": "Centre-back clearing a cross.",
@@ -919,7 +919,7 @@
       "label": "Aerial duel",
       "category": "Heading",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "2",
       "description": "Winning headers under physical contest, legally.",
       "example": "Winning a 50-50 from a goal kick.",
@@ -930,7 +930,7 @@
       "label": "Defensive stance",
       "category": "Defending",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "1",
       "description": "Side-on, knees bent, weight on balls of the feet.",
       "example": "Standing half-turned to the attacker.",
@@ -1007,7 +1007,7 @@
       "label": "Slide tackle",
       "category": "Defending",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "",
       "description": "Sliding to win or block the ball as a last resort.",
       "example": "Recovery slide to stop a cross.",
@@ -1051,7 +1051,7 @@
       "label": "1v1 defending",
       "category": "Defending",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "1",
       "description": "Combining stance, showing and timing to stop an attacker.",
       "example": "Shutting down a winger with no cover.",
@@ -1073,7 +1073,7 @@
       "label": "Blocking shots & crosses",
       "category": "Defending",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "2",
       "description": "Getting body in line to block, arms behind.",
       "example": "Blocking a shot from the edge of the box.",
@@ -1103,10 +1103,10 @@
     },
     {
       "id": "gk_wcatch",
-      "label": "W / contour catch",
+      "label": "Catching (diamond & W grip)",
       "category": "Goalkeeping",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "1",
       "description": "Catching chest-height and above with thumbs-behind-ball W shape.",
       "example": "Catching a shot at head height.",
@@ -1117,7 +1117,7 @@
       "label": "Scoop catch (low balls)",
       "category": "Goalkeeping",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "1",
       "description": "Getting body behind ground and low balls and scooping them up.",
       "example": "Gathering a low shot to the stomach.",
@@ -1128,7 +1128,7 @@
       "label": "GK footwork",
       "category": "Goalkeeping",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "1",
       "description": "Shuffles and crossovers to stay set while moving across goal.",
       "example": "Moving across goal as the ball is switched.",
@@ -1293,7 +1293,7 @@
       "label": "Judging ball flight",
       "category": "Awareness",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "2",
       "description": "Predicting where a high or bouncing ball will land.",
       "example": "Getting under a lofted pass early.",
@@ -1367,10 +1367,10 @@
     },
     {
       "id": "ta_create_space",
-      "label": "Creating space (check away, check back)",
+      "label": "Checking runs (check away, check back)",
       "category": "Tactics \u2013 individual",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "1",
       "description": "Moving away from the ball to pull a marker, then returning to receive.",
       "example": "Striker drifts off then darts short.",
@@ -1513,7 +1513,7 @@
       "label": "Cover & balance",
       "category": "Team tactics",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "1",
       "description": "Second defender covers the first; third balances the far side.",
       "example": "CB covers behind the full-back who presses.",
@@ -1656,7 +1656,7 @@
       "label": "Throw-in technique",
       "category": "Set pieces",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "2",
       "description": "Legal throw: both feet down, both hands, from behind the head.",
       "example": "Quick throw to a teammate's feet.",
@@ -1720,7 +1720,7 @@
     {
       "id": "mn_comm",
       "label": "Communication",
-      "category": "Mental",
+      "category": "Social",
       "type": "skill",
       "paper": "Foundation",
       "tier": "1",
@@ -1775,13 +1775,519 @@
     {
       "id": "mn_leader",
       "label": "Leadership & organising",
-      "category": "Mental",
+      "category": "Social",
       "type": "skill",
       "paper": "Advanced",
       "tier": "",
       "description": "Organising teammates and setting standards.",
       "example": "Captain reorganising the shape after a sub.",
       "examq": "Teammates follow their calls."
+    },
+    {
+      "id": "mv_warmup",
+      "label": "Warm-up & cool-down routine",
+      "category": "Movement",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Preparing the body with movement and ball work, then cooling down; FIFA 11+ for older players.",
+      "example": "Dynamic warm-up with a ball before training.",
+      "examq": "Leads a 10-minute warm-up without prompts."
+    },
+    {
+      "id": "mv_recovery",
+      "label": "Recovery, sleep & nutrition",
+      "category": "Movement",
+      "type": "concept",
+      "paper": "Development",
+      "tier": "",
+      "description": "Rest, sleep, food and hydration that let training turn into improvement.",
+      "example": "Refuelling and rehydrating after a match.",
+      "examq": "Explains their own match-day eating and sleep plan."
+    },
+    {
+      "id": "ps_takeover",
+      "label": "Take-over",
+      "category": "Passing",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "2",
+      "description": "Dribbler and teammate cross paths; the teammate takes the ball, or the dribbler keeps it as a dummy.",
+      "example": "Winger and full-back swap on the touchline.",
+      "examq": "Completes 4/5 take-overs past a passive defender."
+    },
+    {
+      "id": "ps_double",
+      "label": "Double pass",
+      "category": "Passing",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Two wall passes in a row with the same partner to beat two defenders.",
+      "example": "1-2, then 1-2 again through midfield.",
+      "examq": "Completes 3/5 double passes vs passive defenders."
+    },
+    {
+      "id": "ps_heelflick",
+      "label": "Heel & flick passes",
+      "category": "Passing",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Short passes with the heel or a flick of the outside of the foot, often to a runner behind.",
+      "example": "Back-heel to an overlapping midfielder.",
+      "examq": "6/10 heel/flick passes reach a target at 5 m."
+    },
+    {
+      "id": "ps_dummy",
+      "label": "Dummy (letting the ball run)",
+      "category": "Passing",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Shaping to receive, then letting the ball run through to a teammate.",
+      "example": "Stepping over a cross so it reaches the player behind.",
+      "examq": "Ball reaches the intended teammate 4/5 times."
+    },
+    {
+      "id": "sh_acrobatic",
+      "label": "Scissor & bicycle kicks",
+      "category": "Shooting",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Airborne volleys struck sideways or overhead.",
+      "example": "Scissor volley from a cross to the back post.",
+      "examq": "3/10 on target from tossed balls, on soft ground."
+    },
+    {
+      "id": "hd_diving",
+      "label": "Diving header",
+      "category": "Heading",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Launching horizontally to head a low cross.",
+      "example": "Diving to meet a cross at the near post.",
+      "examq": "4/10 on target from soft service."
+    },
+    {
+      "id": "df_track",
+      "label": "Tracking runners",
+      "category": "Defending",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Following an opponent's run so they can't receive free.",
+      "example": "Midfielder tracks a runner into the box.",
+      "examq": "Stays goal-side of a runner 4/5 times."
+    },
+    {
+      "id": "gk_recover",
+      "label": "Recovering to the set position",
+      "category": "Goalkeeping",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Getting up and set again quickly after going down.",
+      "example": "Saving, getting up and setting for the rebound.",
+      "examq": "Back up and set within 2 s, 8/10."
+    },
+    {
+      "id": "aw_numbers",
+      "label": "Reading numbers up and down",
+      "category": "Awareness",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Spotting where your team has more or fewer players than the opponents.",
+      "example": "Seeing a 3v2 on the far side.",
+      "examq": "Calls 'numbers up' correctly on 4/5 freeze-frames."
+    },
+    {
+      "id": "tm_systems",
+      "label": "Switching systems in a game",
+      "category": "Team tactics",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Playing at least two systems and changing between them during play.",
+      "example": "Switching 4-3-3 to 4-4-2 to see out a lead.",
+      "examq": "Team re-shapes within 30 s of the call."
+    },
+    {
+      "id": "mn_fairplay",
+      "label": "Fair play & sportsmanship",
+      "category": "Social",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Playing by the rules and respecting teammates, opponents and referees.",
+      "example": "Helping an opponent up after a challenge.",
+      "examq": "No dissent or diving across 3 matches."
+    },
+    {
+      "id": "mn_analysis",
+      "label": "Reviewing your own game",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "",
+      "description": "Reflecting on what worked, at half-time and after matches, later with video.",
+      "example": "Naming one thing to change at half-time.",
+      "examq": "Gives 2 specific, accurate observations after a match."
+    },
+    {
+      "id": "mn_selftalk",
+      "label": "Goal setting, imagery & self-talk",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "",
+      "description": "Mental routines to prepare, focus and bounce back.",
+      "example": "Visualising a penalty before stepping up.",
+      "examq": "Sets and reviews a weekly goal for 4 weeks."
+    },
+    {
+      "id": "mv_abc",
+      "label": "Movement basics: run, jump, throw, catch, kick",
+      "category": "Movement",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Lots of different movements, often with a ball or hoop, before any football technique.",
+      "example": "Rolling-dodge games and hopping through hoops.",
+      "examq": "Can run, hop, jump two-footed, throw and catch a big ball, and kick a still ball."
+    },
+    {
+      "id": "mv_tag",
+      "label": "Chasing & dodging games",
+      "category": "Movement",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Tag games that build quick feet, stopping and swerving without being told how.",
+      "example": "Dribble-tag where a tagged player freezes until freed.",
+      "examq": "Dodges a tagger for 20 s in a small area without falling."
+    },
+    {
+      "id": "bm_feel",
+      "label": "Ball feeling: hands, feet, whole body",
+      "category": "Ball mastery",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Getting used to the ball with every body part: rolling, throwing, catching, sitting on it, steering it.",
+      "example": "Tracing chalk shapes on the ground with the ball at your feet.",
+      "examq": "Stops a rolling ball 5 different ways (sole, both feet, sit on it\u2026)."
+    },
+    {
+      "id": "bm_bells",
+      "label": "Bells (foot-to-foot taps)",
+      "category": "Ball mastery",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Tapping the ball quickly between the insides of both feet.",
+      "example": "Shuffling the ball while waiting for a defender to commit.",
+      "examq": "30 clean bells in 30 s without the ball rolling away."
+    },
+    {
+      "id": "bm_pushpull",
+      "label": "Push-pull",
+      "category": "Ball mastery",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Pushing the ball forward with the laces and pulling it back with the sole.",
+      "example": "Teasing a defender in and out before going past.",
+      "examq": "10 push-pulls each foot, ball never more than a step away."
+    },
+    {
+      "id": "bm_swipes",
+      "label": "Swipes (sole across the body)",
+      "category": "Ball mastery",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Rolling the ball sideways across the body with the sole, then the outside.",
+      "example": "Shifting the ball away from a lunge.",
+      "examq": "10 swipes each way, each foot, keeping balance."
+    },
+    {
+      "id": "bm_lturn",
+      "label": "L-turn",
+      "category": "Ball mastery",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Pull back with the sole, then push behind the standing leg with the inside of the same foot.",
+      "example": "Changing direction 90\u00b0 away from pressure.",
+      "examq": "5/5 clean L-turns each foot at walking pace, 3/5 at jogging pace."
+    },
+    {
+      "id": "bm_chop",
+      "label": "Ronaldo chop",
+      "category": "Ball mastery",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Chopping the ball behind the standing leg with the inside of the other foot.",
+      "example": "Winger stops a run and chops back inside.",
+      "examq": "4/5 chops each side while dribbling at a cone."
+    },
+    {
+      "id": "bm_roulette",
+      "label": "Roulette (Zidane / Maradona turn)",
+      "category": "Ball mastery",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "",
+      "description": "A 360\u00b0 spin using the sole of one foot then the other, shielding the ball while turning.",
+      "example": "Spinning off a defender in midfield.",
+      "examq": "3/5 smooth roulettes each way past a static defender."
+    },
+    {
+      "id": "dr_stopgo",
+      "label": "Stop-and-go",
+      "category": "Dribbling",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "2",
+      "description": "Stopping the ball dead with the sole, then exploding away again.",
+      "example": "Freezing a chasing defender then sprinting off.",
+      "examq": "Defender overruns the stop 3 times out of 5."
+    },
+    {
+      "id": "rc_farfoot",
+      "label": "Receiving across the body (back foot)",
+      "category": "Receiving",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "1",
+      "description": "Letting the ball run across you to take it with the foot farther from the passer.",
+      "example": "Taking the pass on the back foot so the body opens up the field.",
+      "examq": "8/10 passes received on the back foot, facing forward."
+    },
+    {
+      "id": "rc_turn2",
+      "label": "Turning in two touches",
+      "category": "Receiving",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "2",
+      "description": "First touch to turn the chest into new space, second touch to go.",
+      "example": "Receiving from the keeper and turning upfield.",
+      "examq": "Turns 180\u00b0 in 2 touches 8/10 with a passive defender."
+    },
+    {
+      "id": "ta_2v2",
+      "label": "Playing 2v2: attack and defend with a partner",
+      "category": "Tactics \u2013 individual",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "1",
+      "description": "The smallest real game: decide alone or together, win the ball back, score.",
+      "example": "A pass or a dribble decides most 2v2 goals.",
+      "examq": "In a 2v2, uses both passing and dribbling to score at least once each."
+    },
+    {
+      "id": "ta_rondo",
+      "label": "Rondos (keep-away in a circle)",
+      "category": "Team tactics",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "1",
+      "description": "Possession in a small space with players holding positions around defenders in the middle.",
+      "example": "4v1 or 5v2 rondo at the start of training.",
+      "examq": "10 passes in a 4v1 rondo with no more than 2 touches each."
+    },
+    {
+      "id": "ta_triangles",
+      "label": "Triangles & diamonds",
+      "category": "Team tactics",
+      "type": "concept",
+      "paper": "Development",
+      "tier": "1",
+      "description": "Making passing shapes so the ball always has two ways to go.",
+      "example": "Three players form a triangle around the ball carrier.",
+      "examq": "In a 4v4 game, the team keeps a triangle shape around the ball for 5 passes."
+    },
+    {
+      "id": "ta_positional",
+      "label": "Positional play (juego de posici\u00f3n)",
+      "category": "Team tactics",
+      "type": "principle",
+      "paper": "Advanced",
+      "tier": "2",
+      "description": "Occupying space in a structured way so the free player can be found between lines.",
+      "example": "Full-back wide and high, winger inside the half-space.",
+      "examq": "In an 8v6, the team finds the free player 3 times in 5 attacks."
+    },
+    {
+      "id": "ta_allroles",
+      "label": "Knowing every position",
+      "category": "Team tactics",
+      "type": "concept",
+      "paper": "Advanced",
+      "tier": "2",
+      "description": "Knowing the job, references and duties of other positions, not just your own.",
+      "example": "A midfielder covering at centre-back when needed.",
+      "examq": "Can explain the job of 3 positions other than their own."
+    },
+    {
+      "id": "mn_fun",
+      "label": "Loving the game",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Wanting to play again and again; enjoyment comes first at every age.",
+      "example": "Bringing a ball to the park after school.",
+      "examq": "Asks to play outside of practice; smiles in games."
+    },
+    {
+      "id": "mn_try",
+      "label": "Brave to try, OK to fail",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Trying new things without fear, and seeing mistakes as part of learning.",
+      "example": "Trying a new move in a game even after losing the ball last time.",
+      "examq": "Tries a new move in a game at least once per session."
+    },
+    {
+      "id": "mn_creative",
+      "label": "Creativity",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "1",
+      "description": "Finding your own solutions instead of following a script.",
+      "example": "Inventing a fake no coach taught.",
+      "examq": "Solves the same 1v1 in 3 different ways."
+    },
+    {
+      "id": "mn_confidence",
+      "label": "Confidence on the ball",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "1",
+      "description": "Wanting the ball and believing you can keep it.",
+      "example": "Calling for the ball when marked.",
+      "examq": "Asks for the ball in tight spaces in games."
+    },
+    {
+      "id": "mn_practice",
+      "label": "Practising on your own",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Daily solo ball work, about 15 minutes, at home or in the park.",
+      "example": "Toe taps and juggling while waiting for dinner.",
+      "examq": "Keeps a 15-minute practice log for 3 weeks."
+    },
+    {
+      "id": "mn_winlose",
+      "label": "Handling winning and losing",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Being a good winner and a good loser; learning from both.",
+      "example": "Shaking hands after a loss without sulking.",
+      "examq": "Shakes hands and names one thing learned after each game."
+    },
+    {
+      "id": "so_share",
+      "label": "Playing with others",
+      "category": "Social",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Sharing the ball, taking turns and playing with any team-mate, not just friends.",
+      "example": "Swapping teams at a festival and still having fun.",
+      "examq": "Happy to play in a new mixed team."
+    },
+    {
+      "id": "so_listen",
+      "label": "Listening & copying a demo",
+      "category": "Social",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Watching a demo, listening, and copying what the coach shows.",
+      "example": "Copying a favourite player's move after seeing it.",
+      "examq": "Repeats a shown move after one demo."
+    },
+    {
+      "id": "so_teammate",
+      "label": "Being a good team-mate",
+      "category": "Social",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Encouraging others, celebrating together, helping after mistakes.",
+      "example": "Running to help a team-mate up.",
+      "examq": "Says something encouraging to a team-mate each game."
+    },
+    {
+      "id": "so_feedback",
+      "label": "Giving & taking feedback",
+      "category": "Social",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Telling team-mates what helps in a kind, specific way, and accepting their ideas too.",
+      "example": "'Next time, show for the ball earlier.'",
+      "examq": "Gives one useful, kind tip after a game; accepts one."
+    },
+    {
+      "id": "hl_hurt",
+      "label": "Speaking up when hurt or ill",
+      "category": "Healthy habits",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Telling an adult straight away when something hurts or you feel unwell.",
+      "example": "Stopping and telling the coach about a sore ankle.",
+      "examq": "Knows to tell an adult; names who to tell."
+    },
+    {
+      "id": "hl_ready",
+      "label": "Being ready to play",
+      "category": "Healthy habits",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Shin pads, water bottle, right shoes, on time.",
+      "example": "Packing your own bag the night before.",
+      "examq": "Arrives with full kit and water 3 weeks running."
+    },
+    {
+      "id": "hl_food",
+      "label": "Eating for energy",
+      "category": "Healthy habits",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Staple food for energy, protein and dairy for growing, fruit and veg for staying well.",
+      "example": "A banana and water before a game.",
+      "examq": "Can name a good pre-game snack and drink."
+    },
+    {
+      "id": "hl_sleep",
+      "label": "Sleep & screen time",
+      "category": "Healthy habits",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Enough sleep to grow and learn; screens off before bed.",
+      "example": "Going to bed on time before a tournament.",
+      "examq": "Keeps a sleep log for a week at the recommended hours."
     }
   ],
   "edges": [
@@ -1796,8 +2302,18 @@
       "relation": "prerequisite"
     },
     {
+      "source": "mv_abc",
+      "target": "mv_balance",
+      "relation": "prerequisite"
+    },
+    {
       "source": "mv_balance",
       "target": "mv_coord",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_abc",
+      "target": "mv_run",
       "relation": "prerequisite"
     },
     {
@@ -1812,6 +2328,11 @@
     },
     {
       "source": "mv_run",
+      "target": "mv_agility",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_tag",
       "target": "mv_agility",
       "relation": "prerequisite"
     },
@@ -1836,7 +2357,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "mv_coord",
+      "source": "mv_balance",
+      "target": "bm_surfaces",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_feel",
       "target": "bm_surfaces",
       "relation": "prerequisite"
     },
@@ -1966,11 +2492,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "bm_turn_inside",
-      "target": "dr_direction",
-      "relation": "prerequisite"
-    },
-    {
       "source": "dr_direction",
       "target": "dr_feint",
       "relation": "prerequisite"
@@ -2011,12 +2532,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "dr_feint",
+      "source": "dr_direction",
       "target": "dr_1v1",
       "relation": "prerequisite"
     },
     {
-      "source": "dr_pace",
+      "source": "mv_accel",
       "target": "dr_1v1",
       "relation": "prerequisite"
     },
@@ -2102,6 +2623,11 @@
     },
     {
       "source": "aw_scan",
+      "target": "rc_halfturn",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "rc_farfoot",
       "target": "rc_halfturn",
       "relation": "prerequisite"
     },
@@ -2216,11 +2742,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_create_space",
-      "target": "ps_wall",
-      "relation": "prerequisite"
-    },
-    {
       "source": "ps_accuracy",
       "target": "ps_driven",
       "relation": "prerequisite"
@@ -2281,11 +2802,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ps_lofted",
-      "target": "ps_cross",
-      "relation": "prerequisite"
-    },
-    {
       "source": "dr_speed",
       "target": "ps_cross",
       "relation": "prerequisite"
@@ -2341,7 +2857,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ps_accuracy",
+      "source": "ps_inside",
       "target": "sh_placement",
       "relation": "prerequisite"
     },
@@ -2466,11 +2982,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "mn_composure",
-      "target": "sh_penalty",
-      "relation": "prerequisite"
-    },
-    {
       "source": "sh_curl",
       "target": "sh_freekick",
       "relation": "prerequisite"
@@ -2586,11 +3097,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "mv_strength",
-      "target": "df_block",
-      "relation": "prerequisite"
-    },
-    {
       "source": "lw_fouls",
       "target": "df_block",
       "relation": "prerequisite"
@@ -2656,7 +3162,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "df_show",
+      "source": "df_jockey",
       "target": "df_1v1",
       "relation": "prerequisite"
     },
@@ -2687,11 +3193,6 @@
     },
     {
       "source": "df_timing",
-      "target": "df_blockshot",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "mn_courage",
       "target": "df_blockshot",
       "relation": "prerequisite"
     },
@@ -2756,7 +3257,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "gk_collapse",
+      "source": "gk_wcatch",
+      "target": "gk_dive",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "gk_scoop",
       "target": "gk_dive",
       "relation": "prerequisite"
     },
@@ -2786,7 +3292,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "gk_highball",
+      "source": "gk_wcatch",
+      "target": "gk_punch",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_jump",
       "target": "gk_punch",
       "relation": "prerequisite"
     },
@@ -2811,11 +3322,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ps_lofted",
-      "target": "gk_kick",
-      "relation": "prerequisite"
-    },
-    {
       "source": "sh_instep",
       "target": "gk_kick",
       "relation": "prerequisite"
@@ -2836,7 +3342,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "gk_highball",
+      "source": "gk_angles",
       "target": "gk_command",
       "relation": "prerequisite"
     },
@@ -2906,22 +3412,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "aw_scan",
-      "target": "aw_decision",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "aw_space",
-      "target": "aw_decision",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "ps_accuracy",
-      "target": "aw_decision",
-      "relation": "prerequisite"
-    },
-    {
       "source": "dr_close",
+      "target": "aw_decision",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_inside",
       "target": "aw_decision",
       "relation": "prerequisite"
     },
@@ -2941,22 +3437,22 @@
       "relation": "prerequisite"
     },
     {
-      "source": "aw_space",
+      "source": "ta_offball",
       "target": "ta_create_space",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "mv_agility",
-      "target": "ta_create_space",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "ta_create_space",
-      "target": "ta_offball",
       "relation": "prerequisite"
     },
     {
       "source": "aw_read_cues",
+      "target": "ta_create_space",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "aw_space",
+      "target": "ta_offball",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_agility",
       "target": "ta_offball",
       "relation": "prerequisite"
     },
@@ -3011,12 +3507,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_overlap",
-      "target": "ta_combination",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "ta_thirdman",
+      "source": "ps_takeover",
       "target": "ta_combination",
       "relation": "prerequisite"
     },
@@ -3072,6 +3563,11 @@
     },
     {
       "source": "tm_defend",
+      "target": "tm_cover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "df_1v1",
       "target": "tm_cover",
       "relation": "prerequisite"
     },
@@ -3156,6 +3652,11 @@
       "relation": "prerequisite"
     },
     {
+      "source": "ta_rondo",
+      "target": "tm_possession",
+      "relation": "prerequisite"
+    },
+    {
       "source": "tm_possession",
       "target": "tm_buildup",
       "relation": "prerequisite"
@@ -3221,12 +3722,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_thirdman",
-      "target": "tm_overload",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "tm_lines",
+      "source": "aw_numbers",
       "target": "tm_overload",
       "relation": "prerequisite"
     },
@@ -3301,7 +3797,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_offball",
+      "source": "lw_rules",
       "target": "sp_freekick_routine",
       "relation": "prerequisite"
     },
@@ -3316,8 +3812,18 @@
       "relation": "prerequisite"
     },
     {
+      "source": "so_teammate",
+      "target": "mn_comm",
+      "relation": "prerequisite"
+    },
+    {
       "source": "mn_focus",
       "target": "mn_composure",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_try",
+      "target": "mn_resilience",
       "relation": "prerequisite"
     },
     {
@@ -3334,6 +3840,1056 @@
       "source": "tm_formation",
       "target": "mn_leader",
       "relation": "prerequisite"
+    },
+    {
+      "source": "mv_run",
+      "target": "mv_warmup",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_endurance",
+      "target": "mv_recovery",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hl_food",
+      "target": "mv_recovery",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hl_sleep",
+      "target": "mv_recovery",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_close",
+      "target": "ps_takeover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ta_support",
+      "target": "ps_takeover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_wall",
+      "target": "ps_double",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_outside",
+      "target": "ps_heelflick",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "rc_directional",
+      "target": "ps_dummy",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_feint",
+      "target": "ps_dummy",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "sh_volley",
+      "target": "sh_acrobatic",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_jump",
+      "target": "sh_acrobatic",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hd_power",
+      "target": "hd_diving",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "df_marking",
+      "target": "df_track",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_rsa",
+      "target": "df_track",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "gk_stance",
+      "target": "gk_recover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "aw_space",
+      "target": "aw_numbers",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_formation",
+      "target": "tm_systems",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_compact",
+      "target": "tm_systems",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "so_share",
+      "target": "mn_fairplay",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_focus",
+      "target": "mn_analysis",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_composure",
+      "target": "mn_selftalk",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_focus",
+      "target": "mn_selftalk",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_abc",
+      "target": "mv_tag",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_abc",
+      "target": "bm_feel",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_toetaps",
+      "target": "bm_bells",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_pullback",
+      "target": "bm_pushpull",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_toetaps",
+      "target": "bm_swipes",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_pullback",
+      "target": "bm_lturn",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_insideout",
+      "target": "bm_lturn",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_turn_inside",
+      "target": "bm_chop",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_lturn",
+      "target": "bm_chop",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_pullback",
+      "target": "bm_roulette",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_weakfoot",
+      "target": "bm_roulette",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_balance",
+      "target": "bm_roulette",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_pullback",
+      "target": "dr_stopgo",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_speed",
+      "target": "dr_stopgo",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "rc_inside",
+      "target": "rc_farfoot",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_weakfoot",
+      "target": "rc_farfoot",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "rc_farfoot",
+      "target": "rc_turn2",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_turn_inside",
+      "target": "rc_turn2",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_close",
+      "target": "ta_2v2",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_tag",
+      "target": "ta_2v2",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_inside",
+      "target": "ta_rondo",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "rc_inside",
+      "target": "ta_rondo",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ta_support",
+      "target": "ta_triangles",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "aw_space",
+      "target": "ta_triangles",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_possession",
+      "target": "ta_positional",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_formation",
+      "target": "ta_positional",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_positions",
+      "target": "ta_allroles",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_formation",
+      "target": "ta_allroles",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_fun",
+      "target": "mn_try",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_try",
+      "target": "mn_creative",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_close",
+      "target": "mn_creative",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_try",
+      "target": "mn_confidence",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_close",
+      "target": "mn_confidence",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_fun",
+      "target": "mn_practice",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "bm_toetaps",
+      "target": "mn_practice",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_fun",
+      "target": "mn_winlose",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "so_share",
+      "target": "so_teammate",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "so_teammate",
+      "target": "so_feedback",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_comm",
+      "target": "so_feedback",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hl_hurt",
+      "target": "hl_ready",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hl_ready",
+      "target": "hl_food",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hl_ready",
+      "target": "hl_sleep",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_accuracy",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_weight",
+      "target": "ps_accuracy",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_weakfoot",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_weakfoot",
+      "target": "bm_weakfoot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_onetouch",
+      "target": "ps_weight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_onetouch",
+      "target": "rc_cushion",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_wall",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_driven",
+      "target": "ps_accuracy",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_lofted",
+      "target": "ps_accuracy",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_chip",
+      "target": "ps_lofted",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_through",
+      "target": "ps_weight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_through",
+      "target": "aw_read_runs",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_switch",
+      "target": "ps_lofted",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_switch",
+      "target": "aw_scan",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cross",
+      "target": "ps_driven",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cross",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cutback",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cutback",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_linebreak",
+      "target": "ps_driven",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_linebreak",
+      "target": "ps_through",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_linebreak",
+      "target": "tm_lines",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_pressure",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_pressure",
+      "target": "rc_halfturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_disguise",
+      "target": "ps_weight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_disguise",
+      "target": "dr_feint",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_cushion",
+      "target": "rc_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_directional",
+      "target": "rc_cushion",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_directional",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_halfturn",
+      "target": "rc_directional",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_halfturn",
+      "target": "aw_scan",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_pressure",
+      "target": "rc_halfturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_pressure",
+      "target": "dr_shield",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_holdup",
+      "target": "rc_pressure",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_holdup",
+      "target": "rc_chest",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_chest",
+      "target": "rc_thigh",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_chest",
+      "target": "aw_flight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_layoff",
+      "target": "rc_cushion",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_layoff",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_speed",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_speed",
+      "target": "mv_accel",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_headup",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_headup",
+      "target": "aw_scan",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_pace",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_direction",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_feint",
+      "target": "dr_direction",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_1v1",
+      "target": "dr_direction",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_shield",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "dr_shield",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "bm_turn_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "bm_turn_outside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "dr_headup",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_carry_lines",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_carry_lines",
+      "target": "dr_headup",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_firsttime",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_firsttime",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_curl",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_curl",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_1v1",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_1v1",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_1v1",
+      "target": "aw_decision",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_long",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_long",
+      "target": "sh_curl",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_freekick",
+      "target": "sh_curl",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_freekick",
+      "target": "sh_long",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_penalty",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_volley",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_volley",
+      "target": "rc_aerial_foot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_header",
+      "target": "hd_power",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_header",
+      "target": "hd_jump",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_defensive",
+      "target": "hd_jump",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_defensive",
+      "target": "hd_power",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_duel",
+      "target": "hd_jump",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_show",
+      "target": "df_jockey",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_show",
+      "target": "df_approach",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_1v1",
+      "target": "df_jockey",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_1v1",
+      "target": "df_timing",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_1v1",
+      "target": "df_poke",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_timing",
+      "target": "df_jockey",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_slide",
+      "target": "df_timing",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_slide",
+      "target": "df_block",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_clear",
+      "target": "hd_defensive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_clear",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_dive",
+      "target": "gk_wcatch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_parry",
+      "target": "gk_dive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_1v1",
+      "target": "gk_angles",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_1v1",
+      "target": "gk_collapse",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_highball",
+      "target": "gk_wcatch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_sweeper",
+      "target": "gk_feet",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_sweeper",
+      "target": "gk_angles",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_penalty",
+      "target": "gk_dive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_command",
+      "target": "gk_angles",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_onside",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_overlap",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_thirdman",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_thirdman",
+      "target": "ps_wall",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_combination",
+      "target": "ps_wall",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_combination",
+      "target": "ps_takeover",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_box",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_possession",
+      "target": "ta_support",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_possession",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_possession",
+      "target": "rc_halfturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_buildup",
+      "target": "tm_possession",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_buildup",
+      "target": "ps_pressure",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_buildup",
+      "target": "gk_feet",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_press",
+      "target": "tm_compact",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_press",
+      "target": "df_approach",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counterpress",
+      "target": "tm_press",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counterpress",
+      "target": "tm_transition",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counter",
+      "target": "tm_transition",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counter",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counter",
+      "target": "ps_through",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_overload",
+      "target": "tm_possession",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_compact",
+      "target": "tm_cover",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_backline",
+      "target": "tm_compact",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_lowblock",
+      "target": "tm_compact",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_lowblock",
+      "target": "df_blockshot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_attack",
+      "target": "ta_box",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_attack",
+      "target": "sh_header",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_attack",
+      "target": "sp_corner_delivery",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_defend",
+      "target": "hd_defensive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_defend",
+      "target": "gk_command",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_delivery",
+      "target": "ps_cross",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_create_space",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "mv_rsa",
+      "target": "mv_accel",
+      "relation": "encompasses"
+    },
+    {
+      "source": "mv_rsa",
+      "target": "mv_endurance",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_double",
+      "target": "ps_wall",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_takeover",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_acrobatic",
+      "target": "sh_volley",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_diving",
+      "target": "hd_power",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_track",
+      "target": "df_marking",
+      "relation": "encompasses"
+    },
+    {
+      "source": "bm_chop",
+      "target": "bm_turn_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "bm_chop",
+      "target": "bm_lturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "bm_roulette",
+      "target": "bm_pullback",
+      "relation": "encompasses"
+    },
+    {
+      "source": "bm_lturn",
+      "target": "bm_pullback",
+      "relation": "encompasses"
+    },
+    {
+      "source": "bm_pushpull",
+      "target": "bm_pullback",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_stopgo",
+      "target": "bm_pullback",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_stopgo",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_turn2",
+      "target": "rc_farfoot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_turn2",
+      "target": "bm_turn_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_rondo",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_rondo",
+      "target": "rc_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_triangles",
+      "target": "ta_support",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_positional",
+      "target": "tm_possession",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_2v2",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "mv_tag",
+      "target": "mv_abc",
+      "relation": "encompasses"
     }
   ]
 }

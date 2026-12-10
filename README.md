@@ -1,51 +1,90 @@
-# Football Skills Knowledge Map
+# Football Skills Knowledge Map & Adaptive Trainer
 
-A prerequisite map of football (soccer) skills, running from first touches to team tactics. It shows **what to learn first, and what each skill unlocks**.
+A holistic map of what young football players learn, and when, from first kicks to senior football. It brings together the youth programmes of **the Netherlands, Belgium, England, Spain, Japan and the USA**.
 
-- **162 skills** in 15 areas: Laws, Movement, Ball mastery, Dribbling, Receiving, Passing, Shooting, Heading, Defending, Goalkeeping, Awareness, Individual tactics, Team tactics, Set pieces, Mental
-- **310 prerequisite links** ("master A before B"). The graph has no cycles, so every skill has a valid learning order.
-- Each skill has a **description**, an **example** from a match and a **coach check**: a simple, observable test of whether the player has it.
+- **208 skills** in five corners, based on The FA's 4 Corner Model with technical and tactical shown apart:
+  - **Technique**
+  - **Game sense**
+  - **Body** (movement and healthy habits)
+  - **Mind**
+  - **Team** (social)
+- **Six stages**:
+  - **Play** (4–6, "me and the ball")
+  - **Explore** (7–8, "me, the ball and an opponent")
+  - **Master** (9–10, the golden age begins)
+  - **Connect** (11–12, "me, team-mates and opponents")
+  - **Team** (13–16)
+  - **Perform** (17+)
+- **375 prerequisite links** with no cycles, and **145 weighted "encompassing" links**: practising an advanced skill partly reviews the simpler skills inside it.
+- **Every skill has an age band and a source.** A build check ensures no skill is introduced before the skills it builds on.
 
 ## Open it
 
 | File | What it is |
 |---|---|
-| `football-skills-map-interactive.html` | **Start here.** Open it in any browser; it works offline. Click a skill to see its full prerequisite chain (blue = needs first, green = unlocks), with its description, example and coach check. You can colour by skill area, type or priority, search, or show core skills only. |
-| `study-order.md` | The whole map as one ordered list. Every skill appears after all its prerequisites. |
-| `graph-vertical.mmd` / `graph-pretty.mmd` | Paste into mermaid.live. |
-| `graph-vertical.dot` / `graph.dot` | Paste into edotor.net (Graphviz). |
-| `graph-grouped.graphml` | Opens in yEd, already collapsed into skill-area boxes. |
-| `kumu.json` + `kumu-settings.txt` | Import into Kumu to share or present the map. |
-| `football-skills-map-obsidian-vault.zip` | Unzip it and open the folder as an Obsidian vault: one linked note per skill. |
-| `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data for Neo4j, Gephi or code. |
+| `football-journey.html` | **Start here.** The illustrated explorer. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
+| `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
+| `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
+| `study-order.md` | Every skill in one valid learning order. |
+| `graph-*.mmd`, `graph*.dot`, `graph-grouped.graphml`, `kumu.json`, `*-obsidian-vault.zip` | The map for Mermaid, Graphviz, yEd, Kumu and Obsidian. |
+| `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data. `nodes.csv` has `Age` and `Source` columns; `edges.csv` has `prerequisite` and weighted `encompasses` rows. |
 
-## Two separate layers
+## How the trainer works
 
-1. **Order (prerequisites)** decides *what comes before what*. Only hard dependencies count as prerequisites. For example, *Inside-of-foot pass → Passing accuracy → Pass weight → One-touch passing → Wall pass → Combination play*.
-2. **Priority** decides *what matters most in matches*:
-   - Priority 1 = core skills that decide matches
-   - Priority 2 = important
-   - blank = specialist or flair
+1. **Age and role.** Pick the player's age band. Skills more than one band ahead stay hidden. The band also sets:
+   - the session length and the small-sided game (3v3 at U-6, 4v4 at U-8, 6v6 at U-10, …);
+   - the priority order (e.g. U-6: fitness › technique › psychology › tactics).
 
-   A high-priority skill isn't necessarily one to learn early, and an early skill isn't necessarily high-priority.
+   Goalkeeping starts at U-10.
+2. **Placement.** Rate each area from "new to it" to "expert", then answer yes/no coach-check questions on the borderline skills. A yes credits everything underneath, and a no rules out everything that depends on it. A placement takes about 15 ratings and 20–30 questions. Placed skills are *conditionally* mastered: if one fails its first review, it falls back to the frontier and its foundations are checked.
+3. **Knowledge frontier.** New skills come only from those whose prerequisites are all mastered. Two new skills in one session never share an area or a direct link, which avoids interference. A failed new skill is halted and retried later; if it fails twice, its prerequisites get remedial reviews.
+4. **Spaced reviews with fractional implicit credit.**
+   - Mastered skills return at growing intervals, scaled by the player's learning speed on that skill (0.5×–2×).
+   - Passing an advanced drill sends discounted credit down its encompassing links, which can count as a review of the simpler skills.
+   - Skills the player finds hard always get an explicit review.
+   - Failing a skill brings forward the advanced skills that rely on it.
+5. **Session planner.** New skills come first. Due reviews are then *compressed*: the planner picks drills whose implicit credit covers the most due reviews. Each card shows:
+   - why it was chosen;
+   - the drill;
+   - an opposition level that rises as the skill matures (none → passive → semi-active → full);
+   - the pass test.
 
-The **stage** of each skill (Foundation / Development / Advanced) comes from its depth in the chain: Foundation is up to 2 levels deep, Development 3–5, and Advanced 6 or more. It is a rough guide, not a fixed age band.
+   Every session ends with the band's small-sided game. It focuses on two moments of the game up to U-10, and all four from U-11.
+
+## Sources
+
+| Country | Source | What it gave the map |
+|---|---|---|
+| England | The FA: 4 Corner Model; England DNA Foundation Phase (5–11) and Youth Development Phase (12–16) | The five corners, and the phase boundaries for stages |
+| Netherlands | KNVB, new youth game formats (2016 decision) | 2v2 for first steps; 4v4 at U7; 6v6 at U8–U10; 8v8 at U11–U12; two-footedness (via hobbit.football) |
+| Belgium | RBFA, via FIFA Training Centre ("green bananas"; Michel Sablon) | Player-first approach; creativity; mistakes as part of learning; 1v1 and 2v2 for young children; playing up or down an age group. Belgian ages from slides are marked secondary |
+| Spain | FC Barcelona, "The foundations of Barça football"; The FA on how Spain play | Rondos; positional play; every player knows every position |
+| Japan | JFA U-6 and U-8/U-10 handbooks (Japanese) | Movement play; ball feeling; "me and the ball" progression; golden age 9–12; eating habits; speaking up when hurt |
+| USA | US Youth Soccer Player Development Model (2014); U.S. Soccer game models; Edison United skills by age | When most skills are introduced (page cited); two moments of the game up to U-10 and four from U-11; ball-mastery moves (bells, push-pull, swipes, L-turns, chops, roulettes) and 15 minutes of home practice a day |
+
+Math Academy's *How Our AI Works* is the model for the trainer's scheduling: the knowledge graph, encompassings, fractional implicit repetition, diagnostic placement, the frontier, compression, interference and remediation.
+
+Some sources could not be used directly:
+- RFEF and RBFA official curricula are not openly online, so Spanish age categories and some Belgian ages come from secondary articles and slides, and are marked that way.
+- Barça Innovation Hub blocked automated access.
 
 ## Edit and rebuild
 
-All the content is in **`skills.py`**, with one line per skill:
+All content lives in **`skills.py`**:
+- `SKILLS`: one line per skill;
+- `ENCOMPASS`: weighted component links;
+- `AGES`: band and source for each skill;
+- `CORNER`: which corner each area belongs to.
 
-```
-id|label|area|type|priority|prereq_ids|description|example|coach check
-```
+The explorer's stage descriptions and country notes are in `journey_template.html`.
 
 ```bash
-python3 skills.py && python3 build_all.py . football-skills-map
+python3 skills.py && python3 build_all.py . football-skills-map && python3 build_trainer.py   # also builds football-journey.html
 ```
 
-`skills.py` refuses unknown prerequisite IDs and any cycle. `build_all.py` regenerates every view.
+`skills.py` refuses unknown IDs, cycles, and encompassing links that aren't real prerequisites. It also prints an **AGE CHECK** line for any skill introduced younger than one of its prerequisites; there are currently none.
 
 ## Caveats
 
-- The links and priorities are expert judgement, not research data. A coach should review them by asking, for each link, "does a player really need A before B?"
-- Heading: follow your national association's youth guidance, which limits or bans heading for young age groups.
+- The links, weights, priorities and coach checks are coaching judgement, checked against the sources above. They are not measured data, and a coach should review them.
+- The 2014 model introduces heading at U-10 with a soft ball. Many federations now restrict heading for younger players, so follow your federation's current rules.

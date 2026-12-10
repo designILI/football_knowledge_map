@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Football skills trainer</title>
+<meta name="claude:search" content="An adaptive football (soccer) training planner built on a 162-skill prerequisite map. A short placement test finds what a player can already do; the app then plans each day's session from their knowledge frontier and spaced-repetition reviews, giving implicit credit when an advanced drill also practises simpler skills. Pitch-green skill tree, session cards with pass/not-yet buttons, and progress charts.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a coach's clipboard: direct, practical, calm.
+   IDEA: the training-ground whiteboard: a pitch-green board where skills are chalked in lanes and today's drills are pinned up.
+   PICTURE: the skill tree in swim-lanes (area x depth), coloured by each player's status; session cards are the drills.
+   COLOUR and TYPE: pitch green dominant, chalk white, kit-yellow accent for "ready", flag red for "due"; Barlow Condensed headings, Barlow text.
+   LAYOUT: green header band with tabs; full-height map; centred single-column views for placement, session and progress. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f5f1,#0b130e);--panel:light-dark(#ffffff,#121d16);--ink:light-dark(#13201a,#e5eee8);--mute:light-dark(#5a6a61,#93a69a);
+ --line:light-dark(#dde4de,#243429);--soft:light-dark(#eef2ee,#17241c);
+ --pitch:light-dark(#0f6b3b,#0d3f25);--pitch2:light-dark(#12773f,#0f4729);--chalk:#ffffff;
+ --m:#1f9d55;--due:#e2482a;--ready:#ffcc2e;--learn:#2f74e0;--locked:light-dark(#d9dfda,#2b3b31);--lockedInk:light-dark(#55645b,#9fb0a5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ready);outline-offset:2px}
+header{background:var(--pitch);background-image:repeating-linear-gradient(90deg,transparent 0 80px,#ffffff08 80px 160px);color:var(--chalk);padding:14px max(3vw,14px) 0}
+.top{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap}
+.top h1{font-size:30px;letter-spacing:.01em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.chip{background:#ffffff1c;border:1px solid #ffffff33;border-radius:999px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.chip b{font-weight:700}
+.chip select{background:transparent;border:0;color:var(--chalk);padding:0 2px;font-weight:600}
+.chip select option{color:#13201a}
+nav{display:flex;gap:4px;margin-top:12px;overflow-x:auto}
+nav a{flex:none;color:#ffffffcc;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:600;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav a:hover{color:#fff;background:#ffffff14}
+nav a.on{background:var(--bg);color:var(--ink)}
+main{min-height:calc(100vh - 120px)}
+.view{display:none}.view.on{display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:clamp(20px,3vw,40px) max(4vw,16px) 60px}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:10px 16px;min-height:44px;font-weight:600}
+.btn:hover{border-color:var(--mute)}
+.btn.pri{background:var(--pitch);border-color:var(--pitch);color:#fff}
+.btn.pri:hover{background:var(--pitch2)}
+.btn.ok{background:var(--m);border-color:var(--m);color:#fff}
+.btn.no{background:var(--panel);border-color:var(--due);color:var(--due)}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.mute{color:var(--mute)}.small{font-size:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:baseline;flex:none}
+/* map */
+#v-map{position:relative;height:calc(100vh - 118px);min-height:480px}
+#mapbar{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:8px;flex-wrap:wrap;z-index:5;pointer-events:none}
+#mapbar>*{pointer-events:auto}
+#mapbar input{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 12px;min-height:40px;width:200px;font-size:16px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:transparent;padding:8px 12px;min-height:40px;font-weight:600;font-size:14px}
+.seg button.on{background:var(--pitch);color:#fff}
+#svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;background:var(--bg)}
+#svg.drag{cursor:grabbing}
+.lane{fill:var(--soft)}.lane.alt{fill:transparent}
+.lanelbl{font:700 15px "Barlow Condensed",sans-serif;fill:var(--mute)}
+.stagelbl{font:700 13px Barlow,sans-serif;fill:var(--mute)}
+.e{fill:none;stroke:light-dark(#b9c4bc,#3a4d41);stroke-width:1.1;opacity:.55}
+.e.hi{stroke:var(--ink);opacity:1;stroke-width:2}
+.e.hiD{stroke:var(--m);opacity:1;stroke-width:2}
+.n rect{stroke:#0002;stroke-width:1}
+.n text{font:600 11px Barlow,sans-serif;pointer-events:none}
+.n.dim{opacity:.18}.e.dim{opacity:.06}
+.n.sel rect{stroke:var(--ink);stroke-width:3}
+.n.out rect{stroke-dasharray:4 3;fill-opacity:.35}
+.n.due rect{stroke:var(--due);stroke-width:2.5}
+#legend{position:absolute;left:10px;bottom:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;display:flex;gap:4px 14px;flex-wrap:wrap;max-width:calc(100% - 20px);z-index:4}
+#zoom{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:6px;z-index:4}
+#zoom button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-size:20px;font-weight:700}
+#panel{position:absolute;top:60px;right:10px;bottom:10px;width:340px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;overflow:auto;z-index:6;display:none;box-shadow:0 10px 30px #0003}
+#panel.on{display:block}
+#panel h2{font-size:26px;margin-right:30px}
+#panel h3{font:700 12px Barlow,sans-serif;color:var(--mute);margin:16px 0 6px;letter-spacing:.02em}
+#panel .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;background:transparent;font-size:22px;color:var(--mute)}
+.link{display:flex;align-items:center;gap:4px;border:0;background:transparent;padding:4px 0;text-align:left;color:var(--ink);font-size:14px;width:100%}
+.link:hover{text-decoration:underline}
+.w{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px}
+.box{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14px;margin-top:8px}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+@media(max-width:700px){#panel{top:auto;left:8px;right:8px;width:auto;height:58%}#mapbar input{width:140px}#legend{display:none}}
+/* placement */
+.qcard{max-width:640px;margin:0 auto}
+.prog{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin:10px 0 22px}
+.prog i{display:block;height:100%;background:var(--m);transition:width .3s}
+.q h2{font-size:40px;margin:6px 0 10px}
+.check{border-left:5px solid var(--ready);background:var(--soft);padding:14px 16px;border-radius:10px;font-size:18px;margin:16px 0}
+.ans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.ans .btn{min-height:56px;font-size:17px}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.pick button{text-align:left;padding:16px;border-radius:12px;border:2px solid var(--line);background:var(--panel)}
+.pick button.on{border-color:var(--pitch);background:var(--soft)}
+.pick b{display:block;font-size:18px}
+/* session */
+.sumrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font:700 clamp(26px,4vw,36px)/1 "Barlow Condensed",sans-serif}
+.stat span{font-size:14px;color:var(--mute)}
+.task{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+.task .num{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font:700 24px "Barlow Condensed",sans-serif;color:#fff}
+.task h3{font-size:26px;margin:2px 0 6px}
+.task.done{opacity:.8}
+.task .why{font-size:15px;margin:6px 0}
+.task .drill{display:grid;grid-template-columns:7em minmax(0,1fr);gap:4px 10px;font-size:15px;margin:10px 0}
+.task .drill dt{color:var(--mute);font-weight:600}.task .drill dd{margin:0}
+.res{font-size:14px;margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--soft)}
+.res div{margin:2px 0}
+/* progress */
+.bars .r{display:grid;grid-template-columns:11em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.bars .t{height:14px;background:var(--soft);border-radius:99px;overflow:hidden;display:flex}
+.bars .t i{display:block;height:100%}
+.bars .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cal{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;align-items:end;height:130px;margin-top:10px}
+.cal div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:12px;color:var(--mute)}
+.cal i{display:block;width:100%;background:var(--learn);border-radius:4px 4px 0 0;min-height:2px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.log{font-size:14px;max-height:320px;overflow:auto}
+.log div{display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px;font-size:14px}
+/* how */
+.how h2{font-size:40px;margin-bottom:12px}
+.how h3{font-size:26px;margin:30px 0 8px}
+.how p{max-width:68ch}
+.flow .r{grid-template-columns:14em minmax(0,1fr) 3.5em}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;display:none;z-index:50;max-width:90vw}
+@media(max-width:700px){.sumrow{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:minmax(0,1fr)}.q h2{font-size:32px}.top h1{font-size:26px}.chips{margin-left:0}.bars .r{grid-template-columns:8em minmax(0,1fr) 4em}.flow .r{grid-template-columns:9em minmax(0,1fr) 3em}.task{grid-template-columns:minmax(0,1fr)}.task .num{width:40px;height:40px;font-size:20px}}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+</style></head><body>
+<header>
+ <div class="top"><h1>Football skills trainer</h1>
+  <div class="chips">
+   <span class="chip" id="c-day"></span>
+   <span class="chip" id="c-m"></span>
+   <span class="chip"><label>Age <select id="band"><option value="U6">U-6</option><option value="U8">U-8</option><option value="U10">U-10</option><option value="U12">U-12</option><option value="U14">U-14</option><option value="U16">U-16</option><option value="U18">U-18 / adult</option></select></label></span>
+   <span class="chip"><label>Role <select id="role"><option value="outfield">Outfield</option><option value="gk">Goalkeeper</option></select></label></span>
+  </div></div>
+ <nav id="nav"><a href="#session">Today's session</a><a href="#map">Skill map</a><a href="#placement">Placement</a><a href="#progress">Progress</a><a href="#how">How it works</a><a href="football-journey.html">Football journey</a></nav>
+</header>
+<main>
+ <section class="view" id="v-session"><div class="wrap" id="session"></div></section>
+ <section class="view" id="v-map">
+  <div id="mapbar"><input id="search" type="search" placeholder="Find a skill" aria-label="Find a skill">
+   <div class="seg" id="cmode"><button data-m="status" class="on">Status</button><button data-m="area">Area</button><button data-m="age">Age</button></div></div>
+  <svg id="svg" aria-label="Skill map"><g id="vw"></g></svg>
+  <div id="legend"></div>
+  <div id="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Fit" style="font-size:13px">Fit</button></div>
+  <aside id="panel"></aside>
+ </section>
+ <section class="view" id="v-placement"><div class="wrap" id="placement"></div></section>
+ <section class="view" id="v-progress"><div class="wrap" id="progress"></div></section>
+ <section class="view" id="v-how"><div class="wrap how" id="how"></div></section>
+</main>
+<div id="toast"></div>
+<script>
+{
+const DATA=__DATA__;
+const N=DATA.nodes,by={};
+N.forEach(n=>{by[n.id]=n;n.post=[];n.encBy={};});
+N.forEach(n=>{n.pre.forEach(p=>by[p].post.push(n.id));for(const c in n.enc)by[c].encBy[n.id]=n.enc[c];});
+const GROUPS=[...new Set(N.map(n=>n.group))];
+const PAL=["#2f6fd6","#1f9d55","#8b5cf6","#e07a2d","#d6336c","#0f9b8e","#b58f00","#5b6bd6","#118fa0","#d64545","#2a8bd1","#5f9a22","#8a5a2b","#5d6b78","#a8326e","#c2410c","#0d9488"];
+const GC={};GROUPS.forEach((g,i)=>GC[g]=PAL[i%PAL.length]);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function closure(id,key){const seen=new Set(),st=[...by[id][key]];while(st.length){const x=st.pop();if(!seen.has(x)){seen.add(x);st.push(...by[x][key]);}}return seen;}
+const ANC={},DESC={};N.forEach(n=>{ANC[n.id]=closure(n.id,'pre');DESC[n.id]=closure(n.id,'post');});
+const depth={};const dep=id=>depth[id]!=null?depth[id]:(depth[id]=by[id].pre.length?1+Math.max(...by[id].pre.map(dep)):0);N.forEach(n=>dep(n.id));
+function flow(id,key){const out={};const go=(x,w)=>{const m=by[x][key];for(const c in m){const cw=w*m[c];if(cw<0.1)continue;if((out[c]||0)<cw){out[c]=cw;go(c,cw);}}};go(id,1);return out;}
+const FD={},FU={};N.forEach(n=>{FD[n.id]=flow(n.id,'enc');FU[n.id]=flow(n.id,'encBy');});
+const IV=[1,3,7,14,30,60,120,240];const iv=n=>IV[Math.min(Math.max(n||0,0),IV.length-1)];
+const REV=5,LEARN=15;
+/* age bands: US Youth Soccer Player Development Model (2014) */
+const BANDS=['U6','U8','U10','U12','U14','U16','U18'];const BI={};BANDS.forEach((b,i)=>BI[b]=i);
+const BAND={
+ U6:{name:'U-6',theme:'Me and my ball',game:'3v3, no goalkeepers',field:'25×20 yd',ball:3,mins:45,order:['Fitness','Technique','Psychology','Tactics'],cite:'p54–57'},
+ U8:{name:'U-8',theme:'Me and my partner',game:'4v4, no goalkeepers',field:'35×25 yd',ball:3,mins:60,order:['Technique','Fitness','Psychology','Tactics'],cite:'p59–62'},
+ U10:{name:'U-10',theme:'The start of us',game:'6v6 with goalkeepers',field:'55×40 yd',ball:4,mins:75,order:['Technique','Psychology','Fitness','Tactics'],cite:'p64–68'},
+ U12:{name:'U-12',theme:'Us',game:'4v4 coaching game (8v8 on match day)',field:'80×50 yd for 8v8',ball:4,mins:75,order:['Technique','Tactics','Psychology','Fitness'],cite:'p70–74'},
+ U14:{name:'U-14',theme:'Us',game:'5v5 coaching game (11v11 on match day)',field:'100×65 yd for 11v11',ball:5,mins:90,order:['Technique','Psychology','Tactics','Fitness'],cite:'p79–84'},
+ U16:{name:'U-16',theme:'Us',game:'7v7 coaching game (11v11 on match day)',field:'110×70 yd for 11v11',ball:5,mins:90,order:['Tactics','Psychology','Fitness','Technique'],cite:'p85–91'},
+ U18:{name:'U-18+',theme:'Us',game:'8v8 to 11v11',field:'120×75 yd for 11v11',ball:5,mins:90,order:['Tactics','Fitness','Psychology','Technique'],cite:'p92–98'}};
+const COMP=g=>(g==='Movement'||g==='Healthy habits')?'Fitness':(g==='Mental'||g==='Social')?'Psychology':['Awareness','Tactics – individual','Team tactics','Set pieces','Laws'].includes(g)?'Tactics':'Technique';
+
+/* ---------- state ---------- */
+const KEY='football-skills-trainer-v1';
+const midnight=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime();};
+const fresh=()=>({v:1,start:midnight(),off:0,role:'outfield',band:'U12',k:{},log:[],diag:null,placed:false,plan:null,minutes:75});
+let S=null;try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
+if(!S||S.v!==1)S=fresh();
+if(!S.band)S.band='U18';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const today=()=>Math.round((midnight()-S.start)/864e5)+S.off;
+const undo=[];const snap=()=>{undo.push(JSON.stringify(S));if(undo.length>40)undo.shift();};
+function doUndo(){if(!undo.length)return;S=JSON.parse(undo.pop());save();render();toast('Undone');}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',2600);}
+
+const gkOK=()=>S.role==='gk'&&BI[S.band]>=BI.U10;
+const ageOK=id=>BI[by[id].age]<=BI[S.band]+1;
+const roleOK=id=>by[id].group!=='Goalkeeping'||gkOK();
+const inScope=id=>roleOK(id)&&ageOK(id);
+const isM=id=>!!(S.k[id]&&S.k[id].s==='m');
+const ready=id=>by[id].pre.every(p=>isM(p)||!inScope(p));
+function status(id){const k=S.k[id];
+ if(k&&k.s==='m'&&roleOK(id))return k.due<=today()?'due':'m';
+ if(!roleOK(id))return'out';if(!ageOK(id))return'later';
+ if(!ready(id))return'locked';return k&&k.s==='l'?'l':'ready';}
+const scope=()=>N.filter(n=>inScope(n.id));
+const ST={m:{c:'var(--m)',t:'Mastered',ink:'#fff'},due:{c:'var(--due)',t:'Due for review',ink:'#fff'},ready:{c:'var(--ready)',t:'Ready to learn',ink:'#2a2200'},l:{c:'var(--learn)',t:'In progress',ink:'#fff'},locked:{c:'var(--locked)',t:'Locked',ink:'var(--lockedInk)'},later:{c:'var(--locked)',t:'Later age band',ink:'var(--lockedInk)'},out:{c:'var(--locked)',t:'Not in this role',ink:'var(--lockedInk)'}};
+const prioTxt=p=>p==='1'?'Priority 1 · core':p==='2'?'Priority 2':'Specialist';
+const pct=w=>Math.round(w*100)+'%';
+const ageTxt=n=>`${BAND[n.age].name}`+(n.src==='judgement'?' (coach judgement)':` (${n.src.replace('USYS','US Youth Soccer PDM').replace('USSF','U.S. Soccer')})`);
+function dueTxt(id){const k=S.k[id];if(!k||k.s!=='m')return'';const d=k.due-today();return d<0?`review ${-d} day${d===-1?'':'s'} overdue`:d===0?'review due today':`next review in ${d} day${d===1?'':'s'}`;}
+
+/* ---------- learning model ---------- */
+/* learning speed: how much one review is worth for this player on this skill (0.5x hard … 2x easy) */
+const sp=k=>k.sp||1;
+const nextDue=(k,T)=>T+Math.max(1,Math.round(iv(k.n)*sp(k)));
+/* implicit credit, discounted when it arrives early in the interval */
+function credit(id,w,T,notes){const k=S.k[id];if(!k||k.s!=='m')return;
+ const last=k.last!=null?k.last:k.due-iv(k.n),span=Math.max(1,k.due-last),f=Math.max(0,Math.min(1,(T-last)/span));
+ if(f<=0){notes.push({id,w,early:true});return;}
+ const got=w*f;k.p=(k.p||0)+got;let counted=false;
+ while(k.p>=1){k.n++;k.p-=1;k.last=T;k.due=nextDue(k,T);counted=true;}
+ notes.push({id,w:got,counted,disc:f<1});}
+function trickle(id,T,notes){const f=FD[id];Object.keys(f).sort((a,b)=>f[b]-f[a]).forEach(c=>credit(c,f[c],T,notes));}
+function penalize(id,T,notes){const f=FU[id];for(const e in f){const k=S.k[e];if(!k||k.s!=='m')continue;
+ const nd=T+Math.round(Math.max(0,k.due-T)*(1-f[e]));if(nd<k.due){k.due=nd;notes.push({id:e,w:f[e]});}}}
+function readySet(){return new Set(scope().filter(n=>status(n.id)==='ready').map(n=>n.id));}
+function record(task,ok){snap();const T=today(),id=task.id,notes={credit:[],pen:[],unlock:[],fall:[],rem:[]};const before=readySet();
+ if(task.kind==='learn'){const k0=S.k[id]||{};
+  if(ok){S.k[id]={s:'m',n:0,p:0,sp:1,last:T,due:T+1};trickle(id,T,notes.credit);}
+  else{const f=(k0.f||0)+1;S.k[id]={s:'l',f};
+   /* halted twice: remedial reviews on its prerequisites */
+   if(f>=2)by[id].pre.forEach(p=>{const kp=S.k[p];if(kp&&kp.s==='m'&&kp.due>T+1){kp.due=T+1;notes.rem.push(p);}});}}
+ else{const k=S.k[id];
+  if(ok){k.n++;k.p=0;k.sp=Math.min(2,sp(k)*1.1);k.last=T;delete k.c;k.due=nextDue(k,T);trickle(id,T,notes.credit);}
+  else if(k.c){/* placed but not confirmed: fall back down the learning path */
+   S.k[id]={s:'l',f:0};by[id].pre.forEach(p=>{const kp=S.k[p];if(kp&&kp.s==='m'&&kp.due>T+1){kp.due=T+1;notes.fall.push(p);}});penalize(id,T,notes.pen);}
+  else{k.n=Math.max(0,k.n-1);k.p=0;k.sp=Math.max(0.5,sp(k)*0.8);k.last=T;k.due=T+1;penalize(id,T,notes.pen);}}
+ readySet().forEach(x=>{if(!before.has(x)&&x!==id)notes.unlock.push(x);});
+ task.done=ok?'pass':'fail';task.notes=notes;
+ S.log.unshift({day:T,id,kind:task.kind,ok});S.log=S.log.slice(0,300);save();render();}
+function setMastered(id,on){snap();const T=today();if(on)S.k[id]={s:'m',n:1,p:0,sp:1,due:T+3,last:T};else delete S.k[id];S.placed=true;save();render();}
+function oppTxt(t){const k=S.k[t.id];if(t.kind==='learn')return'None at first, then a passive defender';const n=k?k.n:0;return n<=1?'Semi-active defender':'Full opposition, inside a game';}
+
+/* ---------- session planner ---------- */
+const gameMins=m=>m<45?0:BI[S.band]<=BI.U8?15:20;
+function makePlan(total){const T=today();const minutes=total-gameMins(total);
+ const due=new Set(scope().filter(n=>status(n.id)==='due').map(n=>n.id));
+ const front=scope().filter(n=>{const s=status(n.id);return s==='ready'||s==='l';}).map(n=>n.id);
+ const mastered=scope().filter(n=>isM(n.id)).map(n=>n.id);
+ /* hard skills (speed < 0.8) must be reviewed explicitly: implicit credit can't knock them out */
+ const cov=(c,d)=>sp(S.k[d])<0.8?0:Math.min(1,(FD[c][d]||0)+((S.k[d]&&S.k[d].p)||0));
+ const ord=BAND[S.band].order;
+ const rankL=id=>{const n=by[id],k=S.k[id];return(k&&k.s==='l'?(k.f>=1?40:100):0)+(n.prio==='1'?30:n.prio==='2'?15:0)+(3-ord.indexOf(COMP(n.group)))*6+(BI[n.age]<=BI[S.band]?10:0)+Math.min(8,n.post.length*2)+Math.min(10,DESC[id].size*0.3)-depth[id];};
+ const pool=front.slice().sort((a,b)=>rankL(b)-rankL(a));
+ const revBudget=pool.length?Math.min(Math.round(minutes*0.6),due.size*REV):minutes;
+ let nL=Math.max(0,Math.floor((minutes-Math.max(revBudget,Math.min(due.size,1)*REV))/LEARN));
+ if(pool.length&&nL===0&&minutes>=LEARN&&due.size*REV<minutes-LEARN)nL=1;
+ const L=[];
+ /* avoid interference: no two new skills from the same area or directly linked in one session */
+ const clash=(a,b)=>by[a].group===by[b].group||by[a].pre.includes(b)||by[b].pre.includes(a)||by[a].pre.some(x=>by[b].pre.includes(x));
+ const takeLesson=()=>{let i=pool.findIndex(id=>L.every(t=>!clash(id,t.id)));if(i<0)i=pool.findIndex(id=>L.every(t=>by[t.id].group!==by[id].group));if(i<0)i=0;
+  const id=pool.splice(i,1)[0];const full=[...due].filter(d=>cov(id,d)>=1);full.forEach(d=>due.delete(d));L.push({id,kind:'learn',full,part:[]});};
+ for(let i=0;i<nL&&pool.length;i++)takeLesson();
+ let left=minutes-L.length*LEARN;const R=[];
+ while(due.size&&left>=REV){let best=null,bs=-1;
+  for(const c of mastered){const isDue=due.has(c);let s=isDue?1:0,f=0;
+   for(const d of due){if(d===c||!FD[c][d])continue;const v=cov(c,d);if(v>=1){s+=1;f++;}else s+=v*0.5;}
+   if(!isDue&&f<2)continue;
+   const sc=s+(isDue?(T-S.k[c].due)*0.001:0);if(sc>bs){bs=sc;best=c;}}
+  if(!best)break;
+  const full=[],part=[];for(const d of due){if(d!==best&&FD[best][d])(cov(best,d)>=1?full:part).push(d);}
+  const wasDue=due.has(best);due.delete(best);full.forEach(d=>due.delete(d));
+  R.push({id:best,kind:'review',full,part,early:!wasDue});left-=REV;}
+ while(left>=LEARN&&pool.length){takeLesson();left-=LEARN;}
+ const out=[];const r=R.slice(),l=L.slice();while(r.length||l.length){if(r.length)out.push(r.shift());if(l.length)out.push(l.shift());}
+ return{day:T,minutes:total,game:gameMins(total),band:S.band,role:S.role,tasks:out,carry:[...due]};}
+function whyHTML(t){const n=by[t.id],k=S.k[t.id],bits=[];
+ if(t.kind==='learn'){bits.push(k&&k.s==='l'?'Started last time: finish it':n.pre.length?`All ${n.pre.length} prerequisite${n.pre.length>1?'s':''} mastered`:'A starting skill with no prerequisites');
+  if(k&&k.f>=2)bits[0]='Halted twice: its prerequisites are being reviewed first';
+  bits.push(prioTxt(n.prio));if(n.post.length)bits.push(`unlocks ${n.post.length} skill${n.post.length>1?'s':''}`);
+  bits.push(`introduced at ${BAND[n.age].name}${BI[n.age]>BI[S.band]?' (a stretch for this age)':''}`);}
+ else if(k&&k.c&&!t.early)bits.push('Confirming the placement');
+ else if(t.early)bits.push(`Not due yet, but practising it refreshes ${t.full.length} due skills at once`);
+ else if(k){const od=today()-k.due;bits.push(od>0?`Review ${od} day${od>1?'s':''} overdue`:'Review due today');}
+ let h=esc(bits.join(' · '));
+ if(t.full.length)h+=`<br><b>Also counts as a review for:</b> ${t.full.map(d=>esc(by[d].label)).join(', ')}`;
+ if(t.part&&t.part.length)h+=`<br><span class="mute">Partly refreshes: ${t.part.map(d=>esc(by[d].label)).join(', ')}</span>`;
+ return h;}
+
+/* ---------- views ---------- */
+function header(){const T=today(),sc=scope(),m=sc.filter(n=>isM(n.id)).length;
+ $('#c-day').innerHTML=`Day <b>${T+1}</b>${S.off?` <span style="opacity:.75">(+${S.off} simulated)</span>`:''}`;
+ $('#c-m').innerHTML=`<b>${m}</b> / ${sc.length} mastered`;$('#role').value=S.role;$('#band').value=S.band;}
+
+function renderSession(){const el=$('#session');const T=today();
+ if(!S.placed){el.innerHTML=`<h2 style="font-size:44px">Plan today's training</h2><p class="mute" style="max-width:60ch">First, tell the trainer what this player can already do. Placement takes a few minutes: rate each area, then answer yes/no questions on the borderline skills.</p><div class="row" style="margin-top:18px"><button class="btn pri" data-go="placement">Start placement</button><button class="btn" id="beginner">Skip: start as a complete beginner</button></div>`;
+  $('#beginner').onclick=()=>{snap();S.k={};S.placed=true;S.plan=null;save();render();};return;}
+ const p=S.plan&&S.plan.day===T&&S.plan.role===S.role&&S.plan.band===S.band?S.plan:null;
+ const B=BAND[S.band];
+ const mins=[30,45,60,75,90].map(m=>`<button class="${S.minutes===m?'on':''}" data-min="${m}">${m} min</button>`).join('');
+ let h=`<div class="row" style="justify-content:space-between"><h2 style="font-size:44px">Today's session</h2><div class="row"><div class="seg" id="mins">${mins}</div><button class="btn pri" id="replan">${p?'Re-plan':'Plan session'}</button>${undo.length?'<button class="btn" id="undo">Undo</button>':''}</div></div>
+ <p class="mute small" style="margin:6px 0 0">${B.name}: "${B.theme}" · plays ${B.game} · ball size ${B.ball} · suggested session ${B.mins} min · priorities ${B.order.join(' › ')} <span title="US Youth Soccer Player Development Model">(US Youth Soccer PDM ${B.cite})</span></p>`;
+ if(!p){const sc=scope();const due=sc.filter(n=>status(n.id)==='due').length,fr=sc.filter(n=>['ready','l'].includes(status(n.id))).length;
+  h+=`<div class="sumrow"><div class="stat"><b>${due}</b><span>reviews due</span></div><div class="stat"><b>${fr}</b><span>skills ready to learn</span></div><div class="stat"><b>${sc.filter(n=>isM(n.id)).length}</b><span>mastered</span></div><div class="stat"><b>${S.minutes}</b><span>minutes available</span></div></div><p class="mute">Pick how long you have and press <b>Plan session</b>. Reviews come first, then new skills from the player's frontier, mixed across areas.</p>`;
+  el.innerHTML=h;bindSession();return;}
+ const nR=p.tasks.filter(t=>t.kind==='review').length,nL=p.tasks.length-nR,ko=p.tasks.reduce((a,t)=>a+t.full.length,0),used=nR*REV+nL*LEARN+(p.game||0),done=p.tasks.filter(t=>t.done).length;
+ h+=`<div class="sumrow"><div class="stat"><b>${nR}</b><span>reviews · ${REV} min each</span></div><div class="stat"><b>${nL}</b><span>new skills · ${LEARN} min each</span></div><div class="stat"><b>${ko}</b><span>extra reviews covered free</span></div><div class="stat"><b>${done}/${p.tasks.length}</b><span>done · ${used} of ${p.minutes} min</span></div></div>`;
+ if(!p.tasks.length)h+=`<div class="card">Nothing to do: every in-scope skill is mastered and nothing is due. Try <b>Progress → Next day</b> to see reviews come round.</div>`;
+ p.tasks.forEach((t,i)=>{const n=by[t.id],col=t.kind==='learn'?'var(--learn)':'var(--due)';
+  h+=`<article class="task${t.done?' done':''}"><div class="num" style="background:${col}">${i+1}</div><div>
+  <div class="row small"><span class="badge" style="background:${col};color:#fff">${t.kind==='learn'?'New skill':'Review'}</span><span class="mute">${esc(n.group)} · ${t.kind==='learn'?LEARN:REV} min</span></div>
+  <h3><button class="link" style="font:inherit;padding:0" data-open="${t.id}">${esc(n.label)}</button></h3>
+  <div class="why">${whyHTML(t)}</div>
+  <dl class="drill"><dt>What it is</dt><dd>${esc(n.desc)}</dd><dt>Drill it</dt><dd>${esc(n.ex)}</dd><dt>Opposition</dt><dd>${esc(oppTxt(t))}</dd><dt>Pass if</dt><dd><b>${esc(n.check)}</b></dd></dl>
+  ${t.done?resultHTML(t):`<div class="row"><button class="btn ok" data-pass="${i}">Passed</button><button class="btn no" data-fail="${i}">Not yet</button></div>`}</div></article>`;});
+ if(p.game){const nb=p.tasks.filter(t=>t.kind==='learn').map(t=>by[t.id].label);const four=BI[S.band]>=BI.U12;
+  h+=`<article class="task"><div class="num" style="background:var(--pitch)">${p.tasks.length+1}</div><div><div class="row small"><span class="badge" style="background:var(--pitch);color:#fff">Game</span><span class="mute">${p.game} min</span></div>
+  <h3>Finish with a small-sided game: ${esc(B.game)}</h3>
+  <dl class="drill"><dt>Why</dt><dd>Every session ends in a game so the new skills meet real decisions (US Youth Soccer PDM session shape; the Dutch 4v4 approach).</dd>
+  <dt>Moments</dt><dd>${four?'All four moments: attacking, defending and both transitions':'Two moments: attacking and defending'} <span class="mute">(U.S. Soccer game models: two moments to U-10, four from U-11)</span></dd>
+  ${nb.length?`<dt>Condition</dt><dd>Bonus goal for a clear use of: ${nb.map(esc).join(', ')}</dd>`:''}</dl></div></article>`;}
+ if(p.carry.length)h+=`<p class="mute small">${p.carry.length} review${p.carry.length>1?'s':''} didn't fit and carry over: ${p.carry.map(d=>esc(by[d].label)).join(', ')}.</p>`;
+ el.innerHTML=h;bindSession();}
+function resultHTML(t){const n=t.notes||{credit:[],pen:[],unlock:[]};let h=`<div class="res"><div><b>${t.done==='pass'?'✓ Passed':'✗ Not yet'}</b> ${t.done==='pass'?(t.kind==='learn'?'· first review tomorrow':'· '+esc(dueTxt(t.id))):(t.kind==='learn'?'· halted: other skills come first, then a retry':'· back tomorrow')}</div>`;
+ const c=n.credit.filter(x=>!x.early);if(c.length)h+=`<div>Implicit credit: ${c.map(x=>`${esc(by[x.id].label)} +${pct(x.w)}${x.counted?' (counted as a review)':x.disc?' (discounted: early)':''}`).join(', ')}</div>`;
+ if(n.fall&&n.fall.length)h+=`<div>Placement not confirmed: the skill goes back to the frontier and its foundations are checked tomorrow: ${n.fall.map(x=>esc(by[x].label)).join(', ')}</div>`;
+ if(n.rem&&n.rem.length)h+=`<div>Halted twice: remedial reviews tomorrow for ${n.rem.map(x=>esc(by[x].label)).join(', ')}</div>`;
+ if(n.pen.length)h+=`<div>Brought forward for checking: ${n.pen.map(x=>esc(by[x.id].label)).join(', ')}</div>`;
+ if(n.unlock.length)h+=`<div><b>Unlocked:</b> ${n.unlock.map(x=>esc(by[x].label)).join(', ')}</div>`;return h+'</div>';}
+function bindSession(){const el=$('#session');
+ el.querySelectorAll('[data-min]').forEach(b=>b.onclick=()=>{S.minutes=+b.dataset.min;save();renderSession();});
+ const rp=$('#replan');if(rp)rp.onclick=()=>{snap();S.plan=makePlan(S.minutes);save();renderSession();};
+ const u=$('#undo');if(u)u.onclick=doUndo;
+ el.querySelectorAll('[data-pass]').forEach(b=>b.onclick=()=>record(S.plan.tasks[+b.dataset.pass],true));
+ el.querySelectorAll('[data-fail]').forEach(b=>b.onclick=()=>record(S.plan.tasks[+b.dataset.fail],false));
+ el.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{location.hash='map';setTimeout(()=>select(b.dataset.open,true),30);});
+ el.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>location.hash=b.dataset.go);}
+
+/* placement */
+function nextQ(){const D=S.diag;const unk=scope().map(n=>n.id).filter(id=>!(id in D.inf));if(!unk.length)return null;const U=new Set(unk);
+ let best=null,bs=-1;for(const id of unk){let a=0,d=0;ANC[id].forEach(x=>{if(U.has(x))a++;});DESC[id].forEach(x=>{if(U.has(x))d++;});
+  const s=Math.min(a+1,d+1)+(by[id].prio==='1'?0.3:0);if(s>bs){bs=s;best=id;}}return best;}
+function answer(a){const D=S.diag,id=D.cur;D.hist.push(JSON.stringify(D.inf));D.asked++;
+ if(a==='y'){D.inf[id]=1;ANC[id].forEach(x=>{if(inScope(x)&&!(x in D.inf))D.inf[x]=1;});}
+ else if(a==='n'){D.inf[id]=0;DESC[id].forEach(x=>{if(inScope(x)&&!(x in D.inf))D.inf[x]=0;});}
+ else D.inf[id]=0;
+ D.cur=nextQ();if(!D.cur)finishDiag();else{save();renderPlacement();}}
+function finishDiag(){const T=today();snap();const D=S.diag;S.k={};let i=0;
+ const yes=id=>D.inf[id]===1,hm={};const H=id=>hm[id]!=null?hm[id]:(hm[id]=Math.max(0,...by[id].post.filter(yes).map(p=>1+H(p))));
+ for(const id in D.inf)if(yes(id)){const n=Math.min(7,2+H(id)),f=((i++*37)%100)/100;S.k[id]={s:'m',n,p:0,sp:1,c:1,due:T+Math.max(1,Math.round(iv(n)*(0.3+0.7*f))),last:T};}
+ S.placed=true;S.plan=null;D.done=true;save();render();}
+const LV=['New to it','Learning basics','Solid basics','Strong','Expert'];
+const STG=['Foundation','Development','Advanced'];
+function applyLevels(){const D=S.diag,yes=[],no=[];
+ scope().forEach(n=>{const l=D.lv[n.group];if(l==null)return;const st=STG.indexOf(n.stage);
+  const v=l===0?0:l===1?(st===0?null:0):l===2?(st===0?1:st===1?null:0):l===3?(st<=1?1:null):1;
+  if(v===1)yes.push(n.id);else if(v===0)no.push(n.id);});
+ yes.forEach(id=>{D.inf[id]=1;ANC[id].forEach(x=>{if(inScope(x)&&!(x in D.inf))D.inf[x]=1;});});
+ no.forEach(id=>{if(id in D.inf)return;D.inf[id]=0;DESC[id].forEach(x=>{if(inScope(x)&&!(x in D.inf))D.inf[x]=0;});});
+ D.phase=2;D.cur=nextQ();if(!D.cur)finishDiag();else{save();renderPlacement();}}
+function renderPlacement(){const el=$('#placement');const D=S.diag;
+ if(D&&D.phase===1){const gs=GROUPS.filter(g=>scope().some(n=>n.group===g));
+  el.innerHTML=`<div class="qcard" style="max-width:820px"><h2 style="font-size:40px">Step 1 of 2: rate each area</h2><p>A rough rating per area settles most of the map at once. Step 2 then checks only the borderline skills with yes/no questions. Leave an area blank if you're unsure.</p>
+  ${gs.map(g=>{const ex=STG.map(st=>{const f=scope().find(n=>n.group===g&&n.stage===st&&n.prio==='1')||scope().find(n=>n.group===g&&n.stage===st);return f?`${st}: ${esc(f.label)}`:'';}).filter(Boolean).join(' · ');
+   return`<div class="card" style="margin:10px 0;padding:14px 16px"><div class="row" style="justify-content:space-between"><b style="font-size:18px">${esc(g)}</b><span class="small mute">${ex}</span></div><div class="seg" style="margin-top:10px;flex-wrap:wrap">${LV.map((t,i)=>`<button data-g="${esc(g)}" data-l="${i}" class="${D.lv[g]===i?'on':''}">${t}</button>`).join('')}</div></div>`;}).join('')}
+  <div class="row" style="margin-top:16px"><button class="btn pri" id="lvgo">Continue to step 2</button><button class="btn" id="lvskip">Skip ratings: ask questions only</button></div></div>`;
+  el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const g=b.dataset.g,l=+b.dataset.l;D.lv[g]=D.lv[g]===l?null:l;save();renderPlacement();});
+  $('#lvgo').onclick=applyLevels;$('#lvskip').onclick=()=>{D.lv={};applyLevels();};return;}
+ if(!D||(D.phase!==1&&!D.cur&&!D.done)){el.innerHTML=`<div class="qcard"><h2 style="font-size:44px">Placement</h2><p>Two quick steps. First, rate the player in each area. Then answer yes/no questions on the borderline skills: can the player pass that skill's coach check? A <b>yes</b> also credits every skill underneath it, and a <b>no</b> rules out every skill that depends on it, so each question settles many skills at once.</p>
+  <p style="margin:18px 0 6px"><b>Age band</b> <span class="mute small">(skills more than one band ahead stay hidden)</span></p><div class="seg" style="flex-wrap:wrap">${BANDS.map(b=>`<button data-b="${b}" class="${S.band===b?'on':''}">${BAND[b].name}</button>`).join('')}</div>
+  <div class="pick" id="rolepick"><button data-r="outfield" class="${S.role==='outfield'?'on':''}"><b>Outfield player</b><span class="mute small">All areas except goalkeeping</span></button><button data-r="gk" class="${S.role==='gk'?'on':''}"><b>Goalkeeper</b><span class="mute small">Every area plus goalkeeping (from U-10)</span></button></div>
+  ${S.placed?'<p class="mute small">Retaking placement replaces the current progress. You can undo it afterwards.</p>':''}<button class="btn pri" id="startd">Start placement</button></div>`;
+  el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{S.role=b.dataset.r;S.plan=null;save();render();});
+  el.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{S.band=b.dataset.b;S.minutes=BAND[S.band].mins;S.plan=null;save();render();});
+  $('#startd').onclick=()=>{S.diag={phase:1,lv:{},inf:{},hist:[],asked:0,done:false,cur:null};save();renderPlacement();};return;}
+ if(D.done){const sc=scope();const m=sc.filter(n=>isM(n.id)).length,fr=sc.filter(n=>status(n.id)==='ready').length;
+  el.innerHTML=`<div class="qcard"><h2 style="font-size:44px">Placed in ${D.asked} questions</h2><div class="sumrow" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="stat"><b>${m}</b><span>skills mastered</span></div><div class="stat"><b>${fr}</b><span>ready to learn now</span></div><div class="stat"><b>${sc.length-m-fr}</b><span>still locked</span></div></div>
+  <p>The yellow skills on the map are the player's <b>knowledge frontier</b>: everything needed for them is in place. Placed skills count as <i>conditionally</i> mastered: if one fails its first review, it drops back to the frontier and its foundations get checked.</p>
+  <div class="row"><button class="btn pri" data-go="session">Plan today's session</button><button class="btn" data-go="map">See the map</button><button class="btn" id="again">Retake</button></div></div>`;
+  el.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>location.hash=b.dataset.go);$('#again').onclick=()=>{S.diag=null;save();renderPlacement();};return;}
+ const n=by[D.cur],tot=scope().length,res=Object.keys(D.inf).filter(inScope).length;
+ el.innerHTML=`<div class="qcard q"><div class="row small mute" style="justify-content:space-between"><span>Step 2 · question ${D.asked+1} · ${res} of ${tot} skills placed</span><span>${esc(n.group)} · ${esc(n.stage)}</span></div><div class="prog"><i style="width:${res/tot*100}%"></i></div>
+  <p class="mute" style="margin:0">Can the player do this reliably?</p><h2>${esc(n.label)}</h2><p>${esc(n.desc)}</p>
+  <div class="check"><b>Coach check:</b> ${esc(n.check)}</div><p class="mute small">e.g. ${esc(n.ex)}</p>
+  <div class="ans"><button class="btn ok" data-a="y">Yes</button><button class="btn no" data-a="n">No</button><button class="btn" data-a="u">Not sure</button></div>
+  <div class="row" style="margin-top:16px;justify-content:space-between"><button class="btn sm" id="back" ${D.hist.length?'':'disabled'}>Back</button><button class="btn sm" id="fin">Finish now (unknowns count as not yet)</button></div></div>`;
+ el.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>answer(b.dataset.a));
+ $('#back').onclick=()=>{if(!D.hist.length)return;D.inf=JSON.parse(D.hist.pop());D.asked--;D.cur=nextQ();save();renderPlacement();};
+ $('#fin').onclick=finishDiag;}
+
+/* progress */
+function renderProgress(){const el=$('#progress'),T=today(),sc=scope();const cnt=s=>sc.filter(n=>status(n.id)===s).length;
+ let h=`<h2 style="font-size:44px">Progress</h2><div class="sumrow"><div class="stat"><b>${cnt('m')+cnt('due')}</b><span>mastered of ${sc.length}</span></div><div class="stat"><b>${cnt('due')}</b><span>due for review</span></div><div class="stat"><b>${cnt('ready')+cnt('l')}</b><span>on the frontier</span></div><div class="stat"><b>${S.log.filter(x=>x.ok).length}</b><span>drills passed</span></div></div>`;
+ h+=`<div class="card"><h3 style="font-size:24px">By area</h3><div class="bars" style="margin-top:8px">`;
+ GROUPS.forEach(g=>{const ns=sc.filter(n=>n.group===g);if(!ns.length)return;const m=ns.filter(n=>isM(n.id)).length,f=ns.filter(n=>['ready','l'].includes(status(n.id))).length;
+  h+=`<div class="r"><span>${esc(g)}</span><span class="t"><i style="width:${m/ns.length*100}%;background:var(--m)"></i><i style="width:${f/ns.length*100}%;background:var(--ready)"></i></span><span class="v">${m}/${ns.length}</span></div>`;});
+ h+=`</div><div class="row small mute" style="margin-top:8px"><span><span class="dot" style="background:var(--m)"></span>mastered</span><span><span class="dot" style="background:var(--ready)"></span>ready to learn</span></div></div>`;
+ const days=Array.from({length:14},(_,i)=>sc.filter(n=>isM(n.id)&&(i===0?S.k[n.id].due<=T:S.k[n.id].due===T+i)).length),mx=Math.max(1,...days);
+ h+=`<div class="grid2"><div class="card"><h3 style="font-size:24px">Reviews coming up</h3><p class="mute small" style="margin:4px 0 0">Next 14 days; today includes overdue reviews</p><div class="cal">${days.map((v,i)=>`<div><span>${v||''}</span><i style="height:${v/mx*90}%"></i><span>${i===0?'Today':'+'+i}</span></div>`).join('')}</div></div>
+  <div class="card"><h3 style="font-size:24px">Recent drills</h3><div class="log">${S.log.length?S.log.slice(0,40).map(x=>`<div><span class="dot" style="background:${x.ok?'var(--m)':'var(--due)'};margin-top:7px"></span><span>${esc(by[x.id]?by[x.id].label:x.id)}</span><span class="mute" style="margin-left:auto;white-space:nowrap">${x.kind==='learn'?'new':'review'} · day ${x.day+1}</span></div>`).join(''):'<p class="mute">No drills recorded yet.</p>'}</div></div></div>`;
+ h+=`<div class="grid2"><div class="card"><h3 style="font-size:24px">Simulate time</h3><p class="small mute">Jump ahead to watch reviews fall due. This only moves the trainer's clock.</p><div class="row"><button class="btn" data-skip="1">Next day</button><button class="btn" data-skip="7">+1 week</button><button class="btn" data-skip="30">+30 days</button>${S.off?'<button class="btn" id="now">Back to real today</button>':''}</div></div>
+  <div class="card"><h3 style="font-size:24px">Save &amp; restore</h3><p class="small mute">Progress is saved in this browser. Copy it to keep a backup or move it to another device.</p><div class="row"><button class="btn" id="copy">Copy progress</button><button class="btn" id="reset">Reset everything</button></div><textarea id="imp" placeholder="Paste copied progress here" style="margin-top:10px"></textarea><button class="btn sm" id="doimp" style="margin-top:6px">Load pasted progress</button></div></div>`;
+ el.innerHTML=h;
+ el.querySelectorAll('[data-skip]').forEach(b=>b.onclick=()=>{snap();S.off+=+b.dataset.skip;save();render();toast(`Moved to day ${today()+1}`);});
+ const nw=$('#now');if(nw)nw.onclick=()=>{snap();S.off=0;save();render();};
+ $('#copy').onclick=()=>{navigator.clipboard.writeText(JSON.stringify(S)).then(()=>toast('Progress copied'),()=>{$('#imp').value=JSON.stringify(S);toast('Copy blocked: text placed in the box below');});};
+ const rs=$('#reset');rs.onclick=()=>{if(rs.dataset.arm){snap();S=fresh();save();render();toast('Reset. Undo is still available.');}else{rs.dataset.arm=1;rs.textContent='Press again to reset';rs.classList.add('no');}};
+ $('#doimp').onclick=()=>{try{const o=JSON.parse($('#imp').value);if(!o||o.v!==1||typeof o.k!=='object')throw 0;snap();S=o;save();render();toast('Progress loaded');}catch(e){toast('That text is not saved trainer progress');}};}
+
+/* how it works */
+function renderHow(){const ex='ps_double',f=FD[ex];const rows=Object.keys(f).sort((a,b)=>f[b]-f[a]);
+ const nE=N.reduce((a,n)=>a+n.pre.length,0),nC=N.reduce((a,n)=>a+Object.keys(n.enc).length,0),cited=N.filter(n=>n.src!=='judgement').length;
+ const ages=BANDS.map(b=>({b,c:N.filter(n=>n.age===b).length}));const mx=Math.max(...ages.map(a=>a.c));
+ $('#how').innerHTML=`<h2>How the trainer decides what to practise</h2>
+ <p>A good coach knows three things about every player: what they can do, what they're ready for next, and what they're starting to lose. The trainer keeps track of all three for each player, using a map of ${N.length} skills and an adaptive-learning engine modelled on expert-tutor systems such as Math Academy.</p>
+ <h3>1. The skill map: what comes first</h3><p>Each skill lists the skills it needs first: ${nE} links in all, with no loops, so there is always a valid order. The links cross areas: scanning leads to receiving on the half-turn, which leads to building from the back.</p>
+ <div class="card"><b>When each skill is introduced</b> <span class="mute small">(${cited} of ${N.length} skills cited to a page of the US Youth Soccer Player Development Model; the rest are marked as coach judgement)</span><div class="bars" style="margin-top:10px">${ages.map((a,i)=>`<div class="r"><span>${BAND[a.b].name}: ${esc(BAND[a.b].theme)}</span><span class="t"><i style="width:${a.c/mx*100}%;background:${AGEC[i]}"></i></span><span class="v">${a.c}</span></div>`).join('')}</div>
+ <p class="small mute" style="margin:8px 0 0">The model's age order checks the map: the build refuses any skill introduced at a younger age than one of its prerequisites. Fixing those clashes changed the prerequisite lists of 21 skills. For example, 1v1 attacking comes at U-8, before feints at U-10, so beating a defender no longer requires a feint.</p></div>
+ <h3>2. Age and role decide what is in play</h3><p>Pick the player's age band. Skills introduced more than one band ahead stay hidden, the session length and small-sided game follow the band, and the band's priority order (for U-6: fitness, technique, psychology, tactics) weights which new skills come first. Goalkeeping starts at U-10, when 6v6 brings in keepers, and everyone takes a turn in goal before specialising.</p>
+ <h3>3. Placement: finding the frontier fast</h3><p>The coach rates each area, from "new to it" to "expert". Yes/no questions then go to the borderline skill that splits the remaining unknowns most evenly. A yes credits everything underneath, a no rules out everything that depends on it, so a placement takes about 15 ratings and 20–30 questions instead of ${N.length}. Placed skills are only <i>conditionally</i> mastered. If one fails its first review, the trainer falls back: the skill returns to the frontier and its foundations are checked the next day.</p>
+ <h3>4. The frontier: what to learn next</h3><p>A skill is ready when all its prerequisites are mastered. New skills come only from this frontier, so the player always works just beyond what they can already do. The trainer avoids interference: it never schedules two new skills from the same area, or two that are directly linked, in one session. A failed new skill is halted and retried later. If it fails twice, its prerequisites get remedial reviews first.</p>
+ <h3>5. Spaced reviews with implicit credit</h3><p>Mastered skills come back for review at growing intervals (${IV.join(', ')} days), scaled by the player's own learning speed on that skill: 0.5× for skills they find hard, up to 2× for easy ones. Many skills <b>encompass</b> simpler ones (${nC} weighted links), so passing an advanced drill sends fractional credit down to its parts. Credit that arrives early in an interval is discounted. Skills the player finds hard always get an explicit review rather than borrowed credit. Failing a skill brings forward the advanced skills that rely on it.</p>
+ <div class="card"><b>Worked example: one passed rep of ${esc(by[ex].label)} gives:</b><div class="bars flow" style="margin-top:10px">${rows.map(c=>`<div class="r"><span>${esc(by[c].label)}</span><span class="t"><i style="width:${f[c]*100}%;background:var(--m)"></i></span><span class="v">${pct(f[c])}</span></div>`).join('')}</div><p class="small mute" style="margin:8px 0 0">Weights multiply along the chain and stop below 10%.</p></div>
+ <h3>6. The session: drills, then a game</h3><p>Choose the time available. New skills come first. Due reviews are then compressed: the planner picks the drills whose implicit credit covers the most due reviews, so one passed drill can clear several. Every drill card states its <b>opposition level</b>, which rises as a skill matures: none, then passive, then semi-active, then full opposition inside a game. This is the Dutch progressive-resistance idea. The session always ends with the band's small-sided game, played with a condition that rewards the day's new skills. Up to U-10 it covers two moments of the game, attacking and defending; from U-11 it covers all four, including both transitions.</p>
+ <h3>Sources</h3>
+ <ul class="small">
+ <li><b>US Youth Soccer, Player Development Model (2014)</b>: age bands, formats, ball sizes, session lengths, priority order by band, and when each skill is introduced (cited per skill by page).</li>
+ <li><b>U.S. Soccer, Game Models</b> (ussoccer.com): two moments of the game to U-10, four from U-11.</li>
+ <li><b>KNVB Dutch youth development</b>, as summarised by hobbit.football (a secondary source): 4v4 as the smallest complete game, progressive resistance, roughly 75% of training in game forms, and two-footedness as the base of technique.</li>
+ <li><b>Math Academy, "How Our AI Works"</b>: knowledge graph, encompassings, fractional implicit repetition, diagnostic placement, the knowledge frontier, repetition compression, interference and remediation.</li>
+ <li>JFA "Players First" was read for its child-centred principle; its curriculum is in handbooks not on the page. Barça Innovation Hub's article blocked automated access, so it was not used.</li></ul>
+ <h3>Limits</h3><p>The prerequisite links, encompassing weights, priorities and coach checks are coaching judgement checked against the sources above, not measured data. Coach checks are guides: judge them at the player's age and level. The 2014 model introduces heading at U-10 with a soft ball and small amounts of practice. Many federations now restrict heading for younger players, so follow your federation's current rules.</p>`;}
+
+/* ---------- map ---------- */
+const svg=$('#svg'),VW=$('#vw'),NS='http://www.w3.org/2000/svg';
+const CW=178,NW=158,NH=36,RH=44,LX=150,TOP=40;const pos={};let lanesH=0;const laneTop={};
+(function layout(){let y=TOP;GROUPS.forEach(g=>{const cells={};N.filter(n=>n.group===g).forEach(n=>{(cells[depth[n.id]]=cells[depth[n.id]]||[]).push(n);});
+ const mx=Math.max(...Object.values(cells).map(a=>a.length));laneTop[g]=[y,mx*RH+16];
+ Object.entries(cells).forEach(([d,arr])=>{arr.sort((a,b)=>(a.prio||'9').localeCompare(b.prio||'9')||a.label.localeCompare(b.label));arr.forEach((n,i)=>{pos[n.id]={x:LX+(+d)*CW+NW/2,y:y+8+i*RH+NH/2};});});y+=mx*RH+16;});lanesH=y;})();
+const MAXD=Math.max(...Object.values(depth));const W=LX+(MAXD+1)*CW;
+const red=[];N.forEach(n=>n.pre.forEach(p=>{if(!n.pre.some(q=>q!==p&&ANC[q].has(p)))red.push([p,n.id]);}));
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;};
+const nodeEl={},edgeEl=[];
+(function draw(){GROUPS.forEach((g,i)=>{const[y,h]=laneTop[g];VW.appendChild(el('rect',{class:'lane'+(i%2?' alt':''),x:0,y,width:W,height:h}));const t=el('text',{class:'lanelbl',x:12,y:y+22});t.textContent=g;VW.appendChild(t);});
+ [['Foundation',0,2],['Development',3,5],['Advanced',6,MAXD]].forEach(([nm,a,b])=>{const t=el('text',{class:'stagelbl',x:LX+a*CW,y:24});t.textContent=nm+' →';VW.appendChild(t);
+  if(a)VW.appendChild(el('line',{x1:LX+a*CW-10,x2:LX+a*CW-10,y1:30,y2:lanesH,stroke:'var(--line)','stroke-width':2,'stroke-dasharray':'6 6'}));});
+ red.forEach(([s,t])=>{const a=pos[s],b=pos[t];const x1=a.x+NW/2,x2=b.x-NW/2,mx=(x1+x2)/2;const p=el('path',{class:'e',d:`M${x1},${a.y} C${mx},${a.y} ${mx},${b.y} ${x2},${b.y}`});p.dataset.s=s;p.dataset.t=t;VW.appendChild(p);edgeEl.push(p);});
+ N.forEach(n=>{const p=pos[n.id];const g=el('g',{class:'n',transform:`translate(${p.x-NW/2},${p.y-NH/2})`,tabindex:0,role:'button','aria-label':n.label});
+  const r=el('rect',{width:NW,height:NH,rx:8});g.appendChild(r);
+  const words=n.label.split(' ');const lines=[];let l='';words.forEach(w=>{if((l+' '+w).trim().length>24){lines.push(l.trim());l=w;}else l+=' '+w;});lines.push(l.trim());
+  lines.slice(0,2).forEach((ln,i,arr)=>{const t=el('text',{x:NW/2,y:NH/2+4+(i-(arr.length-1)/2)*12,'text-anchor':'middle'});t.textContent=ln;g.appendChild(t);});
+  if(n.prio==='1')g.appendChild(el('circle',{cx:NW-7,cy:7,r:3.5,fill:'currentColor'}));
+  g.addEventListener('click',ev=>{ev.stopPropagation();if(!moved)select(n.id);});g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();select(n.id);}});
+  VW.appendChild(g);nodeEl[n.id]=g;});})();
+let cmode='status',sel=null;const AGEC=['#d8f3dc','#b7e4c7','#74c69d','#40916c','#2d6a4f','#1b4332','#081c15'];
+function paintMap(){N.forEach(n=>{const g=nodeEl[n.id],s=status(n.id);const r=g.firstChild;let fill,ink;
+ if(cmode==='status'){fill=ST[s].c;ink=ST[s].ink;}else if(cmode==='age'){fill=AGEC[BI[n.age]];ink=BI[n.age]<3?'#13201a':'#fff';}else{fill=GC[n.group];ink='#fff';}
+ r.setAttribute('fill',fill);g.style.color=ink;g.querySelectorAll('text').forEach(t=>t.setAttribute('fill',ink));
+ g.classList.toggle('out',s==='out'||s==='later');g.classList.toggle('due',s==='due'&&cmode==='area');});
+ $('#legend').innerHTML=cmode==='age'?BANDS.map((b,i)=>`<span><span class="dot" style="background:${AGEC[i]};outline:1px solid #0003"></span>${BAND[b].name}</span>`).join('')+'<span class="mute">introduced at (US Youth Soccer PDM)</span>':cmode==='status'?['m','due','ready','l','locked','later'].map(s=>`<span><span class="dot" style="background:${ST[s].c}"></span>${ST[s].t}</span>`).join('')+'<span>● priority 1</span>':GROUPS.map(g=>`<span><span class="dot" style="background:${GC[g]}"></span>${esc(g)}</span>`).join('');}
+let tx=0,ty=0,sc=1;const apply=()=>VW.setAttribute('transform',`translate(${tx},${ty}) scale(${sc})`);
+function fit(){const vw=svg.clientWidth;if(!vw)return;sc=Math.min(1.1,Math.max(0.35,(vw-20)/W));tx=Math.max(10,(vw-W*sc)/2);ty=56;apply();}
+function zoomAt(f,mx,my){tx=mx-(mx-tx)*f;ty=my-(my-ty)*f;sc*=f;apply();}
+svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();if(e.ctrlKey||e.metaKey)zoomAt(e.deltaY<0?1.12:1/1.12,e.clientX-r.left,e.clientY-r.top);else{tx-=e.deltaX;ty-=e.deltaY;apply();}},{passive:false});
+let moved=false;const ptr=new Map();let pinch=0;
+svg.addEventListener('pointerdown',e=>{ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;svg.classList.add('drag');if(ptr.size===2){const[a,b]=[...ptr.values()];pinch=Math.hypot(a.x-b.x,a.y-b.y);}});
+svg.addEventListener('pointermove',e=>{const p=ptr.get(e.pointerId);if(!p)return;
+ if(ptr.size===2){p.x=e.clientX;p.y=e.clientY;const[a,b]=[...ptr.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);if(pinch){const r=svg.getBoundingClientRect();zoomAt(d/pinch,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);}pinch=d;moved=true;return;}
+ const dx=e.clientX-p.x,dy=e.clientY-p.y;if(Math.abs(dx)+Math.abs(dy)>3){moved=true;if(!svg.hasPointerCapture(e.pointerId))svg.setPointerCapture(e.pointerId);}if(moved){tx+=dx;ty+=dy;apply();}p.x=e.clientX;p.y=e.clientY;});
+const up=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pinch=0;if(!ptr.size)svg.classList.remove('drag');};
+svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+svg.addEventListener('click',()=>{if(!moved)clearSel();});
+$('#zin').onclick=()=>zoomAt(1.25,svg.clientWidth/2,svg.clientHeight/2);$('#zout').onclick=()=>zoomAt(0.8,svg.clientWidth/2,svg.clientHeight/2);$('#zfit').onclick=fit;
+function clearSel(){sel=null;$('#panel').classList.remove('on');Object.values(nodeEl).forEach(g=>g.classList.remove('dim','sel'));edgeEl.forEach(p=>p.classList.remove('dim','hi','hiD'));}
+function select(id,center){sel=id;const A=ANC[id],D=DESC[id];
+ N.forEach(n=>{const g=nodeEl[n.id];g.classList.toggle('sel',n.id===id);g.classList.toggle('dim',n.id!==id&&!A.has(n.id)&&!D.has(n.id));});
+ edgeEl.forEach(p=>{const s=p.dataset.s,t=p.dataset.t;const u=(A.has(s)||s===id)&&(A.has(t)||t===id),d=(D.has(s)||s===id)&&(D.has(t)||t===id);p.classList.toggle('hi',u);p.classList.toggle('hiD',d&&!u);p.classList.toggle('dim',!u&&!d);});
+ if(center){sc=Math.max(sc,0.9);const p=pos[id];tx=svg.clientWidth/2-p.x*sc-(svg.clientWidth>700?170:0);ty=svg.clientHeight/3-p.y*sc;apply();}
+ panel(id);}
+function lk(id,w){const s=status(id);return`<button class="link" data-sel="${id}"><span class="dot" style="background:${ST[s].c}"></span>${esc(by[id].label)}${w!=null?`<span class="w">${pct(w)}</span>`:''}</button>`;}
+function panel(id){const n=by[id],s=status(id),k=S.k[id];const P=$('#panel');
+ let h=`<button class="x" aria-label="Close">×</button><h2>${esc(n.label)}</h2><div class="small mute" style="margin:6px 0 10px">${esc(n.group)} · ${esc(n.stage)} · ${prioTxt(n.prio)}</div>
+ <span class="badge" style="background:${ST[s].c};color:${ST[s].ink}">${ST[s].t}</span> <span class="small mute">${esc(dueTxt(id))}${k&&k.s==='m'&&k.p?` · ${pct(k.p)} implicit credit banked`:''}</span>
+ <div class="small" style="margin-top:8px"><b>Introduced at:</b> ${esc(ageTxt(n))}</div>${k&&k.s==='m'&&k.sp&&k.sp!==1?`<div class="small mute">Learning speed on this skill: ${k.sp.toFixed(2)}×</div>`:''}${k&&k.c?'<div class="small mute">Placed, not yet confirmed by a review</div>':''}<p style="margin:12px 0 0">${esc(n.desc)}</p><div class="box"><b>Example:</b> ${esc(n.ex)}</div><div class="box" style="border-left:4px solid var(--ready)"><b>Coach check:</b> ${esc(n.check)}</div>`;
+ if(n.pre.length)h+=`<h3>Needs first</h3>${n.pre.map(x=>lk(x)).join('')}`;
+ if(n.post.length)h+=`<h3>Unlocks</h3>${n.post.map(x=>lk(x)).join('')}`;
+ const e=Object.keys(n.enc);if(e.length)h+=`<h3>Practising it also reviews</h3>${e.sort((a,b)=>n.enc[b]-n.enc[a]).map(x=>lk(x,n.enc[x])).join('')}`;
+ const eb=Object.keys(n.encBy);if(eb.length)h+=`<h3>Also reviewed by practising</h3>${eb.map(x=>lk(x,n.encBy[x])).join('')}`;
+ h+=`<h3>Set status</h3><div class="row">${isM(id)?'<button class="btn sm" id="pm0">Mark not learned</button>':'<button class="btn sm ok" id="pm1">Mark mastered</button>'}</div>`;
+ P.innerHTML=h;P.classList.add('on');P.scrollTop=0;
+ P.querySelector('.x').onclick=clearSel;P.querySelectorAll('[data-sel]').forEach(b=>b.onclick=()=>select(b.dataset.sel,true));
+ const m1=$('#pm1'),m0=$('#pm0');if(m1)m1.onclick=()=>{setMastered(id,true);select(id);};if(m0)m0.onclick=()=>{setMastered(id,false);select(id);};}
+$('#cmode').querySelectorAll('button').forEach(b=>b.onclick=()=>{cmode=b.dataset.m;$('#cmode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));paintMap();});
+$('#search').addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim();clearSel();if(!q)return;const hits=N.filter(n=>n.label.toLowerCase().includes(q));
+ N.forEach(n=>nodeEl[n.id].classList.toggle('dim',!hits.includes(n)));edgeEl.forEach(p=>p.classList.add('dim'));});
+$('#search').addEventListener('keydown',e=>{if(e.key==='Enter'){const q=e.target.value.toLowerCase().trim();const h=N.find(n=>n.label.toLowerCase().includes(q));if(h)select(h.id,true);}});
+
+/* ---------- routing ---------- */
+const VIEWS=['session','map','placement','progress','how'];let fitted=false;
+function route(){let v=location.hash.slice(1);if(!VIEWS.includes(v))v=S.placed?'session':'placement';
+ VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));
+ if(v==='map'&&!fitted){fit();fitted=true;}}
+function render(){header();renderSession();renderPlacement();renderProgress();renderHow();paintMap();if(sel)panel(sel);}
+$('#role').onchange=e=>{snap();S.role=e.target.value;S.plan=null;save();render();if(S.role==='gk'&&!gkOK())toast('Goalkeeping starts at U-10, with 6v6 (US Youth Soccer PDM p35)');};
+$('#band').onchange=e=>{snap();S.band=e.target.value;S.minutes=BAND[S.band].mins;S.plan=null;save();render();};
+window.addEventListener('hashchange',route);
+const ro=new ResizeObserver(()=>{if($('#v-map').classList.contains('on')&&!sel)fit();});ro.observe(svg);
+render();route();
+}
+</script></body></html>

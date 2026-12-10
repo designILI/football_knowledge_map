@@ -10,7 +10,7 @@ Agility & change of direction,skill,Movement,Foundation,1,"Decelerating, plantin
 Jumping & landing,skill,Movement,Foundation,2,One- and two-footed take-off and safe landing.
 Core & body strength,skill,Movement,Foundation,2,Trunk and leg strength to hold position in contact.
 Aerobic endurance,skill,Movement,Foundation,2,Sustaining effort across a full match.
-Repeated sprint ability,skill,Movement,Foundation,2,Recovering fast enough to sprint again and again.
+Repeated sprint ability,skill,Movement,Development,2,Recovering fast enough to sprint again and again.
 Foot surfaces,concept,Ball mastery,Foundation,1,"Inside, outside, sole, laces and heel each move the ball differently."
 Toe taps & sole rolls,subskill,Ball mastery,Development,2,Light alternating sole contacts to keep the ball under control.
 Inside–outside touches,subskill,Ball mastery,Development,2,Moving the ball side to side with inside then outside of one foot.
@@ -71,37 +71,37 @@ Volley,skill,Shooting,Advanced,,Striking the ball before it bounces.
 Half-volley,skill,Shooting,Advanced,,Striking just as the ball rises off the ground.
 Curled finish,skill,Shooting,Advanced,2,Bending the ball around the keeper into the far corner.
 Chip finish,subskill,Shooting,Advanced,,Lifting the ball over an advancing keeper.
-Weak-foot finishing,skill,Shooting,Advanced,1,Finishing with the weaker foot.
+Weak-foot finishing,skill,Shooting,Development,1,Finishing with the weaker foot.
 Finishing 1v1 vs keeper,skill,Shooting,Advanced,1,"Choosing to shoot early, round, or chip when through on goal."
 Long-range shooting,skill,Shooting,Advanced,2,Scoring from 20 m+ with power and accuracy.
-Attacking header,skill,Shooting,Development,2,"Heading towards goal, ideally downward."
+Attacking header,skill,Shooting,Advanced,2,"Heading towards goal, ideally downward."
 Penalty kick,skill,Shooting,Advanced,2,Consistent routine and placement from 11 m.
 Direct free kick,skill,Shooting,Advanced,,Bending or driving a dead ball over/around a wall.
 Heading technique,skill,Heading,Development,2,"Forehead contact, eyes open, neck firm. Follow your national body's youth heading guidelines (limited/no heading for young players)."
 Jumping header,skill,Heading,Development,2,Timing a jump to meet the ball at the highest point.
 Power & direction heading,skill,Heading,Development,2,Using neck and trunk to direct the header with force.
 Flick-on,subskill,Heading,Development,,Glancing the ball backwards to extend its path.
-Defensive header,skill,Heading,Development,2,"Heading high, far and wide to clear danger."
-Aerial duel,skill,Heading,Development,2,"Winning headers under physical contest, legally."
-Defensive stance,skill,Defending,Foundation,1,"Side-on, knees bent, weight on balls of the feet."
+Defensive header,skill,Heading,Advanced,2,"Heading high, far and wide to clear danger."
+Aerial duel,skill,Heading,Advanced,2,"Winning headers under physical contest, legally."
+Defensive stance,skill,Defending,Development,1,"Side-on, knees bent, weight on balls of the feet."
 Closing down,skill,Defending,Development,1,Sprinting to the ball carrier then slowing to arrive balanced.
 Jockeying,skill,Defending,Development,1,"Backing off at arm's length, delaying the attacker."
 Showing one way,skill,Defending,Development,1,Angling the body to force the attacker to the weaker side or touchline.
 Poke tackle,subskill,Defending,Development,2,Toe-poking the ball away when it's exposed.
 Block tackle,skill,Defending,Development,2,Putting the inside of the foot through the ball with body weight.
 Tackle timing,skill,Defending,Development,1,Choosing the moment to tackle: on a heavy touch or when the ball is exposed.
-Slide tackle,skill,Defending,Development,,Sliding to win or block the ball as a last resort.
+Slide tackle,skill,Defending,Advanced,,Sliding to win or block the ball as a last resort.
 Interception,skill,Defending,Development,1,Reading and stepping in front of a pass.
 Physical duel / shoulder charge,skill,Defending,Development,2,Using legal shoulder-to-shoulder contact to win the ball.
 Recovery run,skill,Defending,Development,2,Sprinting back goal-side after losing position.
-1v1 defending,skill,Defending,Development,1,"Combining stance, showing and timing to stop an attacker."
+1v1 defending,skill,Defending,Advanced,1,"Combining stance, showing and timing to stop an attacker."
 Marking (goal-side),skill,Defending,Development,1,"Staying between opponent and goal, seeing ball and player."
-Blocking shots & crosses,skill,Defending,Development,2,"Getting body in line to block, arms behind."
+Blocking shots & crosses,skill,Defending,Advanced,2,"Getting body in line to block, arms behind."
 Clearances,skill,Defending,Advanced,2,"Getting the ball high, far and wide when under pressure."
 GK set position,skill,Goalkeeping,Foundation,1,"Ready stance: feet shoulder-width, weight forward, hands ready."
-W / contour catch,skill,Goalkeeping,Foundation,1,Catching chest-height and above with thumbs-behind-ball W shape.
-Scoop catch (low balls),skill,Goalkeeping,Foundation,1,Getting body behind ground and low balls and scooping them up.
-GK footwork,skill,Goalkeeping,Foundation,1,Shuffles and crossovers to stay set while moving across goal.
+Catching (diamond & W grip),skill,Goalkeeping,Development,1,Catching chest-height and above with thumbs-behind-ball W shape.
+Scoop catch (low balls),skill,Goalkeeping,Development,1,Getting body behind ground and low balls and scooping them up.
+GK footwork,skill,Goalkeeping,Development,1,Shuffles and crossovers to stay set while moving across goal.
 Positioning & angles,concept,Goalkeeping,Development,1,Positioning on the line between ball and goal centre and closing angles.
 Collapse dive,skill,Goalkeeping,Development,1,Dropping sideways onto the ball for shots close to the body.
 Extension dive,skill,Goalkeeping,Development,1,Pushing off the near foot to reach shots towards corners.
@@ -116,14 +116,14 @@ Commanding the box,skill,Goalkeeping,Development,2,Organising defenders and domi
 Penalty saving,skill,Goalkeeping,Development,,"Reading the taker's run-up and hips, staying big."
 Sweeper-keeper,skill,Goalkeeping,Advanced,2,Coming off the line to clear balls played behind a high line.
 Scanning (checking shoulders),skill,Awareness,Foundation,1,Looking around before receiving to build a picture of the field.
-Judging ball flight,skill,Awareness,Foundation,2,Predicting where a high or bouncing ball will land.
+Judging ball flight,skill,Awareness,Development,2,Predicting where a high or bouncing ball will land.
 Recognising space,concept,Awareness,Foundation,1,Seeing where gaps and free areas are on the pitch.
 Reading body cues,skill,Awareness,Foundation,2,"Reading opponents' hips, plant foot and eyes to predict actions."
 Reading teammates' runs,skill,Awareness,Foundation,1,Seeing when and where a teammate will run.
 Anticipation,skill,Awareness,Development,1,Moving before the ball is played based on what you read.
 "Decision-making: pass, dribble or shoot",skill,Awareness,Advanced,1,Choosing the best option at the right time.
 Support angles,principle,Tactics – individual,Development,1,Offering a passing angle off the ball carrier's line of pressure.
-"Creating space (check away, check back)",skill,Tactics – individual,Foundation,1,"Moving away from the ball to pull a marker, then returning to receive."
+"Checking runs (check away, check back)",skill,Tactics – individual,Development,1,"Moving away from the ball to pull a marker, then returning to receive."
 Off-the-ball runs,skill,Tactics – individual,Development,1,Well-timed runs into space to receive or drag defenders.
 Timing runs to stay onside,skill,Tactics – individual,Development,2,Bending or delaying runs to stay level until the pass.
 Width & depth,principle,Tactics – individual,Development,1,Stretching the opponent wide and long to open space.
@@ -136,7 +136,7 @@ Formations,concept,Team tactics,Advanced,2,"How players are arranged (4-3-3, 4-4
 Lines & half-spaces,concept,Team tactics,Advanced,1,"Seeing the opponent's lines (defence, midfield, attack) and the channels between them."
 Principles of attack,principle,Team tactics,Advanced,1,"Penetration, support, width, mobility, improvisation."
 Principles of defence,principle,Team tactics,Development,1,"Pressure, cover, balance, delay, compactness."
-Cover & balance,skill,Team tactics,Development,1,Second defender covers the first; third balances the far side.
+Cover & balance,skill,Team tactics,Advanced,1,Second defender covers the first; third balances the far side.
 Compactness & shape,principle,Team tactics,Advanced,1,Keeping short distances between and across lines.
 Back-line unit & offside trap,skill,Team tactics,Advanced,2,Stepping up and dropping as one line.
 Zonal vs man marking,concept,Team tactics,Advanced,2,"Defending spaces vs. defending specific players, and hybrids."
@@ -149,15 +149,61 @@ Counter-attacking,skill,Team tactics,Advanced,1,Attacking fast before the oppone
 Counter-pressing,skill,Team tactics,Advanced,2,Pressing instantly after losing the ball to win it back high.
 Overloads & superiority,principle,Team tactics,Advanced,2,Creating extra numbers or better positions in one area.
 Game management,skill,Team tactics,Advanced,2,Adapting tempo and risk to the score and time.
-Throw-in technique,skill,Set pieces,Foundation,2,"Legal throw: both feet down, both hands, from behind the head."
+Throw-in technique,skill,Set pieces,Development,2,"Legal throw: both feet down, both hands, from behind the head."
 Corner delivery,skill,Set pieces,Advanced,2,Inswinging/outswinging corners into target zones.
 Attacking corners,skill,Set pieces,Advanced,2,"Runs, screens and timing to score from corners."
 Defending corners,skill,Set pieces,Advanced,2,Zonal and man assignments for defending corners.
 Free-kick routines,skill,Set pieces,Advanced,,Rehearsed indirect and direct free-kick patterns.
 Defending free kicks (the wall),skill,Set pieces,Development,,Keeper sets the wall; players hold line and jump together.
-Communication,skill,Mental,Foundation,1,"Short, clear, early calls: 'man on', 'time', 'keeper'."
+Communication,skill,Social,Foundation,1,"Short, clear, early calls: 'man on', 'time', 'keeper'."
 Concentration,skill,Mental,Foundation,2,Staying switched on through stoppages and long spells.
 Composure under pressure,skill,Mental,Foundation,1,Staying calm and executing when the stakes are high.
 Resilience after mistakes,skill,Mental,Foundation,2,Recovering quickly from errors.
 Courage in challenges,skill,Mental,Foundation,2,"Willingness to block, head and go into duels safely."
-Leadership & organising,skill,Mental,Advanced,,Organising teammates and setting standards.
+Leadership & organising,skill,Social,Advanced,,Organising teammates and setting standards.
+Warm-up & cool-down routine,skill,Movement,Foundation,2,"Preparing the body with movement and ball work, then cooling down; FIFA 11+ for older players."
+"Recovery, sleep & nutrition",concept,Movement,Development,,"Rest, sleep, food and hydration that let training turn into improvement."
+Take-over,skill,Passing,Advanced,2,"Dribbler and teammate cross paths; the teammate takes the ball, or the dribbler keeps it as a dummy."
+Double pass,subskill,Passing,Advanced,,Two wall passes in a row with the same partner to beat two defenders.
+Heel & flick passes,subskill,Passing,Advanced,,"Short passes with the heel or a flick of the outside of the foot, often to a runner behind."
+Dummy (letting the ball run),subskill,Passing,Advanced,,"Shaping to receive, then letting the ball run through to a teammate."
+Scissor & bicycle kicks,skill,Shooting,Advanced,,Airborne volleys struck sideways or overhead.
+Diving header,subskill,Heading,Advanced,,Launching horizontally to head a low cross.
+Tracking runners,skill,Defending,Development,2,Following an opponent's run so they can't receive free.
+Recovering to the set position,skill,Goalkeeping,Development,2,Getting up and set again quickly after going down.
+Reading numbers up and down,skill,Awareness,Foundation,2,Spotting where your team has more or fewer players than the opponents.
+Switching systems in a game,skill,Team tactics,Advanced,,Playing at least two systems and changing between them during play.
+Fair play & sportsmanship,skill,Social,Foundation,1,"Playing by the rules and respecting teammates, opponents and referees."
+Reviewing your own game,skill,Mental,Foundation,,"Reflecting on what worked, at half-time and after matches, later with video."
+"Goal setting, imagery & self-talk",skill,Mental,Foundation,,"Mental routines to prepare, focus and bounce back."
+"Movement basics: run, jump, throw, catch, kick",skill,Movement,Foundation,1,"Lots of different movements, often with a ball or hoop, before any football technique."
+Chasing & dodging games,skill,Movement,Foundation,2,"Tag games that build quick feet, stopping and swerving without being told how."
+"Ball feeling: hands, feet, whole body",skill,Ball mastery,Foundation,1,"Getting used to the ball with every body part: rolling, throwing, catching, sitting on it, steering it."
+Bells (foot-to-foot taps),subskill,Ball mastery,Development,2,Tapping the ball quickly between the insides of both feet.
+Push-pull,subskill,Ball mastery,Development,2,Pushing the ball forward with the laces and pulling it back with the sole.
+Swipes (sole across the body),subskill,Ball mastery,Development,2,"Rolling the ball sideways across the body with the sole, then the outside."
+L-turn,subskill,Ball mastery,Development,2,"Pull back with the sole, then push behind the standing leg with the inside of the same foot."
+Ronaldo chop,subskill,Ball mastery,Advanced,,Chopping the ball behind the standing leg with the inside of the other foot.
+Roulette (Zidane / Maradona turn),subskill,Ball mastery,Development,,"A 360° spin using the sole of one foot then the other, shielding the ball while turning."
+Stop-and-go,subskill,Dribbling,Advanced,2,"Stopping the ball dead with the sole, then exploding away again."
+Receiving across the body (back foot),skill,Receiving,Development,1,Letting the ball run across you to take it with the foot farther from the passer.
+Turning in two touches,skill,Receiving,Advanced,2,"First touch to turn the chest into new space, second touch to go."
+Playing 2v2: attack and defend with a partner,skill,Tactics – individual,Advanced,1,"The smallest real game: decide alone or together, win the ball back, score."
+Rondos (keep-away in a circle),skill,Team tactics,Development,1,Possession in a small space with players holding positions around defenders in the middle.
+Triangles & diamonds,concept,Team tactics,Development,1,Making passing shapes so the ball always has two ways to go.
+Positional play (juego de posición),principle,Team tactics,Advanced,2,Occupying space in a structured way so the free player can be found between lines.
+Knowing every position,concept,Team tactics,Advanced,2,"Knowing the job, references and duties of other positions, not just your own."
+Loving the game,skill,Mental,Foundation,1,Wanting to play again and again; enjoyment comes first at every age.
+"Brave to try, OK to fail",skill,Mental,Foundation,1,"Trying new things without fear, and seeing mistakes as part of learning."
+Creativity,skill,Mental,Advanced,1,Finding your own solutions instead of following a script.
+Confidence on the ball,skill,Mental,Advanced,1,Wanting the ball and believing you can keep it.
+Practising on your own,skill,Mental,Development,2,"Daily solo ball work, about 15 minutes, at home or in the park."
+Handling winning and losing,skill,Mental,Foundation,2,Being a good winner and a good loser; learning from both.
+Playing with others,skill,Social,Foundation,1,"Sharing the ball, taking turns and playing with any team-mate, not just friends."
+Listening & copying a demo,skill,Social,Foundation,1,"Watching a demo, listening, and copying what the coach shows."
+Being a good team-mate,skill,Social,Foundation,1,"Encouraging others, celebrating together, helping after mistakes."
+Giving & taking feedback,skill,Social,Development,2,"Telling team-mates what helps in a kind, specific way, and accepting their ideas too."
+Speaking up when hurt or ill,skill,Healthy habits,Foundation,1,Telling an adult straight away when something hurts or you feel unwell.
+Being ready to play,skill,Healthy habits,Foundation,2,"Shin pads, water bottle, right shoes, on time."
+Eating for energy,skill,Healthy habits,Foundation,2,"Staple food for energy, protein and dairy for growing, fruit and veg for staying well."
+Sleep & screen time,skill,Healthy habits,Foundation,2,Enough sleep to grow and learn; screens off before bed.
