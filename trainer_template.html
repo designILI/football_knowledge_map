@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Football skills trainer</title>
-<meta name="claude:search" content="An adaptive football (soccer) training planner built on a 162-skill prerequisite map. A short placement test finds what a player can already do; the app then plans each day's session from their knowledge frontier and spaced-repetition reviews, giving implicit credit when an advanced drill also practises simpler skills. Pitch-green skill tree, session cards with pass/not-yet buttons, and progress charts.">
+<meta name="claude:search" content="An adaptive football (soccer) training planner built on a 208-skill prerequisite map, with a drill and demo-video search for every skill. A short placement test finds what a player can already do; the app then plans each day's session from their knowledge frontier and spaced-repetition reviews, giving implicit credit when an advanced drill also practises simpler skills. Pitch-green skill tree, session cards with pass/not-yet buttons, and progress charts.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -320,7 +320,7 @@ function renderSession(){const el=$('#session');const T=today();
   <div class="row small"><span class="badge" style="background:${col};color:#fff">${t.kind==='learn'?'New skill':'Review'}</span><span class="mute">${esc(n.group)} · ${t.kind==='learn'?LEARN:REV} min</span></div>
   <h3><button class="link" style="font:inherit;padding:0" data-open="${t.id}">${esc(n.label)}</button></h3>
   <div class="why">${whyHTML(t)}</div>
-  <dl class="drill"><dt>What it is</dt><dd>${esc(n.desc)}</dd><dt>Drill it</dt><dd>${esc(n.ex)}</dd><dt>Opposition</dt><dd>${esc(oppTxt(t))}</dd><dt>Pass if</dt><dd><b>${esc(n.check)}</b></dd></dl>
+  <dl class="drill"><dt>What it is</dt><dd>${esc(n.desc)}</dd><dt>Drill it</dt><dd>${n.drill?`<b>${esc(n.drill.name)}.</b> ${esc(n.drill.setup)} ${esc(n.drill.how)}<br><span class="mute">Keys: ${esc(n.drill.points.join(' · '))}</span><br><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(n.drill.video)}">Watch demos on YouTube</a>`:esc(n.ex)}</dd><dt>Opposition</dt><dd>${esc(oppTxt(t))}</dd><dt>Pass if</dt><dd><b>${esc(n.check)}</b></dd></dl>
   ${t.done?resultHTML(t):`<div class="row"><button class="btn ok" data-pass="${i}">Passed</button><button class="btn no" data-fail="${i}">Not yet</button></div>`}</div></article>`;});
  if(p.game){const nb=p.tasks.filter(t=>t.kind==='learn').map(t=>by[t.id].label);const four=BI[S.band]>=BI.U12;
   h+=`<article class="task"><div class="num" style="background:var(--pitch)">${p.tasks.length+1}</div><div><div class="row small"><span class="badge" style="background:var(--pitch);color:#fff">Game</span><span class="mute">${p.game} min</span></div>
