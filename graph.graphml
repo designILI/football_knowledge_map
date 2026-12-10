@@ -1,0 +1,1617 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="category" for="node" attr.name="category" attr.type="string"/>
+<key id="type" for="node" attr.name="type" attr.type="string"/>
+<key id="paper" for="node" attr.name="paper" attr.type="string"/>
+<key id="tier" for="node" attr.name="tier" attr.type="string"/>
+<key id="description" for="node" attr.name="description" attr.type="string"/>
+<key id="relation" for="edge" attr.name="relation" attr.type="string"/>
+<graph edgedefault="directed">
+<node id="lw_rules">
+<data key="label">Basic laws of the game</data>
+<data key="category">Laws</data>
+<data key="type">law</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Ball in/out of play, goals, restarts and the roles of referee and assistants.</data>
+</node>
+<node id="lw_fouls">
+<data key="label">Fouls &amp; fair challenges</data>
+<data key="category">Laws</data>
+<data key="type">law</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">What makes a challenge careless, reckless or excessive force, and handball basics.</data>
+</node>
+<node id="lw_offside">
+<data key="label">Offside law</data>
+<data key="category">Laws</data>
+<data key="type">law</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">A player is offside if involved in play while nearer the goal line than ball and second-last defender when passed to.</data>
+</node>
+<node id="mv_balance">
+<data key="label">Balance &amp; body control</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Staying stable on one leg and while moving, the base of every technique.</data>
+</node>
+<node id="mv_coord">
+<data key="label">Foot-eye coordination</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Timing foot movements to a moving object.</data>
+</node>
+<node id="mv_run">
+<data key="label">Running technique</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Efficient arm drive, posture and foot strike.</data>
+</node>
+<node id="mv_accel">
+<data key="label">Acceleration</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Reaching top speed quickly over the first 5–10 m.</data>
+</node>
+<node id="mv_agility">
+<data key="label">Agility &amp; change of direction</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Decelerating, planting and re-accelerating in a new direction.</data>
+</node>
+<node id="mv_jump">
+<data key="label">Jumping &amp; landing</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">One- and two-footed take-off and safe landing.</data>
+</node>
+<node id="mv_strength">
+<data key="label">Core &amp; body strength</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Trunk and leg strength to hold position in contact.</data>
+</node>
+<node id="mv_endurance">
+<data key="label">Aerobic endurance</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Sustaining effort across a full match.</data>
+</node>
+<node id="mv_rsa">
+<data key="label">Repeated sprint ability</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Recovering fast enough to sprint again and again.</data>
+</node>
+<node id="bm_surfaces">
+<data key="label">Foot surfaces</data>
+<data key="category">Ball mastery</data>
+<data key="type">concept</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Inside, outside, sole, laces and heel each move the ball differently.</data>
+</node>
+<node id="bm_toetaps">
+<data key="label">Toe taps &amp; sole rolls</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Light alternating sole contacts to keep the ball under control.</data>
+</node>
+<node id="bm_insideout">
+<data key="label">Inside–outside touches</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Moving the ball side to side with inside then outside of one foot.</data>
+</node>
+<node id="bm_pullback">
+<data key="label">Pull-back (drag-back)</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Dragging the ball back with the sole to stop or reverse.</data>
+</node>
+<node id="bm_juggle_feet">
+<data key="label">Juggling – feet</data>
+<data key="category">Ball mastery</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Keeping the ball up with the laces, building touch and timing.</data>
+</node>
+<node id="bm_juggle_body">
+<data key="label">Juggling – thigh &amp; head</data>
+<data key="category">Ball mastery</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Mixing thigh and head into juggling for full-body touch.</data>
+</node>
+<node id="bm_weakfoot">
+<data key="label">Two-footedness</data>
+<data key="category">Ball mastery</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Being comfortable using the weaker foot for basic actions.</data>
+</node>
+<node id="bm_turn_inside">
+<data key="label">Inside hook turn</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Hooking the ball back with the inside of the foot to turn 180°.</data>
+</node>
+<node id="bm_turn_outside">
+<data key="label">Outside hook turn</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Turning with the outside of the foot, keeping body between ball and opponent.</data>
+</node>
+<node id="bm_turn_cruyff">
+<data key="label">Cruyff turn</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Faking a pass/cross, then dragging the ball behind the standing leg.</data>
+</node>
+<node id="bm_turn_stepover">
+<data key="label">Step-over turn</data>
+<data key="category">Ball mastery</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Stepping over the ball and turning with the other foot&#x27;s outside.</data>
+</node>
+<node id="dr_close">
+<data key="label">Close-control dribbling</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Moving with frequent small touches, ball always within reach.</data>
+</node>
+<node id="dr_speed">
+<data key="label">Running with the ball</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Fewer, longer touches to cover space at speed.</data>
+</node>
+<node id="dr_headup">
+<data key="label">Dribbling with head up</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Controlling by feel so the eyes can read the field.</data>
+</node>
+<node id="dr_pace">
+<data key="label">Change of pace</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Slowing to lure a defender, then exploding past.</data>
+</node>
+<node id="dr_direction">
+<data key="label">Change of direction with ball</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Cutting sharply with the ball to unbalance a defender.</data>
+</node>
+<node id="dr_feint">
+<data key="label">Body feint / shoulder drop</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Selling a fake with the body before going the other way.</data>
+</node>
+<node id="dr_stepover">
+<data key="label">Step-over (dribbling move)</data>
+<data key="category">Dribbling</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Circling a foot over the ball to fake direction.</data>
+</node>
+<node id="dr_scissors">
+<data key="label">Scissors</data>
+<data key="category">Dribbling</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Inside-to-outside step around the ball to fake direction.</data>
+</node>
+<node id="dr_elastico">
+<data key="label">Elastico (flip-flap)</data>
+<data key="category">Dribbling</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Outside then quick inside touch with the same foot.</data>
+</node>
+<node id="dr_croqueta">
+<data key="label">La croqueta</data>
+<data key="category">Dribbling</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Quick foot-to-foot shift across the body past a lunge.</data>
+</node>
+<node id="dr_1v1">
+<data key="label">Beating a defender 1v1</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Combining feints and pace changes to get past a defender.</data>
+</node>
+<node id="dr_shield">
+<data key="label">Shielding the ball</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Using the body as a barrier between opponent and ball.</data>
+</node>
+<node id="dr_escape">
+<data key="label">Dribbling out of pressure</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Turning and carrying away from tight pressure into space.</data>
+</node>
+<node id="dr_carry_lines">
+<data key="label">Carrying through lines</data>
+<data key="category">Dribbling</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Driving with the ball through gaps between opposition lines.</data>
+</node>
+<node id="rc_inside">
+<data key="label">Receiving with inside of foot</data>
+<data key="category">Receiving</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Stopping a rolling ball with the inside of the foot.</data>
+</node>
+<node id="rc_sole">
+<data key="label">Receiving with the sole</data>
+<data key="category">Receiving</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Trapping the ball dead under the sole.</data>
+</node>
+<node id="rc_cushion">
+<data key="label">Cushioned touch</data>
+<data key="category">Receiving</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Withdrawing the foot on contact to kill pace.</data>
+</node>
+<node id="rc_directional">
+<data key="label">Directional first touch</data>
+<data key="category">Receiving</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">First touch that moves the ball where the next action needs it.</data>
+</node>
+<node id="rc_halfturn">
+<data key="label">Receiving on the half-turn</data>
+<data key="category">Receiving</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Open body shape so you can see forward and receive across the body.</data>
+</node>
+<node id="rc_thigh">
+<data key="label">Thigh control</data>
+<data key="category">Receiving</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Cushioning a dropping ball with the thigh.</data>
+</node>
+<node id="rc_chest">
+<data key="label">Chest control</data>
+<data key="category">Receiving</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Leaning back and cushioning a high ball with the chest.</data>
+</node>
+<node id="rc_aerial_foot">
+<data key="label">Instep control of dropping ball</data>
+<data key="category">Receiving</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Killing a ball from the air with the laces or inside.</data>
+</node>
+<node id="rc_pressure">
+<data key="label">Receiving under pressure</data>
+<data key="category">Receiving</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Protecting and controlling the ball with a defender tight.</data>
+</node>
+<node id="rc_holdup">
+<data key="label">Hold-up play (back to goal)</data>
+<data key="category">Receiving</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Securing long balls with back to goal so teammates can join.</data>
+</node>
+<node id="rc_layoff">
+<data key="label">Lay-off / set pass</data>
+<data key="category">Receiving</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Playing a first-time cushioned pass back to a supporting player.</data>
+</node>
+<node id="ps_inside">
+<data key="label">Short pass – inside of foot</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Side-foot pass with locked ankle and standing foot beside the ball.</data>
+</node>
+<node id="ps_accuracy">
+<data key="label">Passing accuracy</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Consistently hitting a target foot.</data>
+</node>
+<node id="ps_weight">
+<data key="label">Pass weight</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Pace that the receiver can control and use.</data>
+</node>
+<node id="ps_weakfoot">
+<data key="label">Weak-foot passing</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Passing reliably with the weaker foot.</data>
+</node>
+<node id="ps_onetouch">
+<data key="label">One-touch passing</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Redirecting a moving ball first time.</data>
+</node>
+<node id="ps_wall">
+<data key="label">Wall pass (give-and-go)</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Pass, run, and receive the first-time return behind a defender.</data>
+</node>
+<node id="ps_driven">
+<data key="label">Driven pass (laces)</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Low, hard pass struck with the laces over the ball.</data>
+</node>
+<node id="ps_lofted">
+<data key="label">Lofted pass</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Striking under the ball to lift it over opponents.</data>
+</node>
+<node id="ps_chip">
+<data key="label">Chip pass</data>
+<data key="category">Passing</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Stabbing under the ball for steep lift and backspin over short distances.</data>
+</node>
+<node id="ps_outside">
+<data key="label">Outside-of-foot pass</data>
+<data key="category">Passing</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Passing with the outside of the foot, often with curve.</data>
+</node>
+<node id="ps_through">
+<data key="label">Through ball</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Pass into space behind defenders for a runner.</data>
+</node>
+<node id="ps_switch">
+<data key="label">Switching play</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Long pass to move the ball quickly to the far side.</data>
+</node>
+<node id="ps_cross">
+<data key="label">Crossing</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Delivering the ball from wide into the box.</data>
+</node>
+<node id="ps_cutback">
+<data key="label">Cut-back</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Pulling the ball back from the byline to a runner.</data>
+</node>
+<node id="ps_disguise">
+<data key="label">Disguised / no-look pass</data>
+<data key="category">Passing</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Hiding pass intention with body shape or eyes.</data>
+</node>
+<node id="ps_linebreak">
+<data key="label">Line-breaking pass</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Pass that bypasses an opposition line to a player between lines.</data>
+</node>
+<node id="ps_pressure">
+<data key="label">Passing under pressure</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Keeping accuracy when tightly pressed.</data>
+</node>
+<node id="sh_placement">
+<data key="label">Placement shot (side-foot)</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Side-footing the ball into a corner for accuracy over power.</data>
+</node>
+<node id="sh_instep">
+<data key="label">Instep drive (laces)</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Powerful shot with laces, body over the ball to keep it low.</data>
+</node>
+<node id="sh_firsttime">
+<data key="label">First-time finish</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Shooting without a controlling touch.</data>
+</node>
+<node id="sh_volley">
+<data key="label">Volley</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Striking the ball before it bounces.</data>
+</node>
+<node id="sh_halfvolley">
+<data key="label">Half-volley</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Striking just as the ball rises off the ground.</data>
+</node>
+<node id="sh_curl">
+<data key="label">Curled finish</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Bending the ball around the keeper into the far corner.</data>
+</node>
+<node id="sh_chip">
+<data key="label">Chip finish</data>
+<data key="category">Shooting</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Lifting the ball over an advancing keeper.</data>
+</node>
+<node id="sh_weakfoot">
+<data key="label">Weak-foot finishing</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Finishing with the weaker foot.</data>
+</node>
+<node id="sh_1v1">
+<data key="label">Finishing 1v1 vs keeper</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Choosing to shoot early, round, or chip when through on goal.</data>
+</node>
+<node id="sh_long">
+<data key="label">Long-range shooting</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Scoring from 20 m+ with power and accuracy.</data>
+</node>
+<node id="sh_header">
+<data key="label">Attacking header</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Heading towards goal, ideally downward.</data>
+</node>
+<node id="sh_penalty">
+<data key="label">Penalty kick</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Consistent routine and placement from 11 m.</data>
+</node>
+<node id="sh_freekick">
+<data key="label">Direct free kick</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Bending or driving a dead ball over/around a wall.</data>
+</node>
+<node id="hd_basic">
+<data key="label">Heading technique</data>
+<data key="category">Heading</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Forehead contact, eyes open, neck firm. Follow your national body&#x27;s youth heading guidelines (limited/no heading for young players).</data>
+</node>
+<node id="hd_jump">
+<data key="label">Jumping header</data>
+<data key="category">Heading</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Timing a jump to meet the ball at the highest point.</data>
+</node>
+<node id="hd_power">
+<data key="label">Power &amp; direction heading</data>
+<data key="category">Heading</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Using neck and trunk to direct the header with force.</data>
+</node>
+<node id="hd_flick">
+<data key="label">Flick-on</data>
+<data key="category">Heading</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Glancing the ball backwards to extend its path.</data>
+</node>
+<node id="hd_defensive">
+<data key="label">Defensive header</data>
+<data key="category">Heading</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Heading high, far and wide to clear danger.</data>
+</node>
+<node id="hd_duel">
+<data key="label">Aerial duel</data>
+<data key="category">Heading</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Winning headers under physical contest, legally.</data>
+</node>
+<node id="df_stance">
+<data key="label">Defensive stance</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Side-on, knees bent, weight on balls of the feet.</data>
+</node>
+<node id="df_approach">
+<data key="label">Closing down</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Sprinting to the ball carrier then slowing to arrive balanced.</data>
+</node>
+<node id="df_jockey">
+<data key="label">Jockeying</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Backing off at arm&#x27;s length, delaying the attacker.</data>
+</node>
+<node id="df_show">
+<data key="label">Showing one way</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Angling the body to force the attacker to the weaker side or touchline.</data>
+</node>
+<node id="df_poke">
+<data key="label">Poke tackle</data>
+<data key="category">Defending</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Toe-poking the ball away when it&#x27;s exposed.</data>
+</node>
+<node id="df_block">
+<data key="label">Block tackle</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Putting the inside of the foot through the ball with body weight.</data>
+</node>
+<node id="df_timing">
+<data key="label">Tackle timing</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Choosing the moment to tackle: on a heavy touch or when the ball is exposed.</data>
+</node>
+<node id="df_slide">
+<data key="label">Slide tackle</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Sliding to win or block the ball as a last resort.</data>
+</node>
+<node id="df_intercept">
+<data key="label">Interception</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Reading and stepping in front of a pass.</data>
+</node>
+<node id="df_duel">
+<data key="label">Physical duel / shoulder charge</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Using legal shoulder-to-shoulder contact to win the ball.</data>
+</node>
+<node id="df_recovery">
+<data key="label">Recovery run</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Sprinting back goal-side after losing position.</data>
+</node>
+<node id="df_1v1">
+<data key="label">1v1 defending</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Combining stance, showing and timing to stop an attacker.</data>
+</node>
+<node id="df_marking">
+<data key="label">Marking (goal-side)</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Staying between opponent and goal, seeing ball and player.</data>
+</node>
+<node id="df_blockshot">
+<data key="label">Blocking shots &amp; crosses</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Getting body in line to block, arms behind.</data>
+</node>
+<node id="df_clear">
+<data key="label">Clearances</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Getting the ball high, far and wide when under pressure.</data>
+</node>
+<node id="gk_stance">
+<data key="label">GK set position</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Ready stance: feet shoulder-width, weight forward, hands ready.</data>
+</node>
+<node id="gk_wcatch">
+<data key="label">W / contour catch</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Catching chest-height and above with thumbs-behind-ball W shape.</data>
+</node>
+<node id="gk_scoop">
+<data key="label">Scoop catch (low balls)</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Getting body behind ground and low balls and scooping them up.</data>
+</node>
+<node id="gk_footwork">
+<data key="label">GK footwork</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Shuffles and crossovers to stay set while moving across goal.</data>
+</node>
+<node id="gk_angles">
+<data key="label">Positioning &amp; angles</data>
+<data key="category">Goalkeeping</data>
+<data key="type">concept</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Positioning on the line between ball and goal centre and closing angles.</data>
+</node>
+<node id="gk_collapse">
+<data key="label">Collapse dive</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Dropping sideways onto the ball for shots close to the body.</data>
+</node>
+<node id="gk_dive">
+<data key="label">Extension dive</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Pushing off the near foot to reach shots towards corners.</data>
+</node>
+<node id="gk_parry">
+<data key="label">Parrying &amp; deflecting</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Pushing shots wide/over when they can&#x27;t be held.</data>
+</node>
+<node id="gk_highball">
+<data key="label">Claiming crosses &amp; high balls</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Attacking crosses at the highest point, calling &#x27;keeper&#x27;.</data>
+</node>
+<node id="gk_punch">
+<data key="label">Punching</data>
+<data key="category">Goalkeeping</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Punching high, far and wide when catching is unsafe.</data>
+</node>
+<node id="gk_1v1">
+<data key="label">Smothering 1v1s</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Closing down and making a big shape to stop a breakaway.</data>
+</node>
+<node id="gk_throw">
+<data key="label">Throw &amp; roll distribution</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Overarm, sidearm and bowling distribution to start attacks.</data>
+</node>
+<node id="gk_kick">
+<data key="label">Goal kicks, punts &amp; drop-kicks</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Long kicking from the ground and from hands.</data>
+</node>
+<node id="gk_feet">
+<data key="label">Playing with the feet</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Receiving back-passes and passing out under pressure.</data>
+</node>
+<node id="gk_command">
+<data key="label">Commanding the box</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Organising defenders and dominating the area.</data>
+</node>
+<node id="gk_penalty">
+<data key="label">Penalty saving</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Reading the taker&#x27;s run-up and hips, staying big.</data>
+</node>
+<node id="gk_sweeper">
+<data key="label">Sweeper-keeper</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Coming off the line to clear balls played behind a high line.</data>
+</node>
+<node id="aw_scan">
+<data key="label">Scanning (checking shoulders)</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Looking around before receiving to build a picture of the field.</data>
+</node>
+<node id="aw_flight">
+<data key="label">Judging ball flight</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Predicting where a high or bouncing ball will land.</data>
+</node>
+<node id="aw_space">
+<data key="label">Recognising space</data>
+<data key="category">Awareness</data>
+<data key="type">concept</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Seeing where gaps and free areas are on the pitch.</data>
+</node>
+<node id="aw_read_cues">
+<data key="label">Reading body cues</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Reading opponents&#x27; hips, plant foot and eyes to predict actions.</data>
+</node>
+<node id="aw_read_runs">
+<data key="label">Reading teammates&#x27; runs</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Seeing when and where a teammate will run.</data>
+</node>
+<node id="aw_anticipate">
+<data key="label">Anticipation</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Moving before the ball is played based on what you read.</data>
+</node>
+<node id="aw_decision">
+<data key="label">Decision-making: pass, dribble or shoot</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Choosing the best option at the right time.</data>
+</node>
+<node id="ta_support">
+<data key="label">Support angles</data>
+<data key="category">Tactics – individual</data>
+<data key="type">principle</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Offering a passing angle off the ball carrier&#x27;s line of pressure.</data>
+</node>
+<node id="ta_create_space">
+<data key="label">Creating space (check away, check back)</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Moving away from the ball to pull a marker, then returning to receive.</data>
+</node>
+<node id="ta_offball">
+<data key="label">Off-the-ball runs</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Well-timed runs into space to receive or drag defenders.</data>
+</node>
+<node id="ta_onside">
+<data key="label">Timing runs to stay onside</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Bending or delaying runs to stay level until the pass.</data>
+</node>
+<node id="ta_width_depth">
+<data key="label">Width &amp; depth</data>
+<data key="category">Tactics – individual</data>
+<data key="type">principle</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Stretching the opponent wide and long to open space.</data>
+</node>
+<node id="ta_overlap">
+<data key="label">Overlap &amp; underlap</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Running around (overlap) or inside (underlap) the ball carrier.</data>
+</node>
+<node id="ta_thirdman">
+<data key="label">Third-man runs</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">A run timed for a pass from a player who isn&#x27;t the original passer.</data>
+</node>
+<node id="ta_box">
+<data key="label">Movement in the box</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Near-post, far-post and cut-back zones; losing the marker.</data>
+</node>
+<node id="ta_combination">
+<data key="label">Combination play</data>
+<data key="category">Tactics – individual</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Linking quick passes and runs to break defences.</data>
+</node>
+<node id="tm_positions">
+<data key="label">Positions &amp; roles</data>
+<data key="category">Team tactics</data>
+<data key="type">concept</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">What each position is responsible for in and out of possession.</data>
+</node>
+<node id="tm_formation">
+<data key="label">Formations</data>
+<data key="category">Team tactics</data>
+<data key="type">concept</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">How players are arranged (4-3-3, 4-4-2, 3-5-2…) and why.</data>
+</node>
+<node id="tm_lines">
+<data key="label">Lines &amp; half-spaces</data>
+<data key="category">Team tactics</data>
+<data key="type">concept</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Seeing the opponent&#x27;s lines (defence, midfield, attack) and the channels between them.</data>
+</node>
+<node id="tm_attack">
+<data key="label">Principles of attack</data>
+<data key="category">Team tactics</data>
+<data key="type">principle</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Penetration, support, width, mobility, improvisation.</data>
+</node>
+<node id="tm_defend">
+<data key="label">Principles of defence</data>
+<data key="category">Team tactics</data>
+<data key="type">principle</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Pressure, cover, balance, delay, compactness.</data>
+</node>
+<node id="tm_cover">
+<data key="label">Cover &amp; balance</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">1</data>
+<data key="description">Second defender covers the first; third balances the far side.</data>
+</node>
+<node id="tm_compact">
+<data key="label">Compactness &amp; shape</data>
+<data key="category">Team tactics</data>
+<data key="type">principle</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Keeping short distances between and across lines.</data>
+</node>
+<node id="tm_backline">
+<data key="label">Back-line unit &amp; offside trap</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Stepping up and dropping as one line.</data>
+</node>
+<node id="tm_zonal">
+<data key="label">Zonal vs man marking</data>
+<data key="category">Team tactics</data>
+<data key="type">concept</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Defending spaces vs. defending specific players, and hybrids.</data>
+</node>
+<node id="tm_press">
+<data key="label">Pressing &amp; pressing triggers</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Coordinated pressure on cues like a back pass or poor touch.</data>
+</node>
+<node id="tm_lowblock">
+<data key="label">Low-block defending</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Sitting deep and narrow to deny space in front of goal.</data>
+</node>
+<node id="tm_possession">
+<data key="label">Keeping possession</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Circulating the ball patiently with good angles and movement.</data>
+</node>
+<node id="tm_buildup">
+<data key="label">Building from the back</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Playing out from keeper and defenders through the thirds.</data>
+</node>
+<node id="tm_transition">
+<data key="label">Transitions</data>
+<data key="category">Team tactics</data>
+<data key="type">principle</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Reacting instantly when the ball changes possession.</data>
+</node>
+<node id="tm_counter">
+<data key="label">Counter-attacking</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">1</data>
+<data key="description">Attacking fast before the opponent re-organises.</data>
+</node>
+<node id="tm_counterpress">
+<data key="label">Counter-pressing</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Pressing instantly after losing the ball to win it back high.</data>
+</node>
+<node id="tm_overload">
+<data key="label">Overloads &amp; superiority</data>
+<data key="category">Team tactics</data>
+<data key="type">principle</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Creating extra numbers or better positions in one area.</data>
+</node>
+<node id="tm_management">
+<data key="label">Game management</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Adapting tempo and risk to the score and time.</data>
+</node>
+<node id="sp_throw">
+<data key="label">Throw-in technique</data>
+<data key="category">Set pieces</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Legal throw: both feet down, both hands, from behind the head.</data>
+</node>
+<node id="sp_corner_delivery">
+<data key="label">Corner delivery</data>
+<data key="category">Set pieces</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Inswinging/outswinging corners into target zones.</data>
+</node>
+<node id="sp_corner_attack">
+<data key="label">Attacking corners</data>
+<data key="category">Set pieces</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Runs, screens and timing to score from corners.</data>
+</node>
+<node id="sp_corner_defend">
+<data key="label">Defending corners</data>
+<data key="category">Set pieces</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier">2</data>
+<data key="description">Zonal and man assignments for defending corners.</data>
+</node>
+<node id="sp_freekick_routine">
+<data key="label">Free-kick routines</data>
+<data key="category">Set pieces</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Rehearsed indirect and direct free-kick patterns.</data>
+</node>
+<node id="sp_wall">
+<data key="label">Defending free kicks (the wall)</data>
+<data key="category">Set pieces</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Keeper sets the wall; players hold line and jump together.</data>
+</node>
+<node id="mn_comm">
+<data key="label">Communication</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Short, clear, early calls: &#x27;man on&#x27;, &#x27;time&#x27;, &#x27;keeper&#x27;.</data>
+</node>
+<node id="mn_focus">
+<data key="label">Concentration</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Staying switched on through stoppages and long spells.</data>
+</node>
+<node id="mn_composure">
+<data key="label">Composure under pressure</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Staying calm and executing when the stakes are high.</data>
+</node>
+<node id="mn_resilience">
+<data key="label">Resilience after mistakes</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Recovering quickly from errors.</data>
+</node>
+<node id="mn_courage">
+<data key="label">Courage in challenges</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Willingness to block, head and go into duels safely.</data>
+</node>
+<node id="mn_leader">
+<data key="label">Leadership &amp; organising</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Organising teammates and setting standards.</data>
+</node>
+<edge id="e0" source="lw_rules" target="lw_fouls"><data key="relation">prerequisite</data></edge>
+<edge id="e1" source="lw_rules" target="lw_offside"><data key="relation">prerequisite</data></edge>
+<edge id="e2" source="mv_balance" target="mv_coord"><data key="relation">prerequisite</data></edge>
+<edge id="e3" source="mv_run" target="mv_accel"><data key="relation">prerequisite</data></edge>
+<edge id="e4" source="mv_balance" target="mv_agility"><data key="relation">prerequisite</data></edge>
+<edge id="e5" source="mv_run" target="mv_agility"><data key="relation">prerequisite</data></edge>
+<edge id="e6" source="mv_balance" target="mv_jump"><data key="relation">prerequisite</data></edge>
+<edge id="e7" source="mv_run" target="mv_endurance"><data key="relation">prerequisite</data></edge>
+<edge id="e8" source="mv_accel" target="mv_rsa"><data key="relation">prerequisite</data></edge>
+<edge id="e9" source="mv_endurance" target="mv_rsa"><data key="relation">prerequisite</data></edge>
+<edge id="e10" source="mv_coord" target="bm_surfaces"><data key="relation">prerequisite</data></edge>
+<edge id="e11" source="bm_surfaces" target="bm_toetaps"><data key="relation">prerequisite</data></edge>
+<edge id="e12" source="mv_balance" target="bm_toetaps"><data key="relation">prerequisite</data></edge>
+<edge id="e13" source="bm_toetaps" target="bm_insideout"><data key="relation">prerequisite</data></edge>
+<edge id="e14" source="bm_toetaps" target="bm_pullback"><data key="relation">prerequisite</data></edge>
+<edge id="e15" source="bm_surfaces" target="bm_juggle_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e16" source="mv_coord" target="bm_juggle_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e17" source="bm_juggle_feet" target="bm_juggle_body"><data key="relation">prerequisite</data></edge>
+<edge id="e18" source="bm_surfaces" target="bm_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e19" source="bm_insideout" target="bm_turn_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e20" source="mv_agility" target="bm_turn_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e21" source="bm_insideout" target="bm_turn_outside"><data key="relation">prerequisite</data></edge>
+<edge id="e22" source="mv_agility" target="bm_turn_outside"><data key="relation">prerequisite</data></edge>
+<edge id="e23" source="bm_turn_inside" target="bm_turn_cruyff"><data key="relation">prerequisite</data></edge>
+<edge id="e24" source="bm_pullback" target="bm_turn_cruyff"><data key="relation">prerequisite</data></edge>
+<edge id="e25" source="bm_turn_outside" target="bm_turn_stepover"><data key="relation">prerequisite</data></edge>
+<edge id="e26" source="bm_toetaps" target="dr_close"><data key="relation">prerequisite</data></edge>
+<edge id="e27" source="bm_insideout" target="dr_close"><data key="relation">prerequisite</data></edge>
+<edge id="e28" source="mv_run" target="dr_close"><data key="relation">prerequisite</data></edge>
+<edge id="e29" source="dr_close" target="dr_speed"><data key="relation">prerequisite</data></edge>
+<edge id="e30" source="mv_accel" target="dr_speed"><data key="relation">prerequisite</data></edge>
+<edge id="e31" source="dr_close" target="dr_headup"><data key="relation">prerequisite</data></edge>
+<edge id="e32" source="aw_scan" target="dr_headup"><data key="relation">prerequisite</data></edge>
+<edge id="e33" source="dr_speed" target="dr_pace"><data key="relation">prerequisite</data></edge>
+<edge id="e34" source="dr_close" target="dr_direction"><data key="relation">prerequisite</data></edge>
+<edge id="e35" source="mv_agility" target="dr_direction"><data key="relation">prerequisite</data></edge>
+<edge id="e36" source="bm_turn_inside" target="dr_direction"><data key="relation">prerequisite</data></edge>
+<edge id="e37" source="dr_direction" target="dr_feint"><data key="relation">prerequisite</data></edge>
+<edge id="e38" source="dr_feint" target="dr_stepover"><data key="relation">prerequisite</data></edge>
+<edge id="e39" source="bm_turn_stepover" target="dr_stepover"><data key="relation">prerequisite</data></edge>
+<edge id="e40" source="dr_stepover" target="dr_scissors"><data key="relation">prerequisite</data></edge>
+<edge id="e41" source="dr_feint" target="dr_elastico"><data key="relation">prerequisite</data></edge>
+<edge id="e42" source="bm_insideout" target="dr_elastico"><data key="relation">prerequisite</data></edge>
+<edge id="e43" source="dr_feint" target="dr_croqueta"><data key="relation">prerequisite</data></edge>
+<edge id="e44" source="bm_weakfoot" target="dr_croqueta"><data key="relation">prerequisite</data></edge>
+<edge id="e45" source="dr_feint" target="dr_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e46" source="dr_pace" target="dr_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e47" source="dr_close" target="dr_shield"><data key="relation">prerequisite</data></edge>
+<edge id="e48" source="mv_strength" target="dr_shield"><data key="relation">prerequisite</data></edge>
+<edge id="e49" source="dr_shield" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e50" source="bm_turn_inside" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e51" source="bm_turn_outside" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e52" source="dr_headup" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e53" source="dr_speed" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e54" source="dr_headup" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e55" source="tm_lines" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e56" source="bm_surfaces" target="rc_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e57" source="mv_balance" target="rc_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e58" source="bm_toetaps" target="rc_sole"><data key="relation">prerequisite</data></edge>
+<edge id="e59" source="rc_inside" target="rc_cushion"><data key="relation">prerequisite</data></edge>
+<edge id="e60" source="rc_cushion" target="rc_directional"><data key="relation">prerequisite</data></edge>
+<edge id="e61" source="dr_close" target="rc_directional"><data key="relation">prerequisite</data></edge>
+<edge id="e62" source="rc_directional" target="rc_halfturn"><data key="relation">prerequisite</data></edge>
+<edge id="e63" source="aw_scan" target="rc_halfturn"><data key="relation">prerequisite</data></edge>
+<edge id="e64" source="bm_juggle_body" target="rc_thigh"><data key="relation">prerequisite</data></edge>
+<edge id="e65" source="rc_cushion" target="rc_thigh"><data key="relation">prerequisite</data></edge>
+<edge id="e66" source="rc_thigh" target="rc_chest"><data key="relation">prerequisite</data></edge>
+<edge id="e67" source="aw_flight" target="rc_chest"><data key="relation">prerequisite</data></edge>
+<edge id="e68" source="bm_juggle_feet" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
+<edge id="e69" source="rc_cushion" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
+<edge id="e70" source="aw_flight" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
+<edge id="e71" source="rc_halfturn" target="rc_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e72" source="dr_shield" target="rc_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e73" source="rc_pressure" target="rc_holdup"><data key="relation">prerequisite</data></edge>
+<edge id="e74" source="rc_chest" target="rc_holdup"><data key="relation">prerequisite</data></edge>
+<edge id="e75" source="rc_cushion" target="rc_layoff"><data key="relation">prerequisite</data></edge>
+<edge id="e76" source="ps_inside" target="rc_layoff"><data key="relation">prerequisite</data></edge>
+<edge id="e77" source="bm_surfaces" target="ps_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e78" source="mv_balance" target="ps_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e79" source="ps_inside" target="ps_accuracy"><data key="relation">prerequisite</data></edge>
+<edge id="e80" source="ps_accuracy" target="ps_weight"><data key="relation">prerequisite</data></edge>
+<edge id="e81" source="ps_inside" target="ps_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e82" source="bm_weakfoot" target="ps_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e83" source="ps_weight" target="ps_onetouch"><data key="relation">prerequisite</data></edge>
+<edge id="e84" source="rc_cushion" target="ps_onetouch"><data key="relation">prerequisite</data></edge>
+<edge id="e85" source="ps_onetouch" target="ps_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e86" source="ta_create_space" target="ps_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e87" source="ps_accuracy" target="ps_driven"><data key="relation">prerequisite</data></edge>
+<edge id="e88" source="bm_surfaces" target="ps_driven"><data key="relation">prerequisite</data></edge>
+<edge id="e89" source="ps_accuracy" target="ps_lofted"><data key="relation">prerequisite</data></edge>
+<edge id="e90" source="bm_surfaces" target="ps_lofted"><data key="relation">prerequisite</data></edge>
+<edge id="e91" source="ps_lofted" target="ps_chip"><data key="relation">prerequisite</data></edge>
+<edge id="e92" source="ps_inside" target="ps_outside"><data key="relation">prerequisite</data></edge>
+<edge id="e93" source="bm_insideout" target="ps_outside"><data key="relation">prerequisite</data></edge>
+<edge id="e94" source="ps_weight" target="ps_through"><data key="relation">prerequisite</data></edge>
+<edge id="e95" source="aw_read_runs" target="ps_through"><data key="relation">prerequisite</data></edge>
+<edge id="e96" source="ps_lofted" target="ps_switch"><data key="relation">prerequisite</data></edge>
+<edge id="e97" source="aw_scan" target="ps_switch"><data key="relation">prerequisite</data></edge>
+<edge id="e98" source="ps_driven" target="ps_cross"><data key="relation">prerequisite</data></edge>
+<edge id="e99" source="ps_lofted" target="ps_cross"><data key="relation">prerequisite</data></edge>
+<edge id="e100" source="dr_speed" target="ps_cross"><data key="relation">prerequisite</data></edge>
+<edge id="e101" source="ps_inside" target="ps_cutback"><data key="relation">prerequisite</data></edge>
+<edge id="e102" source="dr_speed" target="ps_cutback"><data key="relation">prerequisite</data></edge>
+<edge id="e103" source="aw_scan" target="ps_cutback"><data key="relation">prerequisite</data></edge>
+<edge id="e104" source="ps_weight" target="ps_disguise"><data key="relation">prerequisite</data></edge>
+<edge id="e105" source="dr_feint" target="ps_disguise"><data key="relation">prerequisite</data></edge>
+<edge id="e106" source="ps_driven" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
+<edge id="e107" source="ps_through" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
+<edge id="e108" source="tm_lines" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
+<edge id="e109" source="ps_onetouch" target="ps_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e110" source="rc_halfturn" target="ps_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e111" source="ps_accuracy" target="sh_placement"><data key="relation">prerequisite</data></edge>
+<edge id="e112" source="ps_driven" target="sh_instep"><data key="relation">prerequisite</data></edge>
+<edge id="e113" source="mv_balance" target="sh_instep"><data key="relation">prerequisite</data></edge>
+<edge id="e114" source="sh_placement" target="sh_firsttime"><data key="relation">prerequisite</data></edge>
+<edge id="e115" source="ps_onetouch" target="sh_firsttime"><data key="relation">prerequisite</data></edge>
+<edge id="e116" source="sh_instep" target="sh_volley"><data key="relation">prerequisite</data></edge>
+<edge id="e117" source="rc_aerial_foot" target="sh_volley"><data key="relation">prerequisite</data></edge>
+<edge id="e118" source="sh_instep" target="sh_halfvolley"><data key="relation">prerequisite</data></edge>
+<edge id="e119" source="aw_flight" target="sh_halfvolley"><data key="relation">prerequisite</data></edge>
+<edge id="e120" source="sh_placement" target="sh_curl"><data key="relation">prerequisite</data></edge>
+<edge id="e121" source="sh_instep" target="sh_curl"><data key="relation">prerequisite</data></edge>
+<edge id="e122" source="ps_chip" target="sh_chip"><data key="relation">prerequisite</data></edge>
+<edge id="e123" source="sh_placement" target="sh_chip"><data key="relation">prerequisite</data></edge>
+<edge id="e124" source="sh_placement" target="sh_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e125" source="bm_weakfoot" target="sh_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e126" source="sh_placement" target="sh_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e127" source="dr_speed" target="sh_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e128" source="aw_decision" target="sh_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e129" source="sh_instep" target="sh_long"><data key="relation">prerequisite</data></edge>
+<edge id="e130" source="sh_curl" target="sh_long"><data key="relation">prerequisite</data></edge>
+<edge id="e131" source="hd_power" target="sh_header"><data key="relation">prerequisite</data></edge>
+<edge id="e132" source="hd_jump" target="sh_header"><data key="relation">prerequisite</data></edge>
+<edge id="e133" source="aw_flight" target="sh_header"><data key="relation">prerequisite</data></edge>
+<edge id="e134" source="sh_placement" target="sh_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e135" source="sh_instep" target="sh_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e136" source="mn_composure" target="sh_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e137" source="sh_curl" target="sh_freekick"><data key="relation">prerequisite</data></edge>
+<edge id="e138" source="sh_long" target="sh_freekick"><data key="relation">prerequisite</data></edge>
+<edge id="e139" source="aw_flight" target="hd_basic"><data key="relation">prerequisite</data></edge>
+<edge id="e140" source="mv_balance" target="hd_basic"><data key="relation">prerequisite</data></edge>
+<edge id="e141" source="hd_basic" target="hd_jump"><data key="relation">prerequisite</data></edge>
+<edge id="e142" source="mv_jump" target="hd_jump"><data key="relation">prerequisite</data></edge>
+<edge id="e143" source="hd_basic" target="hd_power"><data key="relation">prerequisite</data></edge>
+<edge id="e144" source="hd_basic" target="hd_flick"><data key="relation">prerequisite</data></edge>
+<edge id="e145" source="aw_flight" target="hd_flick"><data key="relation">prerequisite</data></edge>
+<edge id="e146" source="hd_jump" target="hd_defensive"><data key="relation">prerequisite</data></edge>
+<edge id="e147" source="hd_power" target="hd_defensive"><data key="relation">prerequisite</data></edge>
+<edge id="e148" source="hd_jump" target="hd_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e149" source="mv_strength" target="hd_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e150" source="lw_fouls" target="hd_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e151" source="mv_balance" target="df_stance"><data key="relation">prerequisite</data></edge>
+<edge id="e152" source="mv_agility" target="df_stance"><data key="relation">prerequisite</data></edge>
+<edge id="e153" source="df_stance" target="df_approach"><data key="relation">prerequisite</data></edge>
+<edge id="e154" source="mv_accel" target="df_approach"><data key="relation">prerequisite</data></edge>
+<edge id="e155" source="df_stance" target="df_jockey"><data key="relation">prerequisite</data></edge>
+<edge id="e156" source="df_jockey" target="df_show"><data key="relation">prerequisite</data></edge>
+<edge id="e157" source="df_approach" target="df_show"><data key="relation">prerequisite</data></edge>
+<edge id="e158" source="df_jockey" target="df_poke"><data key="relation">prerequisite</data></edge>
+<edge id="e159" source="df_stance" target="df_block"><data key="relation">prerequisite</data></edge>
+<edge id="e160" source="mv_strength" target="df_block"><data key="relation">prerequisite</data></edge>
+<edge id="e161" source="lw_fouls" target="df_block"><data key="relation">prerequisite</data></edge>
+<edge id="e162" source="df_jockey" target="df_timing"><data key="relation">prerequisite</data></edge>
+<edge id="e163" source="aw_read_cues" target="df_timing"><data key="relation">prerequisite</data></edge>
+<edge id="e164" source="df_block" target="df_slide"><data key="relation">prerequisite</data></edge>
+<edge id="e165" source="df_timing" target="df_slide"><data key="relation">prerequisite</data></edge>
+<edge id="e166" source="lw_fouls" target="df_slide"><data key="relation">prerequisite</data></edge>
+<edge id="e167" source="aw_anticipate" target="df_intercept"><data key="relation">prerequisite</data></edge>
+<edge id="e168" source="mv_accel" target="df_intercept"><data key="relation">prerequisite</data></edge>
+<edge id="e169" source="mv_strength" target="df_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e170" source="df_stance" target="df_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e171" source="lw_fouls" target="df_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e172" source="mv_rsa" target="df_recovery"><data key="relation">prerequisite</data></edge>
+<edge id="e173" source="aw_scan" target="df_recovery"><data key="relation">prerequisite</data></edge>
+<edge id="e174" source="df_show" target="df_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e175" source="df_timing" target="df_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e176" source="df_poke" target="df_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e177" source="df_stance" target="df_marking"><data key="relation">prerequisite</data></edge>
+<edge id="e178" source="aw_scan" target="df_marking"><data key="relation">prerequisite</data></edge>
+<edge id="e179" source="df_stance" target="df_blockshot"><data key="relation">prerequisite</data></edge>
+<edge id="e180" source="df_timing" target="df_blockshot"><data key="relation">prerequisite</data></edge>
+<edge id="e181" source="mn_courage" target="df_blockshot"><data key="relation">prerequisite</data></edge>
+<edge id="e182" source="sh_instep" target="df_clear"><data key="relation">prerequisite</data></edge>
+<edge id="e183" source="hd_defensive" target="df_clear"><data key="relation">prerequisite</data></edge>
+<edge id="e184" source="aw_decision" target="df_clear"><data key="relation">prerequisite</data></edge>
+<edge id="e185" source="mv_balance" target="gk_stance"><data key="relation">prerequisite</data></edge>
+<edge id="e186" source="gk_stance" target="gk_wcatch"><data key="relation">prerequisite</data></edge>
+<edge id="e187" source="mv_coord" target="gk_wcatch"><data key="relation">prerequisite</data></edge>
+<edge id="e188" source="gk_stance" target="gk_scoop"><data key="relation">prerequisite</data></edge>
+<edge id="e189" source="gk_stance" target="gk_footwork"><data key="relation">prerequisite</data></edge>
+<edge id="e190" source="mv_agility" target="gk_footwork"><data key="relation">prerequisite</data></edge>
+<edge id="e191" source="gk_footwork" target="gk_angles"><data key="relation">prerequisite</data></edge>
+<edge id="e192" source="gk_wcatch" target="gk_collapse"><data key="relation">prerequisite</data></edge>
+<edge id="e193" source="gk_scoop" target="gk_collapse"><data key="relation">prerequisite</data></edge>
+<edge id="e194" source="gk_collapse" target="gk_dive"><data key="relation">prerequisite</data></edge>
+<edge id="e195" source="mv_jump" target="gk_dive"><data key="relation">prerequisite</data></edge>
+<edge id="e196" source="gk_dive" target="gk_parry"><data key="relation">prerequisite</data></edge>
+<edge id="e197" source="gk_wcatch" target="gk_highball"><data key="relation">prerequisite</data></edge>
+<edge id="e198" source="mv_jump" target="gk_highball"><data key="relation">prerequisite</data></edge>
+<edge id="e199" source="aw_flight" target="gk_highball"><data key="relation">prerequisite</data></edge>
+<edge id="e200" source="gk_highball" target="gk_punch"><data key="relation">prerequisite</data></edge>
+<edge id="e201" source="gk_angles" target="gk_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e202" source="gk_collapse" target="gk_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e203" source="mn_courage" target="gk_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e204" source="gk_wcatch" target="gk_throw"><data key="relation">prerequisite</data></edge>
+<edge id="e205" source="ps_lofted" target="gk_kick"><data key="relation">prerequisite</data></edge>
+<edge id="e206" source="sh_instep" target="gk_kick"><data key="relation">prerequisite</data></edge>
+<edge id="e207" source="ps_inside" target="gk_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e208" source="rc_directional" target="gk_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e209" source="aw_scan" target="gk_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e210" source="gk_highball" target="gk_command"><data key="relation">prerequisite</data></edge>
+<edge id="e211" source="mn_comm" target="gk_command"><data key="relation">prerequisite</data></edge>
+<edge id="e212" source="gk_dive" target="gk_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e213" source="aw_read_cues" target="gk_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e214" source="gk_feet" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
+<edge id="e215" source="gk_angles" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
+<edge id="e216" source="aw_anticipate" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
+<edge id="e217" source="mv_coord" target="aw_flight"><data key="relation">prerequisite</data></edge>
+<edge id="e218" source="aw_scan" target="aw_space"><data key="relation">prerequisite</data></edge>
+<edge id="e219" source="aw_scan" target="aw_read_cues"><data key="relation">prerequisite</data></edge>
+<edge id="e220" source="aw_scan" target="aw_read_runs"><data key="relation">prerequisite</data></edge>
+<edge id="e221" source="aw_space" target="aw_read_runs"><data key="relation">prerequisite</data></edge>
+<edge id="e222" source="aw_read_cues" target="aw_anticipate"><data key="relation">prerequisite</data></edge>
+<edge id="e223" source="aw_flight" target="aw_anticipate"><data key="relation">prerequisite</data></edge>
+<edge id="e224" source="aw_scan" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e225" source="aw_space" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e226" source="ps_accuracy" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e227" source="dr_close" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e228" source="sh_placement" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e229" source="aw_space" target="ta_support"><data key="relation">prerequisite</data></edge>
+<edge id="e230" source="ps_inside" target="ta_support"><data key="relation">prerequisite</data></edge>
+<edge id="e231" source="aw_space" target="ta_create_space"><data key="relation">prerequisite</data></edge>
+<edge id="e232" source="mv_agility" target="ta_create_space"><data key="relation">prerequisite</data></edge>
+<edge id="e233" source="ta_create_space" target="ta_offball"><data key="relation">prerequisite</data></edge>
+<edge id="e234" source="aw_read_cues" target="ta_offball"><data key="relation">prerequisite</data></edge>
+<edge id="e235" source="ta_offball" target="ta_onside"><data key="relation">prerequisite</data></edge>
+<edge id="e236" source="lw_offside" target="ta_onside"><data key="relation">prerequisite</data></edge>
+<edge id="e237" source="ta_support" target="ta_width_depth"><data key="relation">prerequisite</data></edge>
+<edge id="e238" source="ta_offball" target="ta_overlap"><data key="relation">prerequisite</data></edge>
+<edge id="e239" source="ta_width_depth" target="ta_overlap"><data key="relation">prerequisite</data></edge>
+<edge id="e240" source="ta_offball" target="ta_thirdman"><data key="relation">prerequisite</data></edge>
+<edge id="e241" source="ps_wall" target="ta_thirdman"><data key="relation">prerequisite</data></edge>
+<edge id="e242" source="ta_offball" target="ta_box"><data key="relation">prerequisite</data></edge>
+<edge id="e243" source="aw_flight" target="ta_box"><data key="relation">prerequisite</data></edge>
+<edge id="e244" source="ps_wall" target="ta_combination"><data key="relation">prerequisite</data></edge>
+<edge id="e245" source="ta_overlap" target="ta_combination"><data key="relation">prerequisite</data></edge>
+<edge id="e246" source="ta_thirdman" target="ta_combination"><data key="relation">prerequisite</data></edge>
+<edge id="e247" source="lw_rules" target="tm_positions"><data key="relation">prerequisite</data></edge>
+<edge id="e248" source="tm_positions" target="tm_formation"><data key="relation">prerequisite</data></edge>
+<edge id="e249" source="ta_width_depth" target="tm_formation"><data key="relation">prerequisite</data></edge>
+<edge id="e250" source="tm_formation" target="tm_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e251" source="aw_space" target="tm_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e252" source="ta_width_depth" target="tm_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e253" source="ta_support" target="tm_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e254" source="ta_offball" target="tm_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e255" source="df_jockey" target="tm_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e256" source="df_marking" target="tm_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e257" source="tm_defend" target="tm_cover"><data key="relation">prerequisite</data></edge>
+<edge id="e258" source="tm_cover" target="tm_compact"><data key="relation">prerequisite</data></edge>
+<edge id="e259" source="tm_formation" target="tm_compact"><data key="relation">prerequisite</data></edge>
+<edge id="e260" source="tm_compact" target="tm_backline"><data key="relation">prerequisite</data></edge>
+<edge id="e261" source="lw_offside" target="tm_backline"><data key="relation">prerequisite</data></edge>
+<edge id="e262" source="mn_comm" target="tm_backline"><data key="relation">prerequisite</data></edge>
+<edge id="e263" source="tm_compact" target="tm_zonal"><data key="relation">prerequisite</data></edge>
+<edge id="e264" source="df_marking" target="tm_zonal"><data key="relation">prerequisite</data></edge>
+<edge id="e265" source="tm_compact" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e266" source="df_approach" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e267" source="aw_read_cues" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e268" source="mv_rsa" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e269" source="tm_compact" target="tm_lowblock"><data key="relation">prerequisite</data></edge>
+<edge id="e270" source="df_blockshot" target="tm_lowblock"><data key="relation">prerequisite</data></edge>
+<edge id="e271" source="ta_support" target="tm_possession"><data key="relation">prerequisite</data></edge>
+<edge id="e272" source="ps_onetouch" target="tm_possession"><data key="relation">prerequisite</data></edge>
+<edge id="e273" source="rc_halfturn" target="tm_possession"><data key="relation">prerequisite</data></edge>
+<edge id="e274" source="tm_possession" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e275" source="tm_formation" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e276" source="ps_pressure" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e277" source="gk_feet" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e278" source="tm_attack" target="tm_transition"><data key="relation">prerequisite</data></edge>
+<edge id="e279" source="tm_defend" target="tm_transition"><data key="relation">prerequisite</data></edge>
+<edge id="e280" source="tm_transition" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e281" source="dr_speed" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e282" source="ps_through" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e283" source="ta_offball" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e284" source="tm_transition" target="tm_counterpress"><data key="relation">prerequisite</data></edge>
+<edge id="e285" source="tm_press" target="tm_counterpress"><data key="relation">prerequisite</data></edge>
+<edge id="e286" source="tm_possession" target="tm_overload"><data key="relation">prerequisite</data></edge>
+<edge id="e287" source="ta_thirdman" target="tm_overload"><data key="relation">prerequisite</data></edge>
+<edge id="e288" source="tm_lines" target="tm_overload"><data key="relation">prerequisite</data></edge>
+<edge id="e289" source="tm_transition" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e290" source="tm_lowblock" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e291" source="tm_possession" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e292" source="mn_composure" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e293" source="lw_rules" target="sp_throw"><data key="relation">prerequisite</data></edge>
+<edge id="e294" source="mv_coord" target="sp_throw"><data key="relation">prerequisite</data></edge>
+<edge id="e295" source="ps_cross" target="sp_corner_delivery"><data key="relation">prerequisite</data></edge>
+<edge id="e296" source="ta_box" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e297" source="sh_header" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e298" source="sp_corner_delivery" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e299" source="tm_zonal" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e300" source="hd_defensive" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e301" source="gk_command" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e302" source="ps_weight" target="sp_freekick_routine"><data key="relation">prerequisite</data></edge>
+<edge id="e303" source="ta_offball" target="sp_freekick_routine"><data key="relation">prerequisite</data></edge>
+<edge id="e304" source="gk_angles" target="sp_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e305" source="mn_comm" target="sp_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e306" source="mn_focus" target="mn_composure"><data key="relation">prerequisite</data></edge>
+<edge id="e307" source="mn_comm" target="mn_leader"><data key="relation">prerequisite</data></edge>
+<edge id="e308" source="mn_composure" target="mn_leader"><data key="relation">prerequisite</data></edge>
+<edge id="e309" source="tm_formation" target="mn_leader"><data key="relation">prerequisite</data></edge>
+</graph></graphml>

@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""Source of truth for the football skills map.
+One line per skill:  id | label | group | type | priority | prerequisites | description | example | coach check
+priority: 1 = core match-defining, 2 = important, blank = specialist/supporting.
+prerequisites: comma-separated ids that must be reasonably secure FIRST (hard gates only).
+Run:  python3 skills.py   -> writes nodes.csv + edges.csv, then run build_all.py."""
+import csv
+
+SKILLS = r"""
+# ---------- Laws of the game ----------
+lw_rules|Basic laws of the game|Laws|law|2||Ball in/out of play, goals, restarts and the roles of referee and assistants.|Knowing a throw-in is awarded against the team that touched it last.|Player can name the restart for 5 different stoppages.
+lw_fouls|Fouls & fair challenges|Laws|law|2|lw_rules|What makes a challenge careless, reckless or excessive force, and handball basics.|Playing the ball first vs. going through the player.|Player can explain why 3 video clips are or aren't fouls.
+lw_offside|Offside law|Laws|law|2|lw_rules|A player is offside if involved in play while nearer the goal line than ball and second-last defender when passed to.|Level with the last defender = onside.|Player correctly calls 8/10 offside freeze-frames.
+# ---------- Movement / athletic foundations ----------
+mv_balance|Balance & body control|Movement|skill|1||Staying stable on one leg and while moving, the base of every technique.|Standing on one foot while the other strikes a ball.|Hold single-leg balance 20 s each side, eyes open.
+mv_coord|Foot-eye coordination|Movement|skill|2|mv_balance|Timing foot movements to a moving object.|Tapping a rolling ball with alternate feet.|Taps a rolling ball 10 times without missing.
+mv_run|Running technique|Movement|skill|2||Efficient arm drive, posture and foot strike.|Running tall on the balls of the feet.|Smooth 20 m run with relaxed shoulders.
+mv_accel|Acceleration|Movement|skill|1|mv_run|Reaching top speed quickly over the first 5–10 m.|Exploding past a defender after a touch.|Timed 10 m sprint improves over a block.
+mv_agility|Agility & change of direction|Movement|skill|1|mv_balance,mv_run|Decelerating, planting and re-accelerating in a new direction.|Cutting sharply at a cone without slipping.|Completes a 5-10-5 shuttle under target time.
+mv_jump|Jumping & landing|Movement|skill|2|mv_balance|One- and two-footed take-off and safe landing.|Leaping from a run to meet a high ball.|Lands softly, knees over toes, 5/5 jumps.
+mv_strength|Core & body strength|Movement|skill|2||Trunk and leg strength to hold position in contact.|Staying upright when nudged in a duel.|Holds a 45 s plank; stays balanced when pushed.
+mv_endurance|Aerobic endurance|Movement|skill|2|mv_run|Sustaining effort across a full match.|Still pressing in the final 10 minutes.|Hits age-appropriate beep/yo-yo test level.
+mv_rsa|Repeated sprint ability|Movement|skill|2|mv_accel,mv_endurance|Recovering fast enough to sprint again and again.|Six recovery runs in a high-press spell.|6 x 30 m sprints with < 10% drop-off.
+# ---------- Ball mastery ----------
+bm_surfaces|Foot surfaces|Ball mastery|concept|1|mv_coord|Inside, outside, sole, laces and heel each move the ball differently.|Choosing the sole to stop, the laces to drive.|Names and demonstrates all 5 surfaces.
+bm_toetaps|Toe taps & sole rolls|Ball mastery|subskill|2|bm_surfaces,mv_balance|Light alternating sole contacts to keep the ball under control.|Rolling the ball across the body with the sole.|30 clean toe taps in 20 s.
+bm_insideout|Inside–outside touches|Ball mastery|subskill|2|bm_toetaps|Moving the ball side to side with inside then outside of one foot.|Shifting the ball past a defender's foot.|20 touches each foot without losing the ball.
+bm_pullback|Pull-back (drag-back)|Ball mastery|subskill|2|bm_toetaps|Dragging the ball back with the sole to stop or reverse.|Stopping dead as a defender over-commits.|Pull-back and go in 3 directions cleanly.
+bm_juggle_feet|Juggling – feet|Ball mastery|skill||bm_surfaces,mv_coord|Keeping the ball up with the laces, building touch and timing.|10 kick-ups alternating feet.|Age-target juggles (e.g. 20+) without dropping.
+bm_juggle_body|Juggling – thigh & head|Ball mastery|skill||bm_juggle_feet|Mixing thigh and head into juggling for full-body touch.|Foot–thigh–head–foot sequence.|Completes the sequence 3 times in a row.
+bm_weakfoot|Two-footedness|Ball mastery|skill|1|bm_surfaces|Being comfortable using the weaker foot for basic actions.|Dribbling a slalom with the left foot only.|Weak-foot slalom within 20% of strong foot.
+bm_turn_inside|Inside hook turn|Ball mastery|subskill|2|bm_insideout,mv_agility|Hooking the ball back with the inside of the foot to turn 180°.|Turning away from a closing defender.|Turns at a cone and exits at pace, both feet.
+bm_turn_outside|Outside hook turn|Ball mastery|subskill|2|bm_insideout,mv_agility|Turning with the outside of the foot, keeping body between ball and opponent.|Turning toward the touchline under pressure.|Clean turn both directions at jogging pace.
+bm_turn_cruyff|Cruyff turn|Ball mastery|subskill||bm_turn_inside,bm_pullback|Faking a pass/cross, then dragging the ball behind the standing leg.|Wide player fakes a cross and cuts back inside.|Performs it at speed beside a passive defender.
+bm_turn_stepover|Step-over turn|Ball mastery|subskill||bm_turn_outside|Stepping over the ball and turning with the other foot's outside.|Escaping a defender who is tight behind.|Executes both sides without breaking stride.
+# ---------- Dribbling ----------
+dr_close|Close-control dribbling|Dribbling|skill|1|bm_toetaps,bm_insideout,mv_run|Moving with frequent small touches, ball always within reach.|Weaving through a crowded area.|Cone slalom with no cones touched.
+dr_speed|Running with the ball|Dribbling|skill|1|dr_close,mv_accel|Fewer, longer touches to cover space at speed.|Carrying 30 m into open space on a counter.|30 m with ball within 1 s of 30 m without.
+dr_headup|Dribbling with head up|Dribbling|skill|1|dr_close,aw_scan|Controlling by feel so the eyes can read the field.|Calling out coach's raised fingers while dribbling.|Reads 4/5 visual signals mid-dribble.
+dr_pace|Change of pace|Dribbling|skill|1|dr_speed|Slowing to lure a defender, then exploding past.|Lull a full-back then accelerate down the line.|Beats a passive defender with pace change alone.
+dr_direction|Change of direction with ball|Dribbling|skill|1|dr_close,mv_agility,bm_turn_inside|Cutting sharply with the ball to unbalance a defender.|Cutting inside onto the stronger foot.|Box drill: 4 sharp cuts without losing the ball.
+dr_feint|Body feint / shoulder drop|Dribbling|skill|2|dr_direction|Selling a fake with the body before going the other way.|Dropping the left shoulder, going right.|Defender commits the wrong way in 3/5 reps.
+dr_stepover|Step-over (dribbling move)|Dribbling|subskill||dr_feint,bm_turn_stepover|Circling a foot over the ball to fake direction.|Winger step-over before going outside.|Fluent at speed, both feet.
+dr_scissors|Scissors|Dribbling|subskill||dr_stepover|Inside-to-outside step around the ball to fake direction.|Double scissors to freeze a defender.|Completes it then accelerates away.
+dr_elastico|Elastico (flip-flap)|Dribbling|subskill||dr_feint,bm_insideout|Outside then quick inside touch with the same foot.|Snapping past a defender who lunges.|Performs it at walking pace past a cone, then jogging.
+dr_croqueta|La croqueta|Dribbling|subskill||dr_feint,bm_weakfoot|Quick foot-to-foot shift across the body past a lunge.|Gliding past a tackle in midfield.|Sidesteps a lunging pad 4/5 times.
+dr_1v1|Beating a defender 1v1|Dribbling|skill|1|dr_feint,dr_pace|Combining feints and pace changes to get past a defender.|Winger isolates the full-back and goes past.|Wins > 40% of live 1v1s to an end line.
+dr_shield|Shielding the ball|Dribbling|skill|1|dr_close,mv_strength|Using the body as a barrier between opponent and ball.|Holding the ball near the corner flag to waste time.|Keeps ball 10 s inside a grid vs. active defender.
+dr_escape|Dribbling out of pressure|Dribbling|skill|2|dr_shield,bm_turn_inside,bm_turn_outside,dr_headup|Turning and carrying away from tight pressure into space.|Midfielder spins out of a two-player press.|Escapes a 2v1 squeeze 3/5 times.
+dr_carry_lines|Carrying through lines|Dribbling|skill|2|dr_speed,dr_headup,tm_lines|Driving with the ball through gaps between opposition lines.|Centre-back steps into midfield with the ball.|Carries past a line then releases a pass.
+# ---------- Receiving / first touch ----------
+rc_inside|Receiving with inside of foot|Receiving|skill|1|bm_surfaces,mv_balance|Stopping a rolling ball with the inside of the foot.|Controlling a teammate's ground pass.|10/10 clean stops from 10 m passes.
+rc_sole|Receiving with the sole|Receiving|subskill|2|bm_toetaps|Trapping the ball dead under the sole.|Futsal-style stop in tight areas.|Stops 8/10 driven passes dead.
+rc_cushion|Cushioned touch|Receiving|skill|1|rc_inside|Withdrawing the foot on contact to kill pace.|Taking the sting out of a hard pass.|Ball stays within 1 m on 8/10 firm passes.
+rc_directional|Directional first touch|Receiving|skill|1|rc_cushion,dr_close|First touch that moves the ball where the next action needs it.|Touching away from a defender into space.|First touch through a cone gate 8/10.
+rc_halfturn|Receiving on the half-turn|Receiving|skill|1|rc_directional,aw_scan|Open body shape so you can see forward and receive across the body.|Central midfielder receives and plays forward in one movement.|Receives on back foot and faces forward in ≤ 2 touches.
+rc_thigh|Thigh control|Receiving|subskill|2|bm_juggle_body,rc_cushion|Cushioning a dropping ball with the thigh.|Controlling a lofted pass at waist height.|7/10 thigh controls land within reach.
+rc_chest|Chest control|Receiving|subskill|2|rc_thigh,aw_flight|Leaning back and cushioning a high ball with the chest.|Striker chests down a long ball.|7/10 chest controls land at the feet.
+rc_aerial_foot|Instep control of dropping ball|Receiving|subskill|2|bm_juggle_feet,rc_cushion,aw_flight|Killing a ball from the air with the laces or inside.|Bringing down a 40 m switch.|6/10 aerial balls controlled with one touch.
+rc_pressure|Receiving under pressure|Receiving|skill|1|rc_halfturn,dr_shield|Protecting and controlling the ball with a defender tight.|Receiving with a defender on your back.|Keeps possession 4/5 times vs. active pressure.
+rc_holdup|Hold-up play (back to goal)|Receiving|skill|2|rc_pressure,rc_chest|Securing long balls with back to goal so teammates can join.|Target striker holds off a centre-back.|Holds ball 3+ s and lays off 3/5 times.
+rc_layoff|Lay-off / set pass|Receiving|subskill|2|rc_cushion,ps_inside|Playing a first-time cushioned pass back to a supporting player.|Striker sets the ball for an arriving midfielder.|8/10 lay-offs land in the runner's stride.
+# ---------- Passing ----------
+ps_inside|Short pass – inside of foot|Passing|skill|1|bm_surfaces,mv_balance|Side-foot pass with locked ankle and standing foot beside the ball.|10 m pass to a teammate's feet.|8/10 passes through a 1 m gate at 10 m.
+ps_accuracy|Passing accuracy|Passing|skill|1|ps_inside|Consistently hitting a target foot.|Passing to the teammate's far foot.|8/10 to a marked foot at 15 m.
+ps_weight|Pass weight|Passing|skill|1|ps_accuracy|Pace that the receiver can control and use.|Softer to feet, firmer into space.|Receiver needs no adjustment on 8/10.
+ps_weakfoot|Weak-foot passing|Passing|skill|1|ps_inside,bm_weakfoot|Passing reliably with the weaker foot.|Left-foot pass to a left-side teammate.|6/10 weak-foot passes through gate.
+ps_onetouch|One-touch passing|Passing|skill|1|ps_weight,rc_cushion|Redirecting a moving ball first time.|Quick combinations in a rondo.|20 one-touch passes in pairs without error.
+ps_wall|Wall pass (give-and-go)|Passing|skill|2|ps_onetouch,ta_create_space|Pass, run, and receive the first-time return behind a defender.|1-2 around a defender at the edge of the box.|Completes 1-2 past a passive defender 4/5.
+ps_driven|Driven pass (laces)|Passing|skill|2|ps_accuracy,bm_surfaces|Low, hard pass struck with the laces over the ball.|Driving a ball into a striker's feet 30 m away.|Ball stays below knee height to 25 m, 6/10.
+ps_lofted|Lofted pass|Passing|skill|2|ps_accuracy,bm_surfaces|Striking under the ball to lift it over opponents.|Clipping a ball over a midfield line.|Lands in a 5 m box at 30 m, 5/10.
+ps_chip|Chip pass|Passing|subskill||ps_lofted|Stabbing under the ball for steep lift and backspin over short distances.|Chipping over a defender to a runner.|Clears a 1.5 m barrier at 10 m, 6/10.
+ps_outside|Outside-of-foot pass|Passing|subskill||ps_inside,bm_insideout|Passing with the outside of the foot, often with curve.|Trivela pass bending around a defender.|6/10 outside-foot passes on target at 15 m.
+ps_through|Through ball|Passing|skill|1|ps_weight,aw_read_runs|Pass into space behind defenders for a runner.|Slipping a striker in behind the back line.|Runner reaches 4/6 balls before keeper/defender.
+ps_switch|Switching play|Passing|skill|2|ps_lofted,aw_scan|Long pass to move the ball quickly to the far side.|Diagonal to an isolated winger.|Reaches the far channel 5/10 in game.
+ps_cross|Crossing|Passing|skill|1|ps_driven,ps_lofted,dr_speed|Delivering the ball from wide into the box.|Whipped cross between keeper and defenders.|5/10 crosses land in the target zone.
+ps_cutback|Cut-back|Passing|skill|2|ps_inside,dr_speed,aw_scan|Pulling the ball back from the byline to a runner.|Byline cut-back to the penalty spot.|Arrives in the runner's stride 6/10.
+ps_disguise|Disguised / no-look pass|Passing|subskill||ps_weight,dr_feint|Hiding pass intention with body shape or eyes.|Looking right, passing left.|Defender moves the wrong way 3/5 reps.
+ps_linebreak|Line-breaking pass|Passing|skill|1|ps_driven,ps_through,tm_lines|Pass that bypasses an opposition line to a player between lines.|Centre-back fizzes a pass into the No. 10.|Completes 3+ per game in match analysis.
+ps_pressure|Passing under pressure|Passing|skill|1|ps_onetouch,rc_halfturn|Keeping accuracy when tightly pressed.|Escaping a press with a quick pass.|80% pass accuracy in a tight rondo.
+# ---------- Shooting / finishing ----------
+sh_placement|Placement shot (side-foot)|Shooting|skill|1|ps_accuracy|Side-footing the ball into a corner for accuracy over power.|Passing the ball into the bottom corner.|7/10 into corner targets from 12 m.
+sh_instep|Instep drive (laces)|Shooting|skill|1|ps_driven,mv_balance|Powerful shot with laces, body over the ball to keep it low.|Driven shot from the edge of the box.|6/10 on target, below crossbar, from 18 m.
+sh_firsttime|First-time finish|Shooting|skill|1|sh_placement,ps_onetouch|Shooting without a controlling touch.|Side-footing a cut-back first time.|5/10 goals from cut-backs vs. keeper.
+sh_volley|Volley|Shooting|skill||sh_instep,rc_aerial_foot|Striking the ball before it bounces.|Volleying a dropping clearance.|5/10 volleys on target.
+sh_halfvolley|Half-volley|Shooting|skill||sh_instep,aw_flight|Striking just as the ball rises off the ground.|Half-volley from a bouncing cross.|5/10 on target.
+sh_curl|Curled finish|Shooting|skill|2|sh_placement,sh_instep|Bending the ball around the keeper into the far corner.|Cutting in and curling to the far post.|5/10 far-corner curls from the box edge.
+sh_chip|Chip finish|Shooting|subskill||ps_chip,sh_placement|Lifting the ball over an advancing keeper.|Dinking over a rushing goalkeeper.|4/10 chips score vs. advancing keeper.
+sh_weakfoot|Weak-foot finishing|Shooting|skill|1|sh_placement,bm_weakfoot|Finishing with the weaker foot.|Left-foot finish when the chance falls left.|5/10 on target, weak foot, 12 m.
+sh_1v1|Finishing 1v1 vs keeper|Shooting|skill|1|sh_placement,dr_speed,aw_decision|Choosing to shoot early, round, or chip when through on goal.|Through on goal from halfway.|Scores 5/10 live breakaways.
+sh_long|Long-range shooting|Shooting|skill|2|sh_instep,sh_curl|Scoring from 20 m+ with power and accuracy.|Strike from 25 m into the top corner.|4/10 on target from 25 m.
+sh_header|Attacking header|Shooting|skill|2|hd_power,hd_jump,aw_flight|Heading towards goal, ideally downward.|Glancing header from a corner.|5/10 headers on target from crosses.
+sh_penalty|Penalty kick|Shooting|skill|2|sh_placement,sh_instep,mn_composure|Consistent routine and placement from 11 m.|Picking a corner and committing.|8/10 penalties scored vs. keeper.
+sh_freekick|Direct free kick|Shooting|skill||sh_curl,sh_long|Bending or driving a dead ball over/around a wall.|Curling over a 4-man wall.|3/10 on target over a mannequin wall.
+# ---------- Heading ----------
+hd_basic|Heading technique|Heading|skill|2|aw_flight,mv_balance|Forehead contact, eyes open, neck firm. Follow your national body's youth heading guidelines (limited/no heading for young players).|Heading a gently tossed ball back to a partner.|8/10 clean forehead contacts.
+hd_jump|Jumping header|Heading|skill|2|hd_basic,mv_jump|Timing a jump to meet the ball at the highest point.|Rising to meet a goal kick.|Meets ball at peak of jump 6/10.
+hd_power|Power & direction heading|Heading|skill|2|hd_basic|Using neck and trunk to direct the header with force.|Glancing a header into the far corner.|Heads to a chosen target 6/10.
+hd_flick|Flick-on|Heading|subskill||hd_basic,aw_flight|Glancing the ball backwards to extend its path.|Near-post flick-on from a corner.|Ball continues in intended direction 5/10.
+hd_defensive|Defensive header|Heading|skill|2|hd_jump,hd_power|Heading high, far and wide to clear danger.|Centre-back clearing a cross.|Clears 15 m+ out of the box 7/10.
+hd_duel|Aerial duel|Heading|skill|2|hd_jump,mv_strength,lw_fouls|Winning headers under physical contest, legally.|Winning a 50-50 from a goal kick.|Wins > 50% of contested headers in practice.
+# ---------- Defending ----------
+df_stance|Defensive stance|Defending|skill|1|mv_balance,mv_agility|Side-on, knees bent, weight on balls of the feet.|Standing half-turned to the attacker.|Holds stance and moves laterally for 10 s.
+df_approach|Closing down|Defending|skill|1|df_stance,mv_accel|Sprinting to the ball carrier then slowing to arrive balanced.|Closing a full-back down and braking at 1–2 m.|Arrives balanced (not lunging) 8/10.
+df_jockey|Jockeying|Defending|skill|1|df_stance|Backing off at arm's length, delaying the attacker.|Delaying a winger until help arrives.|Delays attacker 5 s without being beaten.
+df_show|Showing one way|Defending|skill|1|df_jockey,df_approach|Angling the body to force the attacker to the weaker side or touchline.|Showing a winger onto their weak foot.|Attacker goes the shown way 4/5 times.
+df_poke|Poke tackle|Defending|subskill|2|df_jockey|Toe-poking the ball away when it's exposed.|Nicking the ball off a loose touch.|Wins 3/5 loose touches cleanly.
+df_block|Block tackle|Defending|skill|2|df_stance,mv_strength,lw_fouls|Putting the inside of the foot through the ball with body weight.|50-50 in midfield.|Wins 3/5 block tackles legally.
+df_timing|Tackle timing|Defending|skill|1|df_jockey,aw_read_cues|Choosing the moment to tackle: on a heavy touch or when the ball is exposed.|Waiting for the attacker's touch to go long.|Tackle success > 60% in 1v1 drills.
+df_slide|Slide tackle|Defending|skill||df_block,df_timing,lw_fouls|Sliding to win or block the ball as a last resort.|Recovery slide to stop a cross.|Wins the ball without contact 4/5 on soft surface.
+df_intercept|Interception|Defending|skill|1|aw_anticipate,mv_accel|Reading and stepping in front of a pass.|Stepping in front of a striker to cut out a pass.|Intercepts 3+ passes in a 5-min SSG.
+df_duel|Physical duel / shoulder charge|Defending|skill|2|mv_strength,df_stance,lw_fouls|Using legal shoulder-to-shoulder contact to win the ball.|Muscling a striker off a long ball.|Wins 50%+ of shoulder duels legally.
+df_recovery|Recovery run|Defending|skill|2|mv_rsa,aw_scan|Sprinting back goal-side after losing position.|Full-back racing back on a counter.|Gets goal-side within 5 s, 4/5.
+df_1v1|1v1 defending|Defending|skill|1|df_show,df_timing,df_poke|Combining stance, showing and timing to stop an attacker.|Shutting down a winger with no cover.|Stops > 60% of live 1v1s.
+df_marking|Marking (goal-side)|Defending|skill|1|df_stance,aw_scan|Staying between opponent and goal, seeing ball and player.|Tracking a striker's run into the box.|Stays goal-side through 5 movement reps.
+df_blockshot|Blocking shots & crosses|Defending|skill|2|df_stance,df_timing,mn_courage|Getting body in line to block, arms behind.|Blocking a shot from the edge of the box.|Blocks 3/5 without handball.
+df_clear|Clearances|Defending|skill|2|sh_instep,hd_defensive,aw_decision|Getting the ball high, far and wide when under pressure.|Volleying a loose ball into the stands.|Clears 30 m+ out wide 7/10 under pressure.
+# ---------- Goalkeeping ----------
+gk_stance|GK set position|Goalkeeping|skill|1|mv_balance|Ready stance: feet shoulder-width, weight forward, hands ready.|Setting as the striker shoots.|Set before every shot in a 10-shot drill.
+gk_wcatch|W / contour catch|Goalkeeping|skill|1|gk_stance,mv_coord|Catching chest-height and above with thumbs-behind-ball W shape.|Catching a shot at head height.|9/10 clean catches at medium pace.
+gk_scoop|Scoop catch (low balls)|Goalkeeping|skill|1|gk_stance|Getting body behind ground and low balls and scooping them up.|Gathering a low shot to the stomach.|10/10 low balls gathered with body behind.
+gk_footwork|GK footwork|Goalkeeping|skill|1|gk_stance,mv_agility|Shuffles and crossovers to stay set while moving across goal.|Moving across goal as the ball is switched.|Stays square across 5 positions.
+gk_angles|Positioning & angles|Goalkeeping|concept|1|gk_footwork|Positioning on the line between ball and goal centre and closing angles.|Stepping out to narrow the near post.|Correct position for 8/10 ball positions.
+gk_collapse|Collapse dive|Goalkeeping|skill|1|gk_wcatch,gk_scoop|Dropping sideways onto the ball for shots close to the body.|Saving a low shot just wide of the feet.|Saves 8/10 low shots both sides.
+gk_dive|Extension dive|Goalkeeping|skill|1|gk_collapse,mv_jump|Pushing off the near foot to reach shots towards corners.|Full-stretch save to the top corner.|Reaches 6/10 corner shots.
+gk_parry|Parrying & deflecting|Goalkeeping|skill|2|gk_dive|Pushing shots wide/over when they can't be held.|Tipping a long shot over the bar.|Parries land away from danger 7/10.
+gk_highball|Claiming crosses & high balls|Goalkeeping|skill|1|gk_wcatch,mv_jump,aw_flight|Attacking crosses at the highest point, calling 'keeper'.|Catching a corner above crowded players.|Claims 7/10 crosses in traffic.
+gk_punch|Punching|Goalkeeping|subskill||gk_highball|Punching high, far and wide when catching is unsafe.|Two-fist punch out of a crowded six-yard box.|Punches clear the box 6/10.
+gk_1v1|Smothering 1v1s|Goalkeeping|skill|1|gk_angles,gk_collapse,mn_courage|Closing down and making a big shape to stop a breakaway.|Spreading to block a one-on-one.|Stops 4/10 breakaways.
+gk_throw|Throw & roll distribution|Goalkeeping|skill|2|gk_wcatch|Overarm, sidearm and bowling distribution to start attacks.|Javelin throw to a winger on the halfway line.|Lands at teammate's feet 8/10 to 30 m.
+gk_kick|Goal kicks, punts & drop-kicks|Goalkeeping|skill|2|ps_lofted,sh_instep|Long kicking from the ground and from hands.|Drop-kick to the striker.|Reaches target zone 6/10.
+gk_feet|Playing with the feet|Goalkeeping|skill|1|ps_inside,rc_directional,aw_scan|Receiving back-passes and passing out under pressure.|Keeper plays around a pressing striker.|90% pass completion in build-up drill.
+gk_command|Commanding the box|Goalkeeping|skill|2|gk_highball,mn_comm|Organising defenders and dominating the area.|Calling the wall and marking at corners.|Clear, early calls every set piece.
+gk_penalty|Penalty saving|Goalkeeping|skill||gk_dive,aw_read_cues|Reading the taker's run-up and hips, staying big.|Reading hip angle and diving early enough.|Saves 2/10 penalties in practice.
+gk_sweeper|Sweeper-keeper|Goalkeeping|skill|2|gk_feet,gk_angles,aw_anticipate|Coming off the line to clear balls played behind a high line.|Rushing out to clear a through ball.|Correct come/stay decision 8/10.
+# ---------- Awareness / game intelligence ----------
+aw_scan|Scanning (checking shoulders)|Awareness|skill|1||Looking around before receiving to build a picture of the field.|Two shoulder checks before the ball arrives.|Scans 2+ times before 8/10 receptions.
+aw_flight|Judging ball flight|Awareness|skill|2|mv_coord|Predicting where a high or bouncing ball will land.|Getting under a lofted pass early.|Arrives at landing spot on 8/10 throws.
+aw_space|Recognising space|Awareness|concept|1|aw_scan|Seeing where gaps and free areas are on the pitch.|Spotting space behind a full-back.|Points to the biggest open space when play freezes.
+aw_read_cues|Reading body cues|Awareness|skill|2|aw_scan|Reading opponents' hips, plant foot and eyes to predict actions.|Seeing the attacker's hips open before a pass.|Predicts direction correctly 7/10 clips.
+aw_read_runs|Reading teammates' runs|Awareness|skill|1|aw_scan,aw_space|Seeing when and where a teammate will run.|Noticing the striker curling behind the centre-back.|Identifies run before it starts 6/10.
+aw_anticipate|Anticipation|Awareness|skill|1|aw_read_cues,aw_flight|Moving before the ball is played based on what you read.|Starting to step in before the pass leaves the foot.|First to the second ball 6/10 in SSG.
+aw_decision|Decision-making: pass, dribble or shoot|Awareness|skill|1|aw_scan,aw_space,ps_accuracy,dr_close,sh_placement|Choosing the best option at the right time.|Passing instead of shooting from a tight angle.|Coach agrees with 7/10 choices in video review.
+# ---------- Individual tactics (attacking) ----------
+ta_support|Support angles|Tactics – individual|principle|1|aw_space,ps_inside|Offering a passing angle off the ball carrier's line of pressure.|Moving to a diagonal so the pass isn't blocked.|Always offers a clear angle in a 3v1 rondo.
+ta_create_space|Creating space (check away, check back)|Tactics – individual|skill|1|aw_space,mv_agility|Moving away from the ball to pull a marker, then returning to receive.|Striker drifts off then darts short.|Gets free from a marker 3/5 times.
+ta_offball|Off-the-ball runs|Tactics – individual|skill|1|ta_create_space,aw_read_cues|Well-timed runs into space to receive or drag defenders.|Diagonal run behind the full-back.|Makes a forward run on 4/5 transitions.
+ta_onside|Timing runs to stay onside|Tactics – individual|skill|2|ta_offball,lw_offside|Bending or delaying runs to stay level until the pass.|Curving along the line before bursting.|Onside on 8/10 through-ball runs.
+ta_width_depth|Width & depth|Tactics – individual|principle|1|ta_support|Stretching the opponent wide and long to open space.|Winger stays touchline-wide.|Team holds width in a 6v6 without prompting.
+ta_overlap|Overlap & underlap|Tactics – individual|skill|2|ta_offball,ta_width_depth|Running around (overlap) or inside (underlap) the ball carrier.|Full-back overlaps the winger.|Times overlap to arrive as winger releases.
+ta_thirdman|Third-man runs|Tactics – individual|skill|2|ta_offball,ps_wall|A run timed for a pass from a player who isn't the original passer.|A→B lay-off, C already running onto B's pass.|Completes a third-man pattern 3/5 live.
+ta_box|Movement in the box|Tactics – individual|skill|1|ta_offball,aw_flight|Near-post, far-post and cut-back zones; losing the marker.|Darting to the near post ahead of the defender.|Gets to a scoring zone free on 5/10 crosses.
+ta_combination|Combination play|Tactics – individual|skill|1|ps_wall,ta_overlap,ta_thirdman|Linking quick passes and runs to break defences.|1-2, overlap and cross in one move.|Unlocks a 4v3 to goal 3/5 times.
+# ---------- Team tactics ----------
+tm_positions|Positions & roles|Team tactics|concept|2|lw_rules|What each position is responsible for in and out of possession.|A full-back's job when the team attacks.|Explains duties of 4 positions.
+tm_formation|Formations|Team tactics|concept|2|tm_positions,ta_width_depth|How players are arranged (4-3-3, 4-4-2, 3-5-2…) and why.|Recognising a 4-4-2 out of possession.|Draws a formation and names its weak spaces.
+tm_lines|Lines & half-spaces|Team tactics|concept|1|tm_formation,aw_space|Seeing the opponent's lines (defence, midfield, attack) and the channels between them.|Finding space between their midfield and defence.|Identifies 'between the lines' space in video.
+tm_attack|Principles of attack|Team tactics|principle|1|ta_width_depth,ta_support,ta_offball|Penetration, support, width, mobility, improvisation.|Choosing penetration first, then support.|Names and spots all 5 in a clip.
+tm_defend|Principles of defence|Team tactics|principle|1|df_jockey,df_marking|Pressure, cover, balance, delay, compactness.|First defender presses, second covers.|Takes correct 1st/2nd/3rd defender role in 3v3.
+tm_cover|Cover & balance|Team tactics|skill|1|tm_defend|Second defender covers the first; third balances the far side.|CB covers behind the full-back who presses.|Correct cover angle 8/10 in 2v2.
+tm_compact|Compactness & shape|Team tactics|principle|1|tm_cover,tm_formation|Keeping short distances between and across lines.|Back four and midfield 10–15 m apart.|Unit stays compact while shifting across.
+tm_backline|Back-line unit & offside trap|Team tactics|skill|2|tm_compact,lw_offside,mn_comm|Stepping up and dropping as one line.|Back four steps up together on a back pass.|Line stays flat on 8/10 cues.
+tm_zonal|Zonal vs man marking|Team tactics|concept|2|tm_compact,df_marking|Defending spaces vs. defending specific players, and hybrids.|Zonal at corners, man-marking the playmaker.|Explains pros/cons and executes both.
+tm_press|Pressing & pressing triggers|Team tactics|skill|1|tm_compact,df_approach,aw_read_cues,mv_rsa|Coordinated pressure on cues like a back pass or poor touch.|Striker curves run to cut the CB-CB pass.|Team presses together on 4/5 triggers.
+tm_lowblock|Low-block defending|Team tactics|skill|2|tm_compact,df_blockshot|Sitting deep and narrow to deny space in front of goal.|Protecting a lead with two banks of four.|Concedes no clear chance in a 10-min block drill.
+tm_possession|Keeping possession|Team tactics|skill|1|ta_support,ps_onetouch,rc_halfturn|Circulating the ball patiently with good angles and movement.|Rondos and positional games.|Keeps 10+ passes in a 5v3.
+tm_buildup|Building from the back|Team tactics|skill|2|tm_possession,tm_formation,ps_pressure,gk_feet|Playing out from keeper and defenders through the thirds.|CBs split wide, pivot drops in.|Progresses past first press 3/5.
+tm_transition|Transitions|Team tactics|principle|1|tm_attack,tm_defend|Reacting instantly when the ball changes possession.|Losing the ball → immediate reaction.|Team reacts within 2 s on 4/5 turnovers.
+tm_counter|Counter-attacking|Team tactics|skill|1|tm_transition,dr_speed,ps_through,ta_offball|Attacking fast before the opponent re-organises.|Win the ball, three passes, shot.|Shoots within 10 s on 3/5 regains.
+tm_counterpress|Counter-pressing|Team tactics|skill|2|tm_transition,tm_press|Pressing instantly after losing the ball to win it back high.|Swarming the ball within 5 s of losing it.|Regains within 6 s on 3/5 losses.
+tm_overload|Overloads & superiority|Team tactics|principle|2|tm_possession,ta_thirdman,tm_lines|Creating extra numbers or better positions in one area.|Full-back inverts to make a 3v2 in midfield.|Creates a free player in 4/5 build-ups.
+tm_management|Game management|Team tactics|skill|2|tm_transition,tm_lowblock,tm_possession,mn_composure|Adapting tempo and risk to the score and time.|Slowing the game when 1-0 up late on.|Coach-rated good decisions in final 10 min.
+# ---------- Set pieces ----------
+sp_throw|Throw-in technique|Set pieces|skill|2|lw_rules,mv_coord|Legal throw: both feet down, both hands, from behind the head.|Quick throw to a teammate's feet.|10/10 legal throws.
+sp_corner_delivery|Corner delivery|Set pieces|skill|2|ps_cross|Inswinging/outswinging corners into target zones.|Inswinger to the near post.|5/10 corners into a chosen zone.
+sp_corner_attack|Attacking corners|Set pieces|skill|2|ta_box,sh_header,sp_corner_delivery|Runs, screens and timing to score from corners.|Near-post run to flick on.|Team scores/creates on 2/10 rehearsed corners.
+sp_corner_defend|Defending corners|Set pieces|skill|2|tm_zonal,hd_defensive,gk_command|Zonal and man assignments for defending corners.|Zonal line at the 6-yard box plus markers.|Clears 8/10 practice corners.
+sp_freekick_routine|Free-kick routines|Set pieces|skill||ps_weight,ta_offball|Rehearsed indirect and direct free-kick patterns.|Dummy run then square pass for a shot.|Executes 2 rehearsed routines correctly.
+sp_wall|Defending free kicks (the wall)|Set pieces|skill||gk_angles,mn_comm|Keeper sets the wall; players hold line and jump together.|Keeper lines the wall over the near post.|Wall set in < 10 s with correct numbers.
+# ---------- Mental ----------
+mn_comm|Communication|Mental|skill|1||Short, clear, early calls: 'man on', 'time', 'keeper'.|Calling 'turn!' to a teammate with time.|Gives 1+ useful call per minute in SSG.
+mn_focus|Concentration|Mental|skill|2||Staying switched on through stoppages and long spells.|Tracking a runner after 80 minutes.|No switch-off goals in 3 matches.
+mn_composure|Composure under pressure|Mental|skill|1|mn_focus|Staying calm and executing when the stakes are high.|Passing calmly while being pressed late on.|Technique holds up in pressure drills.
+mn_resilience|Resilience after mistakes|Mental|skill|2||Recovering quickly from errors.|Asking for the ball again after giving it away.|Next action after an error is positive.
+mn_courage|Courage in challenges|Mental|skill|2||Willingness to block, head and go into duels safely.|Throwing the body in front of a shot.|Commits to 50-50s in practice.
+mn_leader|Leadership & organising|Mental|skill||mn_comm,mn_composure,tm_formation|Organising teammates and setting standards.|Captain reorganising the shape after a sub.|Teammates follow their calls.
+"""
+
+def parse():
+    rows = []
+    for ln in SKILLS.strip().splitlines():
+        if not ln.strip() or ln.startswith("#"): continue
+        p = ln.split("|")
+        assert len(p) == 9, ln
+        rows.append(p)
+    return rows
+
+def main():
+    rows = parse()
+    ids = {r[0] for r in rows}
+    assert len(ids) == len(rows), "duplicate ids"
+    # depth -> development stage
+    pre = {r[0]: [x for x in r[5].split(",") if x] for r in rows}
+    for k, v in pre.items():
+        for x in v: assert x in ids, f"{k}: unknown prereq {x}"
+    depth = {}
+    def dep(k, stack=()):
+        if k in stack: raise SystemExit("cycle: " + " -> ".join(stack + (k,)))
+        if k not in depth: depth[k] = 0 if not pre[k] else 1 + max(dep(x, stack + (k,)) for x in pre[k])
+        return depth[k]
+    for k in pre: dep(k)
+    def stage(d): return "Foundation" if d <= 2 else "Development" if d <= 5 else "Advanced"
+    with open("nodes.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["Id","Label","Category","Type","Paper","Tier","Description","Example","ExamQ"])
+        for r in rows:
+            w.writerow([r[0], r[1], r[2], r[3], stage(depth[r[0]]), r[4], r[6], r[7], r[8]])
+    with open("edges.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["Source","Target","Relation"])
+        for k, v in pre.items():
+            for x in v: w.writerow([x, k, "prerequisite"])
+    from collections import Counter
+    print(len(rows), "skills,", sum(len(v) for v in pre.values()), "prerequisite edges, max depth", max(depth.values()))
+    print(Counter(stage(d) for d in depth.values()))
+
+if __name__ == "__main__":
+    main()
