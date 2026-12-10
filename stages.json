@@ -1,0 +1,187 @@
+[
+ {
+  "name": "Play",
+  "ages": "ages 4–6",
+  "fmt": "2v2",
+  "n": 2,
+  "theme": "Me and the ball",
+  "blurb": "Lots of movement and lots of touches. Children chase, dodge, roll and kick, get to know the ball with every part of the body, and find their own way to score.",
+  "world": [
+   {
+    "country": "Netherlands",
+    "text": "First steps in 2v2: more touches, more goals. Mini-tournaments with changing teams and no league.",
+    "source": "KNVB"
+   },
+   {
+    "country": "Japan",
+    "text": "\"Me and the ball.\" Movement play (walk, run, throw, jump, kick), ball feeling with the whole body, tag games.",
+    "source": "JFA U-6 handbook"
+   },
+   {
+    "country": "England",
+    "text": "The Foundation Phase starts here: a positive, enjoyable first experience across all four corners, not only technique.",
+    "source": "The FA"
+   },
+   {
+    "country": "Belgium",
+    "text": "2v2 for the youngest, added in 2014: children of this age mostly want to dribble and score.",
+    "source": "RBFA, via FIFA Training Centre and secondary sources"
+   },
+   {
+    "country": "USA",
+    "text": "3v3 or 4v4 without keepers on about 15×20 yd. Children discover soccer on their own terms.",
+    "source": "Edison United, US Youth Soccer"
+   }
+  ]
+ },
+ {
+  "name": "Explore",
+  "ages": "ages 7–8",
+  "fmt": "4v4",
+  "n": 4,
+  "theme": "Me, the ball and an opponent",
+  "blurb": "Now there is someone in the way. Players learn to keep the ball, turn away from trouble and beat a player 1v1, while trying many different movements.",
+  "world": [
+   {
+    "country": "Netherlands",
+    "text": "4v4 at U7, then 6v6 at U8 and U9.",
+    "source": "KNVB"
+   },
+   {
+    "country": "Japan",
+    "text": "The pre-golden age: the time to try many basic movements. 4v4 is the basic form of the game.",
+    "source": "JFA U-8/U-10 handbook"
+   },
+   {
+    "country": "England",
+    "text": "No leagues for U8 and U9: up to three trophy events a season, to learn about winning and losing in a fun setting.",
+    "source": "England Football"
+   },
+   {
+    "country": "Spain",
+    "text": "Rondos: keeping the ball in a small space while holding positions. \"A rondo contains everything you need in football\" (Cruyff).",
+    "source": "FC Barcelona"
+   },
+   {
+    "country": "USA",
+    "text": "5v5 with keepers. 1v1 games, Coerver-style moves (toe taps, bells, L-turns) and 15 minutes of home practice a day.",
+    "source": "Edison United"
+   }
+  ]
+ },
+ {
+  "name": "Master",
+  "ages": "ages 9–10",
+  "fmt": "6v6",
+  "n": 6,
+  "theme": "The golden age begins",
+  "blurb": "Body and brain are ready to learn skills fast. Moves get sharper, first touches set up the next action, and simple shapes like triangles appear.",
+  "world": [
+   {
+    "country": "Japan",
+    "text": "The golden age (about 9 to 12) is the best window for learning skills. Many 4v4 variations and 8v8; 11v11 is discouraged at U-10.",
+    "source": "JFA"
+   },
+   {
+    "country": "Netherlands",
+    "text": "6v6 for U10.",
+    "source": "KNVB"
+   },
+   {
+    "country": "England",
+    "text": "Foundation Phase advice splits into 5–8 and 9–12: still all four corners, with more challenge.",
+    "source": "The FA"
+   },
+   {
+    "country": "USA",
+    "text": "7v7 on about 30×47 yd with a build-out line. Roulettes, chops, turning in two touches, triangles and diamonds.",
+    "source": "Edison United"
+   }
+  ]
+ },
+ {
+  "name": "Connect",
+  "ages": "ages 11–12",
+  "fmt": "8v8",
+  "n": 8,
+  "theme": "Me, team-mates and opponents",
+  "blurb": "Playing together: support angles, combinations, the first ideas of attacking and defending as a team, and all four moments of the game.",
+  "world": [
+   {
+    "country": "Netherlands",
+    "text": "8v8 for U11 and U12. The jump from half to full pitch at U12–U13 needs care.",
+    "source": "KNVB"
+   },
+   {
+    "country": "Japan",
+    "text": "8v8 at U-12 since 2011, for more touches and more goal-mouth situations.",
+    "source": "JFA guideline"
+   },
+   {
+    "country": "Belgium",
+    "text": "8v8 on a \"double diamond\" pitch, without league tables.",
+    "source": "RBFA slides (secondary)"
+   },
+   {
+    "country": "USA",
+    "text": "Four moments of the game from U11: attacking, defending and both transitions.",
+    "source": "U.S. Soccer game models"
+   }
+  ]
+ },
+ {
+  "name": "Team",
+  "ages": "ages 13–16",
+  "fmt": "11v11",
+  "n": 11,
+  "theme": "Team, positions and pressure",
+  "blurb": "The full game. Positions, team shape, pressing and transitions, plus the mental side: composure, focus and leading others.",
+  "world": [
+   {
+    "country": "England",
+    "text": "Youth Development Phase (12–16): tactical, psychological and social sides grow, and players mature at very different rates.",
+    "source": "The FA"
+   },
+   {
+    "country": "Belgium",
+    "text": "\"Green bananas\": judge potential, not today's size. Players can play with an older or younger group to match how mature they are.",
+    "source": "RBFA, via FIFA Training Centre"
+   },
+   {
+    "country": "Spain",
+    "text": "Positional play, and every player learns the jobs of the other positions.",
+    "source": "FC Barcelona"
+   },
+   {
+    "country": "USA",
+    "text": "11v11 with systems, pressing, overloads and transitions.",
+    "source": "US Youth Soccer PDM"
+   }
+  ]
+ },
+ {
+  "name": "Perform",
+  "ages": "ages 17+",
+  "fmt": "11v11",
+  "n": 11,
+  "theme": "Ready for senior football",
+  "blurb": "Managing games, switching systems, building from the back and counter-pressing, with the habits that keep a player fit and learning.",
+  "world": [
+   {
+    "country": "England",
+    "text": "Professional Development Phase (17–21).",
+    "source": "The FA"
+   },
+   {
+    "country": "Belgium",
+    "text": "A completion phase from 17.",
+    "source": "RBFA slides (secondary)"
+   },
+   {
+    "country": "USA",
+    "text": "Game management, systems and building from the back.",
+    "source": "US Youth Soccer PDM"
+   }
+  ]
+ }
+]

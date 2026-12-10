@@ -34,10 +34,11 @@ open(os.path.join(d, "football-skills-trainer.html"), "w").write(out)
 print("trainer built:", len(nodes), "skills,", sum(len(v) for v in pre.values()), "prereqs,",
       sum(len(v) for v in enc.values()), "encompassings")
 
-jt = os.path.join(d, "journey_template.html")
-if os.path.exists(jt):
-    open(os.path.join(d, "football-journey.html"), "w").write(open(jt).read().replace("__DATA__", blob))
-    print("journey built: football-journey.html")
+stages = json.dumps(json.load(open(os.path.join(d, "stages.json"))), ensure_ascii=False).replace("</", "<\\/")
+for tp, outf in (("journey_template.html", "football-journey.html"), ("app_template.html", "index.html")):
+    if os.path.exists(os.path.join(d, tp)):
+        open(os.path.join(d, outf), "w").write(open(os.path.join(d, tp)).read().replace("__DATA__", blob).replace("__STAGES__", stages))
+        print("built:", outf)
 
 if DR:
     import urllib.parse
