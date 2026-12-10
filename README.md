@@ -23,8 +23,8 @@ A holistic map of what young football players learn, and when, from first kicks 
 
 | File | What it is |
 |---|---|
-| `index.html` | The app's home page: the Football journey with the app tags. Built by `build_app.py` with `manifest.webmanifest`, `sw.js` (offline cache) and `icons/`. |
-| `football-journey.html` | **Start here.** The illustrated explorer. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
+| `index.html` | **Start here: the Kickwise app.** Players get a profile, a one-minute placement trial, a daily challenge with a drill, and a streak that allows two rest days a week. Stickers come in four tiers: bronze (I can do it), silver (a grown-up saw it), gold (a coach checked it) and shiny (done in a game). The Pitch path, the Album and a player card with five ratings complete the app. Several players can share one phone, and a player code backs up an album. Built from `app_template.html` by `build_trainer.py`. |
+| `football-journey.html` | **Kickwise Explorer.** The illustrated explorer, sharing stickers with the active Kickwise player. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
 | `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
 | `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
 | `drill-book.md` | All 208 drills in one printable document, by stage and corner. |
@@ -32,9 +32,13 @@ A holistic map of what young football players learn, and when, from first kicks 
 | `graph-*.mmd`, `graph*.dot`, `graph-grouped.graphml`, `kumu.json`, `*-obsidian-vault.zip` | The map for Mermaid, Graphviz, yEd, Kumu and Obsidian. |
 | `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data. `nodes.csv` has `Age` and `Source` columns; `edges.csv` has `prerequisite` and weighted `encompasses` rows. |
 
+## Youth soccer program
+
+[`youth-program/`](youth-program/) is a plug-and-play club curriculum for ages 5 to 14. It covers the age-group pathway, game-day rules, the session blueprint, 8-week training blocks for each stage, a futsal module and a coach onboarding checklist. It draws on U.S. Soccer, England, Scotland, Norway, Australia, FIFA, Belgium, the Netherlands, Spain, France, Brazil, Argentina and Japan, and every skill it names links back to this map and its drill book.
+
 ## Install the app
 
-The Football journey, the adaptive trainer and the full skill map make one installable web app. It works offline once opened, has its own icon and opens full screen. App shortcuts go straight to today's training and the skill map.
+Kickwise, the Explorer, the coach trainer and the full skill map make one installable web app. It works offline once opened, has its own icon and opens full screen. App shortcuts go straight to today's challenge, the coach trainer and the skill tree.
 
 - **Address:** https://designili.github.io/football_knowledge_map/ once GitHub Pages is switched on (Settings > Pages > Deploy from a branch: `main`, `/ (root)`).
 - **Android, Chrome or Edge:** tap **Install app** in the header, or use the browser menu's Install option.

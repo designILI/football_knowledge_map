@@ -1,7 +1,7 @@
 {
- "name": "Football journey",
- "short_name": "Football",
- "description": "What young football players learn and when: a skill map, sticker album, drills and an adaptive trainer, built from six countries' youth programmes.",
+ "name": "Kickwise",
+ "short_name": "Kickwise",
+ "description": "Learn football one skill at a time: a daily challenge, sticker album, player card and drills, built from six countries' youth programmes.",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -36,7 +36,18 @@
  ],
  "shortcuts": [
   {
-   "name": "Today's training",
+   "name": "Today's challenge",
+   "short_name": "Today",
+   "url": "./#today",
+   "icons": [
+    {
+     "src": "icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Coach trainer",
    "short_name": "Trainer",
    "url": "football-skills-trainer.html#session",
    "icons": [
