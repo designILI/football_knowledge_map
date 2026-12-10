@@ -16,6 +16,7 @@ A holistic map of what young football players learn, and when, from first kicks 
   - **Team** (13–16)
   - **Perform** (17+)
 - **375 prerequisite links** with no cycles, and **145 weighted "encompassing" links**: practising an advanced skill partly reviews the simpler skills inside it.
+- **Every skill has a drill** (setup, how it runs, coaching points, easier and harder versions) and a YouTube search link for demo videos.
 - **Every skill has an age band and a source.** A build check ensures no skill is introduced before the skills it builds on.
 
 ## Open it
@@ -25,6 +26,7 @@ A holistic map of what young football players learn, and when, from first kicks 
 | `football-journey.html` | **Start here.** The illustrated explorer. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
 | `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
 | `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
+| `drill-book.md` | All 208 drills in one printable document, by stage and corner. |
 | `study-order.md` | Every skill in one valid learning order. |
 | `graph-*.mmd`, `graph*.dot`, `graph-grouped.graphml`, `kumu.json`, `*-obsidian-vault.zip` | The map for Mermaid, Graphviz, yEd, Kumu and Obsidian. |
 | `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data. `nodes.csv` has `Age` and `Source` columns; `edges.csv` has `prerequisite` and weighted `encompasses` rows. |
@@ -74,7 +76,8 @@ All content lives in **`skills.py`**:
 - `SKILLS`: one line per skill;
 - `ENCOMPASS`: weighted component links;
 - `AGES`: band and source for each skill;
-- `CORNER`: which corner each area belongs to.
+- `CORNER`: which corner each area belongs to;
+- `drills.json`: the drill and video search for each skill. The build stops if a skill has no drill.
 
 The explorer's stage descriptions and country notes are in `journey_template.html`.
 
@@ -85,6 +88,9 @@ python3 skills.py && python3 build_all.py . football-skills-map && python3 build
 `skills.py` refuses unknown IDs, cycles, and encompassing links that aren't real prerequisites. It also prints an **AGE CHECK** line for any skill introduced younger than one of its prerequisites; there are currently none.
 
 ## Caveats
+
+- The video links are YouTube searches, not hand-picked videos. Watch before you show one to players.
+- Heading drills for younger players use light balls and low numbers. Check your federation's current heading guidance before running them.
 
 - The links, weights, priorities and coach checks are coaching judgement, checked against the sources above. They are not measured data, and a coach should review them.
 - The 2014 model introduces heading at U-10 with a soft ball. Many federations now restrict heading for younger players, so follow your federation's current rules.
