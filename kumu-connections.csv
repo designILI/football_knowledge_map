@@ -309,3 +309,134 @@ Concentration,Composure under pressure,prerequisite,directed
 Communication,Leadership & organising,prerequisite,directed
 Composure under pressure,Leadership & organising,prerequisite,directed
 Formations,Leadership & organising,prerequisite,directed
+Passing accuracy,Short pass – inside of foot,encompasses,directed
+Pass weight,Passing accuracy,encompasses,directed
+Weak-foot passing,Short pass – inside of foot,encompasses,directed
+Weak-foot passing,Two-footedness,encompasses,directed
+One-touch passing,Pass weight,encompasses,directed
+One-touch passing,Cushioned touch,encompasses,directed
+Wall pass (give-and-go),One-touch passing,encompasses,directed
+Wall pass (give-and-go),"Creating space (check away, check back)",encompasses,directed
+Driven pass (laces),Passing accuracy,encompasses,directed
+Lofted pass,Passing accuracy,encompasses,directed
+Chip pass,Lofted pass,encompasses,directed
+Through ball,Pass weight,encompasses,directed
+Through ball,Reading teammates' runs,encompasses,directed
+Switching play,Lofted pass,encompasses,directed
+Switching play,Scanning (checking shoulders),encompasses,directed
+Crossing,Driven pass (laces),encompasses,directed
+Crossing,Lofted pass,encompasses,directed
+Crossing,Running with the ball,encompasses,directed
+Cut-back,Short pass – inside of foot,encompasses,directed
+Cut-back,Running with the ball,encompasses,directed
+Line-breaking pass,Driven pass (laces),encompasses,directed
+Line-breaking pass,Through ball,encompasses,directed
+Line-breaking pass,Lines & half-spaces,encompasses,directed
+Passing under pressure,One-touch passing,encompasses,directed
+Passing under pressure,Receiving on the half-turn,encompasses,directed
+Disguised / no-look pass,Pass weight,encompasses,directed
+Disguised / no-look pass,Body feint / shoulder drop,encompasses,directed
+Cushioned touch,Receiving with inside of foot,encompasses,directed
+Directional first touch,Cushioned touch,encompasses,directed
+Directional first touch,Close-control dribbling,encompasses,directed
+Receiving on the half-turn,Directional first touch,encompasses,directed
+Receiving on the half-turn,Scanning (checking shoulders),encompasses,directed
+Receiving under pressure,Receiving on the half-turn,encompasses,directed
+Receiving under pressure,Shielding the ball,encompasses,directed
+Hold-up play (back to goal),Receiving under pressure,encompasses,directed
+Hold-up play (back to goal),Chest control,encompasses,directed
+Chest control,Thigh control,encompasses,directed
+Chest control,Judging ball flight,encompasses,directed
+Lay-off / set pass,Cushioned touch,encompasses,directed
+Lay-off / set pass,Short pass – inside of foot,encompasses,directed
+Running with the ball,Close-control dribbling,encompasses,directed
+Running with the ball,Acceleration,encompasses,directed
+Dribbling with head up,Close-control dribbling,encompasses,directed
+Dribbling with head up,Scanning (checking shoulders),encompasses,directed
+Change of pace,Running with the ball,encompasses,directed
+Change of direction with ball,Close-control dribbling,encompasses,directed
+Change of direction with ball,Inside hook turn,encompasses,directed
+Body feint / shoulder drop,Change of direction with ball,encompasses,directed
+Beating a defender 1v1,Body feint / shoulder drop,encompasses,directed
+Beating a defender 1v1,Change of pace,encompasses,directed
+Shielding the ball,Close-control dribbling,encompasses,directed
+Dribbling out of pressure,Shielding the ball,encompasses,directed
+Dribbling out of pressure,Inside hook turn,encompasses,directed
+Dribbling out of pressure,Outside hook turn,encompasses,directed
+Dribbling out of pressure,Dribbling with head up,encompasses,directed
+Carrying through lines,Running with the ball,encompasses,directed
+Carrying through lines,Dribbling with head up,encompasses,directed
+First-time finish,Placement shot (side-foot),encompasses,directed
+First-time finish,One-touch passing,encompasses,directed
+Curled finish,Placement shot (side-foot),encompasses,directed
+Curled finish,Instep drive (laces),encompasses,directed
+Finishing 1v1 vs keeper,Placement shot (side-foot),encompasses,directed
+Finishing 1v1 vs keeper,Running with the ball,encompasses,directed
+Finishing 1v1 vs keeper,"Decision-making: pass, dribble or shoot",encompasses,directed
+Long-range shooting,Instep drive (laces),encompasses,directed
+Long-range shooting,Curled finish,encompasses,directed
+Direct free kick,Curled finish,encompasses,directed
+Direct free kick,Long-range shooting,encompasses,directed
+Penalty kick,Placement shot (side-foot),encompasses,directed
+Volley,Instep drive (laces),encompasses,directed
+Volley,Instep control of dropping ball,encompasses,directed
+Attacking header,Power & direction heading,encompasses,directed
+Attacking header,Jumping header,encompasses,directed
+Defensive header,Jumping header,encompasses,directed
+Defensive header,Power & direction heading,encompasses,directed
+Aerial duel,Jumping header,encompasses,directed
+Showing one way,Jockeying,encompasses,directed
+Showing one way,Closing down,encompasses,directed
+1v1 defending,Showing one way,encompasses,directed
+1v1 defending,Tackle timing,encompasses,directed
+1v1 defending,Poke tackle,encompasses,directed
+Tackle timing,Jockeying,encompasses,directed
+Slide tackle,Tackle timing,encompasses,directed
+Slide tackle,Block tackle,encompasses,directed
+Clearances,Defensive header,encompasses,directed
+Clearances,Instep drive (laces),encompasses,directed
+Extension dive,Collapse dive,encompasses,directed
+Parrying & deflecting,Extension dive,encompasses,directed
+Smothering 1v1s,Positioning & angles,encompasses,directed
+Smothering 1v1s,Collapse dive,encompasses,directed
+Claiming crosses & high balls,W / contour catch,encompasses,directed
+Sweeper-keeper,Playing with the feet,encompasses,directed
+Sweeper-keeper,Positioning & angles,encompasses,directed
+Penalty saving,Extension dive,encompasses,directed
+Commanding the box,Claiming crosses & high balls,encompasses,directed
+Off-the-ball runs,"Creating space (check away, check back)",encompasses,directed
+Timing runs to stay onside,Off-the-ball runs,encompasses,directed
+Overlap & underlap,Off-the-ball runs,encompasses,directed
+Third-man runs,Off-the-ball runs,encompasses,directed
+Third-man runs,Wall pass (give-and-go),encompasses,directed
+Combination play,Wall pass (give-and-go),encompasses,directed
+Combination play,Overlap & underlap,encompasses,directed
+Combination play,Third-man runs,encompasses,directed
+Movement in the box,Off-the-ball runs,encompasses,directed
+Keeping possession,Support angles,encompasses,directed
+Keeping possession,One-touch passing,encompasses,directed
+Keeping possession,Receiving on the half-turn,encompasses,directed
+Building from the back,Keeping possession,encompasses,directed
+Building from the back,Passing under pressure,encompasses,directed
+Building from the back,Playing with the feet,encompasses,directed
+Pressing & pressing triggers,Compactness & shape,encompasses,directed
+Pressing & pressing triggers,Closing down,encompasses,directed
+Counter-pressing,Pressing & pressing triggers,encompasses,directed
+Counter-pressing,Transitions,encompasses,directed
+Counter-attacking,Transitions,encompasses,directed
+Counter-attacking,Running with the ball,encompasses,directed
+Counter-attacking,Through ball,encompasses,directed
+Overloads & superiority,Keeping possession,encompasses,directed
+Overloads & superiority,Third-man runs,encompasses,directed
+Compactness & shape,Cover & balance,encompasses,directed
+Back-line unit & offside trap,Compactness & shape,encompasses,directed
+Low-block defending,Compactness & shape,encompasses,directed
+Low-block defending,Blocking shots & crosses,encompasses,directed
+Attacking corners,Movement in the box,encompasses,directed
+Attacking corners,Attacking header,encompasses,directed
+Attacking corners,Corner delivery,encompasses,directed
+Defending corners,Defensive header,encompasses,directed
+Defending corners,Commanding the box,encompasses,directed
+Corner delivery,Crossing,encompasses,directed
+Repeated sprint ability,Acceleration,encompasses,directed
+Repeated sprint ability,Aerobic endurance,encompasses,directed

@@ -3334,6 +3334,661 @@
       "source": "tm_formation",
       "target": "mn_leader",
       "relation": "prerequisite"
+    },
+    {
+      "source": "ps_accuracy",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_weight",
+      "target": "ps_accuracy",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_weakfoot",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_weakfoot",
+      "target": "bm_weakfoot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_onetouch",
+      "target": "ps_weight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_onetouch",
+      "target": "rc_cushion",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_wall",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_wall",
+      "target": "ta_create_space",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_driven",
+      "target": "ps_accuracy",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_lofted",
+      "target": "ps_accuracy",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_chip",
+      "target": "ps_lofted",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_through",
+      "target": "ps_weight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_through",
+      "target": "aw_read_runs",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_switch",
+      "target": "ps_lofted",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_switch",
+      "target": "aw_scan",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cross",
+      "target": "ps_driven",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cross",
+      "target": "ps_lofted",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cross",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cutback",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_cutback",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_linebreak",
+      "target": "ps_driven",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_linebreak",
+      "target": "ps_through",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_linebreak",
+      "target": "tm_lines",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_pressure",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_pressure",
+      "target": "rc_halfturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_disguise",
+      "target": "ps_weight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_disguise",
+      "target": "dr_feint",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_cushion",
+      "target": "rc_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_directional",
+      "target": "rc_cushion",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_directional",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_halfturn",
+      "target": "rc_directional",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_halfturn",
+      "target": "aw_scan",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_pressure",
+      "target": "rc_halfturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_pressure",
+      "target": "dr_shield",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_holdup",
+      "target": "rc_pressure",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_holdup",
+      "target": "rc_chest",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_chest",
+      "target": "rc_thigh",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_chest",
+      "target": "aw_flight",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_layoff",
+      "target": "rc_cushion",
+      "relation": "encompasses"
+    },
+    {
+      "source": "rc_layoff",
+      "target": "ps_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_speed",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_speed",
+      "target": "mv_accel",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_headup",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_headup",
+      "target": "aw_scan",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_pace",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_direction",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_direction",
+      "target": "bm_turn_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_feint",
+      "target": "dr_direction",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_1v1",
+      "target": "dr_feint",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_1v1",
+      "target": "dr_pace",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_shield",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "dr_shield",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "bm_turn_inside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "bm_turn_outside",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_escape",
+      "target": "dr_headup",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_carry_lines",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "dr_carry_lines",
+      "target": "dr_headup",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_firsttime",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_firsttime",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_curl",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_curl",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_1v1",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_1v1",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_1v1",
+      "target": "aw_decision",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_long",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_long",
+      "target": "sh_curl",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_freekick",
+      "target": "sh_curl",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_freekick",
+      "target": "sh_long",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_penalty",
+      "target": "sh_placement",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_volley",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_volley",
+      "target": "rc_aerial_foot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_header",
+      "target": "hd_power",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_header",
+      "target": "hd_jump",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_defensive",
+      "target": "hd_jump",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_defensive",
+      "target": "hd_power",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_duel",
+      "target": "hd_jump",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_show",
+      "target": "df_jockey",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_show",
+      "target": "df_approach",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_1v1",
+      "target": "df_show",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_1v1",
+      "target": "df_timing",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_1v1",
+      "target": "df_poke",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_timing",
+      "target": "df_jockey",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_slide",
+      "target": "df_timing",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_slide",
+      "target": "df_block",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_clear",
+      "target": "hd_defensive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_clear",
+      "target": "sh_instep",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_dive",
+      "target": "gk_collapse",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_parry",
+      "target": "gk_dive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_1v1",
+      "target": "gk_angles",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_1v1",
+      "target": "gk_collapse",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_highball",
+      "target": "gk_wcatch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_sweeper",
+      "target": "gk_feet",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_sweeper",
+      "target": "gk_angles",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_penalty",
+      "target": "gk_dive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "gk_command",
+      "target": "gk_highball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_offball",
+      "target": "ta_create_space",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_onside",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_overlap",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_thirdman",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_thirdman",
+      "target": "ps_wall",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_combination",
+      "target": "ps_wall",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_combination",
+      "target": "ta_overlap",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_combination",
+      "target": "ta_thirdman",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ta_box",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_possession",
+      "target": "ta_support",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_possession",
+      "target": "ps_onetouch",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_possession",
+      "target": "rc_halfturn",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_buildup",
+      "target": "tm_possession",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_buildup",
+      "target": "ps_pressure",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_buildup",
+      "target": "gk_feet",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_press",
+      "target": "tm_compact",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_press",
+      "target": "df_approach",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counterpress",
+      "target": "tm_press",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counterpress",
+      "target": "tm_transition",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counter",
+      "target": "tm_transition",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counter",
+      "target": "dr_speed",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_counter",
+      "target": "ps_through",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_overload",
+      "target": "tm_possession",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_overload",
+      "target": "ta_thirdman",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_compact",
+      "target": "tm_cover",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_backline",
+      "target": "tm_compact",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_lowblock",
+      "target": "tm_compact",
+      "relation": "encompasses"
+    },
+    {
+      "source": "tm_lowblock",
+      "target": "df_blockshot",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_attack",
+      "target": "ta_box",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_attack",
+      "target": "sh_header",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_attack",
+      "target": "sp_corner_delivery",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_defend",
+      "target": "hd_defensive",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_defend",
+      "target": "gk_command",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sp_corner_delivery",
+      "target": "ps_cross",
+      "relation": "encompasses"
+    },
+    {
+      "source": "mv_rsa",
+      "target": "mv_accel",
+      "relation": "encompasses"
+    },
+    {
+      "source": "mv_rsa",
+      "target": "mv_endurance",
+      "relation": "encompasses"
     }
   ]
 }

@@ -3805,6 +3805,792 @@
       "to": "Leadership & organising",
       "direction": "directed",
       "type": "prerequisite"
+    },
+    {
+      "from": "Passing accuracy",
+      "to": "Short pass \u2013 inside of foot",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Pass weight",
+      "to": "Passing accuracy",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Weak-foot passing",
+      "to": "Short pass \u2013 inside of foot",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Weak-foot passing",
+      "to": "Two-footedness",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "One-touch passing",
+      "to": "Pass weight",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "One-touch passing",
+      "to": "Cushioned touch",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Wall pass (give-and-go)",
+      "to": "One-touch passing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Wall pass (give-and-go)",
+      "to": "Creating space (check away, check back)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Driven pass (laces)",
+      "to": "Passing accuracy",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Lofted pass",
+      "to": "Passing accuracy",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Chip pass",
+      "to": "Lofted pass",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Through ball",
+      "to": "Pass weight",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Through ball",
+      "to": "Reading teammates' runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Switching play",
+      "to": "Lofted pass",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Switching play",
+      "to": "Scanning (checking shoulders)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Crossing",
+      "to": "Driven pass (laces)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Crossing",
+      "to": "Lofted pass",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Crossing",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Cut-back",
+      "to": "Short pass \u2013 inside of foot",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Cut-back",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Line-breaking pass",
+      "to": "Driven pass (laces)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Line-breaking pass",
+      "to": "Through ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Line-breaking pass",
+      "to": "Lines & half-spaces",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Passing under pressure",
+      "to": "One-touch passing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Passing under pressure",
+      "to": "Receiving on the half-turn",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Disguised / no-look pass",
+      "to": "Pass weight",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Disguised / no-look pass",
+      "to": "Body feint / shoulder drop",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Cushioned touch",
+      "to": "Receiving with inside of foot",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Directional first touch",
+      "to": "Cushioned touch",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Directional first touch",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Receiving on the half-turn",
+      "to": "Directional first touch",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Receiving on the half-turn",
+      "to": "Scanning (checking shoulders)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Receiving under pressure",
+      "to": "Receiving on the half-turn",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Receiving under pressure",
+      "to": "Shielding the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Hold-up play (back to goal)",
+      "to": "Receiving under pressure",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Hold-up play (back to goal)",
+      "to": "Chest control",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Chest control",
+      "to": "Thigh control",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Chest control",
+      "to": "Judging ball flight",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Lay-off / set pass",
+      "to": "Cushioned touch",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Lay-off / set pass",
+      "to": "Short pass \u2013 inside of foot",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Running with the ball",
+      "to": "Acceleration",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Dribbling with head up",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Dribbling with head up",
+      "to": "Scanning (checking shoulders)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Change of pace",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Change of direction with ball",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Change of direction with ball",
+      "to": "Inside hook turn",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Body feint / shoulder drop",
+      "to": "Change of direction with ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Beating a defender 1v1",
+      "to": "Body feint / shoulder drop",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Beating a defender 1v1",
+      "to": "Change of pace",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Shielding the ball",
+      "to": "Close-control dribbling",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Dribbling out of pressure",
+      "to": "Shielding the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Dribbling out of pressure",
+      "to": "Inside hook turn",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Dribbling out of pressure",
+      "to": "Outside hook turn",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Dribbling out of pressure",
+      "to": "Dribbling with head up",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Carrying through lines",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Carrying through lines",
+      "to": "Dribbling with head up",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "First-time finish",
+      "to": "Placement shot (side-foot)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "First-time finish",
+      "to": "One-touch passing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Curled finish",
+      "to": "Placement shot (side-foot)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Curled finish",
+      "to": "Instep drive (laces)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Finishing 1v1 vs keeper",
+      "to": "Placement shot (side-foot)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Finishing 1v1 vs keeper",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Finishing 1v1 vs keeper",
+      "to": "Decision-making: pass, dribble or shoot",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Long-range shooting",
+      "to": "Instep drive (laces)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Long-range shooting",
+      "to": "Curled finish",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Direct free kick",
+      "to": "Curled finish",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Direct free kick",
+      "to": "Long-range shooting",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Penalty kick",
+      "to": "Placement shot (side-foot)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Volley",
+      "to": "Instep drive (laces)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Volley",
+      "to": "Instep control of dropping ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Attacking header",
+      "to": "Power & direction heading",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Attacking header",
+      "to": "Jumping header",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Defensive header",
+      "to": "Jumping header",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Defensive header",
+      "to": "Power & direction heading",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Aerial duel",
+      "to": "Jumping header",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Showing one way",
+      "to": "Jockeying",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Showing one way",
+      "to": "Closing down",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "1v1 defending",
+      "to": "Showing one way",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "1v1 defending",
+      "to": "Tackle timing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "1v1 defending",
+      "to": "Poke tackle",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Tackle timing",
+      "to": "Jockeying",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Slide tackle",
+      "to": "Tackle timing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Slide tackle",
+      "to": "Block tackle",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Clearances",
+      "to": "Defensive header",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Clearances",
+      "to": "Instep drive (laces)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Extension dive",
+      "to": "Collapse dive",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Parrying & deflecting",
+      "to": "Extension dive",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Smothering 1v1s",
+      "to": "Positioning & angles",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Smothering 1v1s",
+      "to": "Collapse dive",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Claiming crosses & high balls",
+      "to": "W / contour catch",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Sweeper-keeper",
+      "to": "Playing with the feet",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Sweeper-keeper",
+      "to": "Positioning & angles",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Penalty saving",
+      "to": "Extension dive",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Commanding the box",
+      "to": "Claiming crosses & high balls",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Off-the-ball runs",
+      "to": "Creating space (check away, check back)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Timing runs to stay onside",
+      "to": "Off-the-ball runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Overlap & underlap",
+      "to": "Off-the-ball runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Third-man runs",
+      "to": "Off-the-ball runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Third-man runs",
+      "to": "Wall pass (give-and-go)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Combination play",
+      "to": "Wall pass (give-and-go)",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Combination play",
+      "to": "Overlap & underlap",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Combination play",
+      "to": "Third-man runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Movement in the box",
+      "to": "Off-the-ball runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Keeping possession",
+      "to": "Support angles",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Keeping possession",
+      "to": "One-touch passing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Keeping possession",
+      "to": "Receiving on the half-turn",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Building from the back",
+      "to": "Keeping possession",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Building from the back",
+      "to": "Passing under pressure",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Building from the back",
+      "to": "Playing with the feet",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Pressing & pressing triggers",
+      "to": "Compactness & shape",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Pressing & pressing triggers",
+      "to": "Closing down",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Counter-pressing",
+      "to": "Pressing & pressing triggers",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Counter-pressing",
+      "to": "Transitions",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Counter-attacking",
+      "to": "Transitions",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Counter-attacking",
+      "to": "Running with the ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Counter-attacking",
+      "to": "Through ball",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Overloads & superiority",
+      "to": "Keeping possession",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Overloads & superiority",
+      "to": "Third-man runs",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Compactness & shape",
+      "to": "Cover & balance",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Back-line unit & offside trap",
+      "to": "Compactness & shape",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Low-block defending",
+      "to": "Compactness & shape",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Low-block defending",
+      "to": "Blocking shots & crosses",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Attacking corners",
+      "to": "Movement in the box",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Attacking corners",
+      "to": "Attacking header",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Attacking corners",
+      "to": "Corner delivery",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Defending corners",
+      "to": "Defensive header",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Defending corners",
+      "to": "Commanding the box",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Corner delivery",
+      "to": "Crossing",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Repeated sprint ability",
+      "to": "Acceleration",
+      "direction": "directed",
+      "type": "encompasses"
+    },
+    {
+      "from": "Repeated sprint ability",
+      "to": "Aerobic endurance",
+      "direction": "directed",
+      "type": "encompasses"
     }
   ]
 }

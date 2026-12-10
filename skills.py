@@ -186,6 +186,92 @@ mn_courage|Courage in challenges|Mental|skill|2||Willingness to block, head and 
 mn_leader|Leadership & organising|Mental|skill||mn_comm,mn_composure,tm_formation|Organising teammates and setting standards.|Captain reorganising the shape after a sub.|Teammates follow their calls.
 """
 
+# Encompassings: practising the skill on the left also exercises the component skills on the right.
+# weight = share of a full review credited to the component (0-1). Components must be prerequisites (direct or indirect).
+ENCOMPASS = r"""
+ps_accuracy: ps_inside=1
+ps_weight: ps_accuracy=0.8
+ps_weakfoot: ps_inside=0.5, bm_weakfoot=0.6
+ps_onetouch: ps_weight=0.6, rc_cushion=0.4
+ps_wall: ps_onetouch=0.7, ta_create_space=0.4
+ps_driven: ps_accuracy=0.4
+ps_lofted: ps_accuracy=0.3
+ps_chip: ps_lofted=0.5
+ps_through: ps_weight=0.7, aw_read_runs=0.6
+ps_switch: ps_lofted=0.8, aw_scan=0.5
+ps_cross: ps_driven=0.5, ps_lofted=0.5, dr_speed=0.4
+ps_cutback: ps_inside=0.6, dr_speed=0.4
+ps_linebreak: ps_driven=0.7, ps_through=0.5, tm_lines=0.5
+ps_pressure: ps_onetouch=0.6, rc_halfturn=0.5
+ps_disguise: ps_weight=0.5, dr_feint=0.4
+rc_cushion: rc_inside=1
+rc_directional: rc_cushion=0.8, dr_close=0.3
+rc_halfturn: rc_directional=0.8, aw_scan=0.6
+rc_pressure: rc_halfturn=0.6, dr_shield=0.6
+rc_holdup: rc_pressure=0.7, rc_chest=0.5
+rc_chest: rc_thigh=0.3, aw_flight=0.5
+rc_layoff: rc_cushion=0.6, ps_inside=0.6
+dr_speed: dr_close=0.5, mv_accel=0.5
+dr_headup: dr_close=0.7, aw_scan=0.7
+dr_pace: dr_speed=0.8
+dr_direction: dr_close=0.6, bm_turn_inside=0.5
+dr_feint: dr_direction=0.7
+dr_1v1: dr_feint=0.7, dr_pace=0.7
+dr_shield: dr_close=0.4
+dr_escape: dr_shield=0.6, bm_turn_inside=0.4, bm_turn_outside=0.4, dr_headup=0.5
+dr_carry_lines: dr_speed=0.6, dr_headup=0.6
+sh_firsttime: sh_placement=0.7, ps_onetouch=0.4
+sh_curl: sh_placement=0.5, sh_instep=0.4
+sh_1v1: sh_placement=0.6, dr_speed=0.5, aw_decision=0.4
+sh_long: sh_instep=0.8, sh_curl=0.4
+sh_freekick: sh_curl=0.8, sh_long=0.5
+sh_penalty: sh_placement=0.6
+sh_volley: sh_instep=0.5, rc_aerial_foot=0.3
+sh_header: hd_power=0.7, hd_jump=0.6
+hd_defensive: hd_jump=0.7, hd_power=0.7
+hd_duel: hd_jump=0.7
+df_show: df_jockey=0.8, df_approach=0.6
+df_1v1: df_show=0.8, df_timing=0.7, df_poke=0.4
+df_timing: df_jockey=0.5
+df_slide: df_timing=0.5, df_block=0.4
+df_clear: hd_defensive=0.4, sh_instep=0.3
+gk_dive: gk_collapse=0.6
+gk_parry: gk_dive=0.8
+gk_1v1: gk_angles=0.6, gk_collapse=0.6
+gk_highball: gk_wcatch=0.6
+gk_sweeper: gk_feet=0.6, gk_angles=0.5
+gk_penalty: gk_dive=0.7
+gk_command: gk_highball=0.6
+ta_offball: ta_create_space=0.7
+ta_onside: ta_offball=0.8
+ta_overlap: ta_offball=0.7
+ta_thirdman: ta_offball=0.6, ps_wall=0.5
+ta_combination: ps_wall=0.7, ta_overlap=0.5, ta_thirdman=0.5
+ta_box: ta_offball=0.6
+tm_possession: ta_support=0.7, ps_onetouch=0.6, rc_halfturn=0.5
+tm_buildup: tm_possession=0.6, ps_pressure=0.6, gk_feet=0.3
+tm_press: tm_compact=0.5, df_approach=0.7
+tm_counterpress: tm_press=0.7, tm_transition=0.6
+tm_counter: tm_transition=0.6, dr_speed=0.5, ps_through=0.5
+tm_overload: tm_possession=0.6, ta_thirdman=0.5
+tm_compact: tm_cover=0.6
+tm_backline: tm_compact=0.6
+tm_lowblock: tm_compact=0.7, df_blockshot=0.5
+sp_corner_attack: ta_box=0.6, sh_header=0.6, sp_corner_delivery=0.4
+sp_corner_defend: hd_defensive=0.6, gk_command=0.4
+sp_corner_delivery: ps_cross=0.8
+mv_rsa: mv_accel=0.6, mv_endurance=0.5
+"""
+
+def parse_enc():
+    out = []
+    for ln in ENCOMPASS.strip().splitlines():
+        tgt, rest = ln.split(":", 1)
+        for part in rest.split(","):
+            c, w = part.strip().split("=")
+            out.append((tgt.strip(), c.strip(), float(w)))
+    return out
+
 def parse():
     rows = []
     for ln in SKILLS.strip().splitlines():
@@ -214,12 +300,23 @@ def main():
         w = csv.writer(f); w.writerow(["Id","Label","Category","Type","Paper","Tier","Description","Example","ExamQ"])
         for r in rows:
             w.writerow([r[0], r[1], r[2], r[3], stage(depth[r[0]]), r[4], r[6], r[7], r[8]])
+    anc = {}
+    def ancestors(k):
+        if k not in anc:
+            anc[k] = set(pre[k]).union(*[ancestors(x) for x in pre[k]]) if pre[k] else set()
+        return anc[k]
+    enc = parse_enc()
+    for t, c, wt in enc:
+        assert t in ids and c in ids, f"encompass: unknown id {t}/{c}"
+        assert c in ancestors(t), f"encompass: {c} is not a prerequisite of {t}"
+        assert 0 < wt <= 1, f"encompass weight out of range {t}:{c}"
     with open("edges.csv", "w", newline="") as f:
-        w = csv.writer(f); w.writerow(["Source","Target","Relation"])
+        w = csv.writer(f); w.writerow(["Source","Target","Relation","Weight"])
         for k, v in pre.items():
-            for x in v: w.writerow([x, k, "prerequisite"])
+            for x in v: w.writerow([x, k, "prerequisite", ""])
+        for t, c, wt in enc: w.writerow([t, c, "encompasses", wt])
     from collections import Counter
-    print(len(rows), "skills,", sum(len(v) for v in pre.values()), "prerequisite edges, max depth", max(depth.values()))
+    print(len(rows), "skills,", sum(len(v) for v in pre.values()), "prerequisite edges,", len(enc), "encompassings, max depth", max(depth.values()))
     print(Counter(stage(d) for d in depth.values()))
 
 if __name__ == "__main__":
