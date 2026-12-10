@@ -12,17 +12,17 @@ lw_rules|Basic laws of the game|Laws|law|2||Ball in/out of play, goals, restarts
 lw_fouls|Fouls & fair challenges|Laws|law|2|lw_rules|What makes a challenge careless, reckless or excessive force, and handball basics.|Playing the ball first vs. going through the player.|Player can explain why 3 video clips are or aren't fouls.
 lw_offside|Offside law|Laws|law|2|lw_rules|A player is offside if involved in play while nearer the goal line than ball and second-last defender when passed to.|Level with the last defender = onside.|Player correctly calls 8/10 offside freeze-frames.
 # ---------- Movement / athletic foundations ----------
-mv_balance|Balance & body control|Movement|skill|1||Staying stable on one leg and while moving, the base of every technique.|Standing on one foot while the other strikes a ball.|Hold single-leg balance 20 s each side, eyes open.
+mv_balance|Balance & body control|Movement|skill|1|mv_abc|Staying stable on one leg and while moving, the base of every technique.|Standing on one foot while the other strikes a ball.|Hold single-leg balance 20 s each side, eyes open.
 mv_coord|Foot-eye coordination|Movement|skill|2|mv_balance|Timing foot movements to a moving object.|Tapping a rolling ball with alternate feet.|Taps a rolling ball 10 times without missing.
-mv_run|Running technique|Movement|skill|2||Efficient arm drive, posture and foot strike.|Running tall on the balls of the feet.|Smooth 20 m run with relaxed shoulders.
+mv_run|Running technique|Movement|skill|2|mv_abc|Efficient arm drive, posture and foot strike.|Running tall on the balls of the feet.|Smooth 20 m run with relaxed shoulders.
 mv_accel|Acceleration|Movement|skill|1|mv_run|Reaching top speed quickly over the first 5–10 m.|Exploding past a defender after a touch.|Timed 10 m sprint improves over a block.
-mv_agility|Agility & change of direction|Movement|skill|1|mv_balance,mv_run|Decelerating, planting and re-accelerating in a new direction.|Cutting sharply at a cone without slipping.|Completes a 5-10-5 shuttle under target time.
+mv_agility|Agility & change of direction|Movement|skill|1|mv_balance,mv_run,mv_tag|Decelerating, planting and re-accelerating in a new direction.|Cutting sharply at a cone without slipping.|Completes a 5-10-5 shuttle under target time.
 mv_jump|Jumping & landing|Movement|skill|2|mv_balance|One- and two-footed take-off and safe landing.|Leaping from a run to meet a high ball.|Lands softly, knees over toes, 5/5 jumps.
 mv_strength|Core & body strength|Movement|skill|2||Trunk and leg strength to hold position in contact.|Staying upright when nudged in a duel.|Holds a 45 s plank; stays balanced when pushed.
 mv_endurance|Aerobic endurance|Movement|skill|2|mv_run|Sustaining effort across a full match.|Still pressing in the final 10 minutes.|Hits age-appropriate beep/yo-yo test level.
 mv_rsa|Repeated sprint ability|Movement|skill|2|mv_accel,mv_endurance|Recovering fast enough to sprint again and again.|Six recovery runs in a high-press spell.|6 x 30 m sprints with < 10% drop-off.
 # ---------- Ball mastery ----------
-bm_surfaces|Foot surfaces|Ball mastery|concept|1|mv_balance|Inside, outside, sole, laces and heel each move the ball differently.|Choosing the sole to stop, the laces to drive.|Names and demonstrates all 5 surfaces.
+bm_surfaces|Foot surfaces|Ball mastery|concept|1|mv_balance,bm_feel|Inside, outside, sole, laces and heel each move the ball differently.|Choosing the sole to stop, the laces to drive.|Names and demonstrates all 5 surfaces.
 bm_toetaps|Toe taps & sole rolls|Ball mastery|subskill|2|bm_surfaces,mv_balance|Light alternating sole contacts to keep the ball under control.|Rolling the ball across the body with the sole.|30 clean toe taps in 20 s.
 bm_insideout|Inside–outside touches|Ball mastery|subskill|2|bm_toetaps|Moving the ball side to side with inside then outside of one foot.|Shifting the ball past a defender's foot.|20 touches each foot without losing the ball.
 bm_pullback|Pull-back (drag-back)|Ball mastery|subskill|2|bm_toetaps|Dragging the ball back with the sole to stop or reverse.|Stopping dead as a defender over-commits.|Pull-back and go in 3 directions cleanly.
@@ -53,7 +53,7 @@ rc_inside|Receiving with inside of foot|Receiving|skill|1|bm_surfaces,mv_balance
 rc_sole|Receiving with the sole|Receiving|subskill|2|bm_toetaps|Trapping the ball dead under the sole.|Futsal-style stop in tight areas.|Stops 8/10 driven passes dead.
 rc_cushion|Cushioned touch|Receiving|skill|1|rc_inside|Withdrawing the foot on contact to kill pace.|Taking the sting out of a hard pass.|Ball stays within 1 m on 8/10 firm passes.
 rc_directional|Directional first touch|Receiving|skill|1|rc_cushion,dr_close|First touch that moves the ball where the next action needs it.|Touching away from a defender into space.|First touch through a cone gate 8/10.
-rc_halfturn|Receiving on the half-turn|Receiving|skill|1|rc_directional,aw_scan|Open body shape so you can see forward and receive across the body.|Central midfielder receives and plays forward in one movement.|Receives on back foot and faces forward in ≤ 2 touches.
+rc_halfturn|Receiving on the half-turn|Receiving|skill|1|rc_directional,aw_scan,rc_farfoot|Open body shape so you can see forward and receive across the body.|Central midfielder receives and plays forward in one movement.|Receives on back foot and faces forward in ≤ 2 touches.
 rc_thigh|Thigh control|Receiving|subskill|2|bm_juggle_body,rc_cushion|Cushioning a dropping ball with the thigh.|Controlling a lofted pass at waist height.|7/10 thigh controls land within reach.
 rc_chest|Chest control|Receiving|subskill|2|rc_thigh,aw_flight|Leaning back and cushioning a high ball with the chest.|Striker chests down a long ball.|7/10 chest controls land at the feet.
 rc_aerial_foot|Instep control of dropping ball|Receiving|subskill|2|bm_juggle_feet,rc_cushion,aw_flight|Killing a ball from the air with the laces or inside.|Bringing down a 40 m switch.|6/10 aerial balls controlled with one touch.
@@ -163,7 +163,7 @@ tm_backline|Back-line unit & offside trap|Team tactics|skill|2|tm_compact,lw_off
 tm_zonal|Zonal vs man marking|Team tactics|concept|2|tm_compact,df_marking|Defending spaces vs. defending specific players, and hybrids.|Zonal at corners, man-marking the playmaker.|Explains pros/cons and executes both.
 tm_press|Pressing & pressing triggers|Team tactics|skill|1|tm_compact,df_approach,aw_read_cues,mv_rsa|Coordinated pressure on cues like a back pass or poor touch.|Striker curves run to cut the CB-CB pass.|Team presses together on 4/5 triggers.
 tm_lowblock|Low-block defending|Team tactics|skill|2|tm_compact,df_blockshot|Sitting deep and narrow to deny space in front of goal.|Protecting a lead with two banks of four.|Concedes no clear chance in a 10-min block drill.
-tm_possession|Keeping possession|Team tactics|skill|1|ta_support,ps_onetouch,rc_halfturn|Circulating the ball patiently with good angles and movement.|Rondos and positional games.|Keeps 10+ passes in a 5v3.
+tm_possession|Keeping possession|Team tactics|skill|1|ta_support,ps_onetouch,rc_halfturn,ta_rondo|Circulating the ball patiently with good angles and movement.|Rondos and positional games.|Keeps 10+ passes in a 5v3.
 tm_buildup|Building from the back|Team tactics|skill|2|tm_possession,tm_formation,ps_pressure,gk_feet|Playing out from keeper and defenders through the thirds.|CBs split wide, pivot drops in.|Progresses past first press 3/5.
 tm_transition|Transitions|Team tactics|principle|1|tm_attack,tm_defend|Reacting instantly when the ball changes possession.|Losing the ball → immediate reaction.|Team reacts within 2 s on 4/5 turnovers.
 tm_counter|Counter-attacking|Team tactics|skill|1|tm_transition,dr_speed,ps_through,ta_offball|Attacking fast before the opponent re-organises.|Win the ball, three passes, shot.|Shoots within 10 s on 3/5 regains.
@@ -178,14 +178,14 @@ sp_corner_defend|Defending corners|Set pieces|skill|2|tm_zonal,hd_defensive,gk_c
 sp_freekick_routine|Free-kick routines|Set pieces|skill||ps_weight,lw_rules|Rehearsed indirect and direct free-kick patterns.|Dummy run then square pass for a shot.|Executes 2 rehearsed routines correctly.
 sp_wall|Defending free kicks (the wall)|Set pieces|skill||gk_angles,mn_comm|Keeper sets the wall; players hold line and jump together.|Keeper lines the wall over the near post.|Wall set in < 10 s with correct numbers.
 # ---------- Mental ----------
-mn_comm|Communication|Mental|skill|1||Short, clear, early calls: 'man on', 'time', 'keeper'.|Calling 'turn!' to a teammate with time.|Gives 1+ useful call per minute in SSG.
+mn_comm|Communication|Social|skill|1|so_teammate|Short, clear, early calls: 'man on', 'time', 'keeper'.|Calling 'turn!' to a teammate with time.|Gives 1+ useful call per minute in SSG.
 mn_focus|Concentration|Mental|skill|2||Staying switched on through stoppages and long spells.|Tracking a runner after 80 minutes.|No switch-off goals in 3 matches.
 mn_composure|Composure under pressure|Mental|skill|1|mn_focus|Staying calm and executing when the stakes are high.|Passing calmly while being pressed late on.|Technique holds up in pressure drills.
-mn_resilience|Resilience after mistakes|Mental|skill|2||Recovering quickly from errors.|Asking for the ball again after giving it away.|Next action after an error is positive.
+mn_resilience|Resilience after mistakes|Mental|skill|2|mn_try|Recovering quickly from errors.|Asking for the ball again after giving it away.|Next action after an error is positive.
 mn_courage|Courage in challenges|Mental|skill|2||Willingness to block, head and go into duels safely.|Throwing the body in front of a shot.|Commits to 50-50s in practice.
-mn_leader|Leadership & organising|Mental|skill||mn_comm,mn_composure,tm_formation|Organising teammates and setting standards.|Captain reorganising the shape after a sub.|Teammates follow their calls.
+mn_leader|Leadership & organising|Social|skill||mn_comm,mn_composure,tm_formation|Organising teammates and setting standards.|Captain reorganising the shape after a sub.|Teammates follow their calls.
 mv_warmup|Warm-up & cool-down routine|Movement|skill|2|mv_run|Preparing the body with movement and ball work, then cooling down; FIFA 11+ for older players.|Dynamic warm-up with a ball before training.|Leads a 10-minute warm-up without prompts.
-mv_recovery|Recovery, sleep & nutrition|Movement|concept||mv_endurance|Rest, sleep, food and hydration that let training turn into improvement.|Refuelling and rehydrating after a match.|Explains their own match-day eating and sleep plan.
+mv_recovery|Recovery, sleep & nutrition|Movement|concept||mv_endurance,hl_food,hl_sleep|Rest, sleep, food and hydration that let training turn into improvement.|Refuelling and rehydrating after a match.|Explains their own match-day eating and sleep plan.
 ps_takeover|Take-over|Passing|skill|2|dr_close,ta_support|Dribbler and teammate cross paths; the teammate takes the ball, or the dribbler keeps it as a dummy.|Winger and full-back swap on the touchline.|Completes 4/5 take-overs past a passive defender.
 ps_double|Double pass|Passing|subskill||ps_wall|Two wall passes in a row with the same partner to beat two defenders.|1-2, then 1-2 again through midfield.|Completes 3/5 double passes vs passive defenders.
 ps_heelflick|Heel & flick passes|Passing|subskill||ps_outside|Short passes with the heel or a flick of the outside of the foot, often to a runner behind.|Back-heel to an overlapping midfielder.|6/10 heel/flick passes reach a target at 5 m.
@@ -196,9 +196,41 @@ df_track|Tracking runners|Defending|skill|2|df_marking,mv_rsa|Following an oppon
 gk_recover|Recovering to the set position|Goalkeeping|skill|2|gk_stance|Getting up and set again quickly after going down.|Saving, getting up and setting for the rebound.|Back up and set within 2 s, 8/10.
 aw_numbers|Reading numbers up and down|Awareness|skill|2|aw_space|Spotting where your team has more or fewer players than the opponents.|Seeing a 3v2 on the far side.|Calls 'numbers up' correctly on 4/5 freeze-frames.
 tm_systems|Switching systems in a game|Team tactics|skill||tm_formation,tm_compact|Playing at least two systems and changing between them during play.|Switching 4-3-3 to 4-4-2 to see out a lead.|Team re-shapes within 30 s of the call.
-mn_fairplay|Fair play & sportsmanship|Mental|skill|1||Playing by the rules and respecting teammates, opponents and referees.|Helping an opponent up after a challenge.|No dissent or diving across 3 matches.
+mn_fairplay|Fair play & sportsmanship|Social|skill|1|so_share|Playing by the rules and respecting teammates, opponents and referees.|Helping an opponent up after a challenge.|No dissent or diving across 3 matches.
 mn_analysis|Reviewing your own game|Mental|skill||mn_focus|Reflecting on what worked, at half-time and after matches, later with video.|Naming one thing to change at half-time.|Gives 2 specific, accurate observations after a match.
 mn_selftalk|Goal setting, imagery & self-talk|Mental|skill||mn_composure,mn_focus|Mental routines to prepare, focus and bounce back.|Visualising a penalty before stepping up.|Sets and reviews a weekly goal for 4 weeks.
+# ---------- Added from Edison United (EUSA), JFA, KNVB, RBFA, FC Barcelona, The FA ----------
+mv_abc|Movement basics: run, jump, throw, catch, kick|Movement|skill|1||Lots of different movements, often with a ball or hoop, before any football technique.|Rolling-dodge games and hopping through hoops.|Can run, hop, jump two-footed, throw and catch a big ball, and kick a still ball.
+mv_tag|Chasing & dodging games|Movement|skill|2|mv_abc|Tag games that build quick feet, stopping and swerving without being told how.|Dribble-tag where a tagged player freezes until freed.|Dodges a tagger for 20 s in a small area without falling.
+bm_feel|Ball feeling: hands, feet, whole body|Ball mastery|skill|1|mv_abc|Getting used to the ball with every body part: rolling, throwing, catching, sitting on it, steering it.|Tracing chalk shapes on the ground with the ball at your feet.|Stops a rolling ball 5 different ways (sole, both feet, sit on it…).
+bm_bells|Bells (foot-to-foot taps)|Ball mastery|subskill|2|bm_toetaps|Tapping the ball quickly between the insides of both feet.|Shuffling the ball while waiting for a defender to commit.|30 clean bells in 30 s without the ball rolling away.
+bm_pushpull|Push-pull|Ball mastery|subskill|2|bm_pullback|Pushing the ball forward with the laces and pulling it back with the sole.|Teasing a defender in and out before going past.|10 push-pulls each foot, ball never more than a step away.
+bm_swipes|Swipes (sole across the body)|Ball mastery|subskill|2|bm_toetaps|Rolling the ball sideways across the body with the sole, then the outside.|Shifting the ball away from a lunge.|10 swipes each way, each foot, keeping balance.
+bm_lturn|L-turn|Ball mastery|subskill|2|bm_pullback,bm_insideout|Pull back with the sole, then push behind the standing leg with the inside of the same foot.|Changing direction 90° away from pressure.|5/5 clean L-turns each foot at walking pace, 3/5 at jogging pace.
+bm_chop|Ronaldo chop|Ball mastery|subskill||bm_turn_inside,bm_lturn|Chopping the ball behind the standing leg with the inside of the other foot.|Winger stops a run and chops back inside.|4/5 chops each side while dribbling at a cone.
+bm_roulette|Roulette (Zidane / Maradona turn)|Ball mastery|subskill||bm_pullback,bm_weakfoot,mv_balance|A 360° spin using the sole of one foot then the other, shielding the ball while turning.|Spinning off a defender in midfield.|3/5 smooth roulettes each way past a static defender.
+dr_stopgo|Stop-and-go|Dribbling|subskill|2|bm_pullback,dr_speed|Stopping the ball dead with the sole, then exploding away again.|Freezing a chasing defender then sprinting off.|Defender overruns the stop 3 times out of 5.
+rc_farfoot|Receiving across the body (back foot)|Receiving|skill|1|rc_inside,bm_weakfoot|Letting the ball run across you to take it with the foot farther from the passer.|Taking the pass on the back foot so the body opens up the field.|8/10 passes received on the back foot, facing forward.
+rc_turn2|Turning in two touches|Receiving|skill|2|rc_farfoot,bm_turn_inside|First touch to turn the chest into new space, second touch to go.|Receiving from the keeper and turning upfield.|Turns 180° in 2 touches 8/10 with a passive defender.
+ta_2v2|Playing 2v2: attack and defend with a partner|Tactics – individual|skill|1|dr_close,mv_tag|The smallest real game: decide alone or together, win the ball back, score.|A pass or a dribble decides most 2v2 goals.|In a 2v2, uses both passing and dribbling to score at least once each.
+ta_rondo|Rondos (keep-away in a circle)|Team tactics|skill|1|ps_inside,rc_inside|Possession in a small space with players holding positions around defenders in the middle.|4v1 or 5v2 rondo at the start of training.|10 passes in a 4v1 rondo with no more than 2 touches each.
+ta_triangles|Triangles & diamonds|Team tactics|concept|1|ta_support,aw_space|Making passing shapes so the ball always has two ways to go.|Three players form a triangle around the ball carrier.|In a 4v4 game, the team keeps a triangle shape around the ball for 5 passes.
+ta_positional|Positional play (juego de posición)|Team tactics|principle|2|tm_possession,tm_formation|Occupying space in a structured way so the free player can be found between lines.|Full-back wide and high, winger inside the half-space.|In an 8v6, the team finds the free player 3 times in 5 attacks.
+ta_allroles|Knowing every position|Team tactics|concept|2|tm_positions,tm_formation|Knowing the job, references and duties of other positions, not just your own.|A midfielder covering at centre-back when needed.|Can explain the job of 3 positions other than their own.
+mn_fun|Loving the game|Mental|skill|1||Wanting to play again and again; enjoyment comes first at every age.|Bringing a ball to the park after school.|Asks to play outside of practice; smiles in games.
+mn_try|Brave to try, OK to fail|Mental|skill|1|mn_fun|Trying new things without fear, and seeing mistakes as part of learning.|Trying a new move in a game even after losing the ball last time.|Tries a new move in a game at least once per session.
+mn_creative|Creativity|Mental|skill|1|mn_try,dr_close|Finding your own solutions instead of following a script.|Inventing a fake no coach taught.|Solves the same 1v1 in 3 different ways.
+mn_confidence|Confidence on the ball|Mental|skill|1|mn_try,dr_close|Wanting the ball and believing you can keep it.|Calling for the ball when marked.|Asks for the ball in tight spaces in games.
+mn_practice|Practising on your own|Mental|skill|2|mn_fun,bm_toetaps|Daily solo ball work, about 15 minutes, at home or in the park.|Toe taps and juggling while waiting for dinner.|Keeps a 15-minute practice log for 3 weeks.
+mn_winlose|Handling winning and losing|Mental|skill|2|mn_fun|Being a good winner and a good loser; learning from both.|Shaking hands after a loss without sulking.|Shakes hands and names one thing learned after each game.
+so_share|Playing with others|Social|skill|1||Sharing the ball, taking turns and playing with any team-mate, not just friends.|Swapping teams at a festival and still having fun.|Happy to play in a new mixed team.
+so_listen|Listening & copying a demo|Social|skill|1||Watching a demo, listening, and copying what the coach shows.|Copying a favourite player's move after seeing it.|Repeats a shown move after one demo.
+so_teammate|Being a good team-mate|Social|skill|1|so_share|Encouraging others, celebrating together, helping after mistakes.|Running to help a team-mate up.|Says something encouraging to a team-mate each game.
+so_feedback|Giving & taking feedback|Social|skill|2|so_teammate,mn_comm|Telling team-mates what helps in a kind, specific way, and accepting their ideas too.|'Next time, show for the ball earlier.'|Gives one useful, kind tip after a game; accepts one.
+hl_hurt|Speaking up when hurt or ill|Healthy habits|skill|1||Telling an adult straight away when something hurts or you feel unwell.|Stopping and telling the coach about a sore ankle.|Knows to tell an adult; names who to tell.
+hl_ready|Being ready to play|Healthy habits|skill|2|hl_hurt|Shin pads, water bottle, right shoes, on time.|Packing your own bag the night before.|Arrives with full kit and water 3 weeks running.
+hl_food|Eating for energy|Healthy habits|skill|2|hl_ready|Staple food for energy, protein and dairy for growing, fruit and veg for staying well.|A banana and water before a game.|Can name a good pre-game snack and drink.
+hl_sleep|Sleep & screen time|Healthy habits|skill|2|hl_ready|Enough sleep to grow and learn; screens off before bed.|Going to bed on time before a tournament.|Keeps a sleep log for a week at the recommended hours.
 """
 
 # Encompassings: practising the skill on the left also exercises the component skills on the right.
@@ -281,11 +313,24 @@ ps_takeover: dr_close=0.4
 sh_acrobatic: sh_volley=0.6
 hd_diving: hd_power=0.5
 df_track: df_marking=0.6
+
+bm_chop: bm_turn_inside=0.6, bm_lturn=0.5
+bm_roulette: bm_pullback=0.6
+bm_lturn: bm_pullback=0.6
+bm_pushpull: bm_pullback=0.7
+dr_stopgo: bm_pullback=0.5, dr_speed=0.4
+rc_turn2: rc_farfoot=0.7, bm_turn_inside=0.4
+ta_rondo: ps_inside=0.6, rc_inside=0.6
+ta_triangles: ta_support=0.6
+ta_positional: tm_possession=0.6
+ta_2v2: dr_close=0.5
+mv_tag: mv_abc=0.5
 """
 
 def parse_enc():
     out = []
     for ln in ENCOMPASS.strip().splitlines():
+        if not ln.strip(): continue
         tgt, rest = ln.split(":", 1)
         for part in rest.split(","):
             c, w = part.strip().split("=")
@@ -295,6 +340,14 @@ def parse_enc():
 # Age band where each skill is introduced, with its source.
 # "USYS p.." = US Youth Soccer Player Development Model (2014), page cited.
 # "USSF" = U.S. Soccer game models page (four moments from U11).  "judgement" = not stated in a source.
+CORNER = {
+    "Ball mastery": "Technical", "Dribbling": "Technical", "Receiving": "Technical", "Passing": "Technical",
+    "Shooting": "Technical", "Heading": "Technical", "Defending": "Technical", "Goalkeeping": "Technical",
+    "Awareness": "Tactical", "Tactics – individual": "Tactical", "Team tactics": "Tactical",
+    "Set pieces": "Tactical", "Laws": "Tactical",
+    "Movement": "Physical", "Healthy habits": "Physical",
+    "Mental": "Psychological", "Social": "Social",
+}
 BANDS = ["U6", "U8", "U10", "U12", "U14", "U16", "U18"]
 AGES = r"""
 lw_rules U8 USYS p57-62
@@ -311,18 +364,18 @@ mv_endurance U10 USYS p64-68
 mv_rsa U14 USYS p79
 mv_warmup U6 USYS p54
 mv_recovery U14 USYS p79, p94
-bm_surfaces U6 USYS p54-57
+bm_surfaces U6 USYS p54-57; EUSA U5/U6 (inside, outside, sole, laces)
 bm_toetaps U6 USYS p54-57
 bm_insideout U6 judgement
-bm_pullback U8 judgement
+bm_pullback U6 EUSA U5/U6 (pull back with sole)
 bm_juggle_feet U8 USYS p59
 bm_juggle_body U10 judgement
-bm_weakfoot U8 USYS p59
-bm_turn_inside U10 USYS p64-68
-bm_turn_outside U10 USYS p64-68
+bm_weakfoot U8 USYS p59; KNVB two-footedness (hobbit.football)
+bm_turn_inside U8 EUSA U7/U8 (U-turn, inside cut); USYS p64-68
+bm_turn_outside U8 EUSA U7/U8 (outside cut); USYS p64-68
 bm_turn_cruyff U12 judgement
 bm_turn_stepover U12 judgement
-dr_close U6 USYS p54-57
+dr_close U6 USYS p54-57; EUSA U5/U6
 dr_speed U10 USYS p64-68
 dr_headup U10 USYS p35, p64
 dr_pace U10 judgement
@@ -332,8 +385,8 @@ dr_stepover U12 USYS p73
 dr_scissors U12 USYS p73
 dr_elastico U14 judgement
 dr_croqueta U14 judgement
-dr_1v1 U8 USYS p59
-dr_shield U14 USYS p80
+dr_1v1 U8 USYS p59; EUSA 1v1 competitions; RBFA 1v1 for young children
+dr_shield U10 EUSA U7/U8 and U9/U10 (shielding); USYS p80 under pressure
 dr_escape U14 USYS p80
 dr_carry_lines U16 judgement
 rc_inside U8 USYS p59
@@ -451,7 +504,7 @@ tm_backline U16 USYS p88
 tm_zonal U14 USYS p79-84
 tm_press U14 USYS p80
 tm_lowblock U16 USYS p87
-tm_possession U12 judgement
+tm_possession U12 FCB rondos and ball conservation; judgement on age
 tm_buildup U18 USYS p92-98
 tm_transition U12 USSF game models; USYS p15
 tm_counter U18 USYS p94
@@ -471,14 +524,47 @@ mn_composure U14 USYS p79-84, p93
 mn_resilience U12 USYS p70-74
 mn_courage U16 USYS p85-91
 mn_leader U16 USYS p86
-mn_fairplay U6 USYS p54
+mn_fairplay U6 USYS p54; FA 4 Corner Model (social)
 mn_analysis U12 USYS p70-74, p91
 mn_selftalk U16 USYS p87, p93
+
+mv_abc U6 JFA U-6 handbook (movement play: walk, run, throw, jump, kick)
+mv_tag U6 JFA U-6 handbook (tag games); EUSA U5/U6 agility games
+bm_feel U6 JFA U-6 handbook (ball feeling with the whole body)
+bm_bells U8 EUSA U7/U8 skill set
+bm_pushpull U8 EUSA U7/U8 skill set
+bm_swipes U8 EUSA U7/U8 skill set
+bm_lturn U8 EUSA U7/U8 skill set
+bm_chop U10 EUSA U9/U10 skill set
+bm_roulette U10 EUSA U9/U10 skill set (Zidane, Maradona)
+dr_stopgo U10 EUSA U9/U10 skill set
+rc_farfoot U8 EUSA U7/U8 (receiving with far foot)
+rc_turn2 U10 EUSA U9/U10 (turning in 2 touches)
+ta_2v2 U6 KNVB 2v2 for first steps; RBFA 2v2 at U6-U7
+ta_rondo U8 FCB rondos (Barça methodology); judgement on age
+ta_triangles U10 EUSA U9/U10 (triangle and diamond)
+ta_positional U14 FCB positional play
+ta_allroles U14 FCB (all players know the other positions)
+mn_fun U6 FA Foundation Phase; JFA U-6 handbook; KNVB enjoyment first
+mn_try U6 RBFA (mistakes are part of learning); FA Foundation Phase
+mn_creative U8 RBFA (creativity, freedom to decide); JFA (free judgement)
+mn_confidence U8 EUSA U9/U10 (confidence on the ball); FA Foundation Phase
+mn_practice U8 EUSA U7/U8 (15 minutes at home daily)
+mn_winlose U8 FA U8/U9 trophy events (learn winning and losing)
+so_share U6 JFA U-6 handbook (group play); KNVB mixed tournament teams
+so_listen U6 JFA U-6 handbook (copying the coach's demo)
+so_teammate U8 FA 4 Corner Model (social)
+so_feedback U12 FA 4 Corner Model (social); judgement on age
+hl_hurt U6 JFA U-8/U-10 handbook (illness and injury)
+hl_ready U8 FA youth rules (shin pads, kit); judgement on age
+hl_food U8 JFA U-8/U-10 handbook (eating habits early)
+hl_sleep U10 judgement
 """
 
 def parse_ages():
     out = {}
     for ln in AGES.strip().splitlines():
+        if not ln.strip(): continue
         sid, band, src = ln.split(" ", 2)
         assert band in BANDS, ln
         out[sid] = (band, src)
@@ -516,9 +602,9 @@ def main():
     for k, a, x, b in sorted(clash):
         print(f"AGE CHECK: {k} ({a}) needs {x} ({b}), which is introduced later")
     with open("nodes.csv", "w", newline="") as f:
-        w = csv.writer(f); w.writerow(["Id","Label","Category","Type","Paper","Tier","Description","Example","ExamQ","Age","Source"])
+        w = csv.writer(f); w.writerow(["Id","Label","Category","Type","Paper","Tier","Description","Example","ExamQ","Age","Source","Corner"])
         for r in rows:
-            w.writerow([r[0], r[1], r[2], r[3], stage(depth[r[0]]), r[4], r[6], r[7], r[8], ages[r[0]][0], ages[r[0]][1]])
+            w.writerow([r[0], r[1], r[2], r[3], stage(depth[r[0]]), r[4], r[6], r[7], r[8], ages[r[0]][0], ages[r[0]][1], CORNER[r[2]]])
     anc = {}
     def ancestors(k):
         if k not in anc:

@@ -1,15 +1,19 @@
 From,To,Type,Direction
 Basic laws of the game,Fouls & fair challenges,prerequisite,directed
 Basic laws of the game,Offside law,prerequisite,directed
+"Movement basics: run, jump, throw, catch, kick",Balance & body control,prerequisite,directed
 Balance & body control,Foot-eye coordination,prerequisite,directed
+"Movement basics: run, jump, throw, catch, kick",Running technique,prerequisite,directed
 Running technique,Acceleration,prerequisite,directed
 Balance & body control,Agility & change of direction,prerequisite,directed
 Running technique,Agility & change of direction,prerequisite,directed
+Chasing & dodging games,Agility & change of direction,prerequisite,directed
 Balance & body control,Jumping & landing,prerequisite,directed
 Running technique,Aerobic endurance,prerequisite,directed
 Acceleration,Repeated sprint ability,prerequisite,directed
 Aerobic endurance,Repeated sprint ability,prerequisite,directed
 Balance & body control,Foot surfaces,prerequisite,directed
+"Ball feeling: hands, feet, whole body",Foot surfaces,prerequisite,directed
 Foot surfaces,Toe taps & sole rolls,prerequisite,directed
 Balance & body control,Toe taps & sole rolls,prerequisite,directed
 Toe taps & sole rolls,Inside–outside touches,prerequisite,directed
@@ -62,6 +66,7 @@ Cushioned touch,Directional first touch,prerequisite,directed
 Close-control dribbling,Directional first touch,prerequisite,directed
 Directional first touch,Receiving on the half-turn,prerequisite,directed
 Scanning (checking shoulders),Receiving on the half-turn,prerequisite,directed
+Receiving across the body (back foot),Receiving on the half-turn,prerequisite,directed
 Juggling – thigh & head,Thigh control,prerequisite,directed
 Cushioned touch,Thigh control,prerequisite,directed
 Thigh control,Chest control,prerequisite,directed
@@ -266,6 +271,7 @@ Blocking shots & crosses,Low-block defending,prerequisite,directed
 Support angles,Keeping possession,prerequisite,directed
 One-touch passing,Keeping possession,prerequisite,directed
 Receiving on the half-turn,Keeping possession,prerequisite,directed
+Rondos (keep-away in a circle),Keeping possession,prerequisite,directed
 Keeping possession,Building from the back,prerequisite,directed
 Formations,Building from the back,prerequisite,directed
 Passing under pressure,Building from the back,prerequisite,directed
@@ -297,12 +303,16 @@ Pass weight,Free-kick routines,prerequisite,directed
 Basic laws of the game,Free-kick routines,prerequisite,directed
 Positioning & angles,Defending free kicks (the wall),prerequisite,directed
 Communication,Defending free kicks (the wall),prerequisite,directed
+Being a good team-mate,Communication,prerequisite,directed
 Concentration,Composure under pressure,prerequisite,directed
+"Brave to try, OK to fail",Resilience after mistakes,prerequisite,directed
 Communication,Leadership & organising,prerequisite,directed
 Composure under pressure,Leadership & organising,prerequisite,directed
 Formations,Leadership & organising,prerequisite,directed
 Running technique,Warm-up & cool-down routine,prerequisite,directed
 Aerobic endurance,"Recovery, sleep & nutrition",prerequisite,directed
+Eating for energy,"Recovery, sleep & nutrition",prerequisite,directed
+Sleep & screen time,"Recovery, sleep & nutrition",prerequisite,directed
 Close-control dribbling,Take-over,prerequisite,directed
 Support angles,Take-over,prerequisite,directed
 Wall pass (give-and-go),Double pass,prerequisite,directed
@@ -318,9 +328,52 @@ GK set position,Recovering to the set position,prerequisite,directed
 Recognising space,Reading numbers up and down,prerequisite,directed
 Formations,Switching systems in a game,prerequisite,directed
 Compactness & shape,Switching systems in a game,prerequisite,directed
+Playing with others,Fair play & sportsmanship,prerequisite,directed
 Concentration,Reviewing your own game,prerequisite,directed
 Composure under pressure,"Goal setting, imagery & self-talk",prerequisite,directed
 Concentration,"Goal setting, imagery & self-talk",prerequisite,directed
+"Movement basics: run, jump, throw, catch, kick",Chasing & dodging games,prerequisite,directed
+"Movement basics: run, jump, throw, catch, kick","Ball feeling: hands, feet, whole body",prerequisite,directed
+Toe taps & sole rolls,Bells (foot-to-foot taps),prerequisite,directed
+Pull-back (drag-back),Push-pull,prerequisite,directed
+Toe taps & sole rolls,Swipes (sole across the body),prerequisite,directed
+Pull-back (drag-back),L-turn,prerequisite,directed
+Inside–outside touches,L-turn,prerequisite,directed
+Inside hook turn,Ronaldo chop,prerequisite,directed
+L-turn,Ronaldo chop,prerequisite,directed
+Pull-back (drag-back),Roulette (Zidane / Maradona turn),prerequisite,directed
+Two-footedness,Roulette (Zidane / Maradona turn),prerequisite,directed
+Balance & body control,Roulette (Zidane / Maradona turn),prerequisite,directed
+Pull-back (drag-back),Stop-and-go,prerequisite,directed
+Running with the ball,Stop-and-go,prerequisite,directed
+Receiving with inside of foot,Receiving across the body (back foot),prerequisite,directed
+Two-footedness,Receiving across the body (back foot),prerequisite,directed
+Receiving across the body (back foot),Turning in two touches,prerequisite,directed
+Inside hook turn,Turning in two touches,prerequisite,directed
+Close-control dribbling,Playing 2v2: attack and defend with a partner,prerequisite,directed
+Chasing & dodging games,Playing 2v2: attack and defend with a partner,prerequisite,directed
+Short pass – inside of foot,Rondos (keep-away in a circle),prerequisite,directed
+Receiving with inside of foot,Rondos (keep-away in a circle),prerequisite,directed
+Support angles,Triangles & diamonds,prerequisite,directed
+Recognising space,Triangles & diamonds,prerequisite,directed
+Keeping possession,Positional play (juego de posición),prerequisite,directed
+Formations,Positional play (juego de posición),prerequisite,directed
+Positions & roles,Knowing every position,prerequisite,directed
+Formations,Knowing every position,prerequisite,directed
+Loving the game,"Brave to try, OK to fail",prerequisite,directed
+"Brave to try, OK to fail",Creativity,prerequisite,directed
+Close-control dribbling,Creativity,prerequisite,directed
+"Brave to try, OK to fail",Confidence on the ball,prerequisite,directed
+Close-control dribbling,Confidence on the ball,prerequisite,directed
+Loving the game,Practising on your own,prerequisite,directed
+Toe taps & sole rolls,Practising on your own,prerequisite,directed
+Loving the game,Handling winning and losing,prerequisite,directed
+Playing with others,Being a good team-mate,prerequisite,directed
+Being a good team-mate,Giving & taking feedback,prerequisite,directed
+Communication,Giving & taking feedback,prerequisite,directed
+Speaking up when hurt or ill,Being ready to play,prerequisite,directed
+Being ready to play,Eating for energy,prerequisite,directed
+Being ready to play,Sleep & screen time,prerequisite,directed
 Passing accuracy,Short pass – inside of foot,encompasses,directed
 Pass weight,Passing accuracy,encompasses,directed
 Weak-foot passing,Short pass – inside of foot,encompasses,directed
@@ -451,3 +504,18 @@ Take-over,Close-control dribbling,encompasses,directed
 Scissor & bicycle kicks,Volley,encompasses,directed
 Diving header,Power & direction heading,encompasses,directed
 Tracking runners,Marking (goal-side),encompasses,directed
+Ronaldo chop,Inside hook turn,encompasses,directed
+Ronaldo chop,L-turn,encompasses,directed
+Roulette (Zidane / Maradona turn),Pull-back (drag-back),encompasses,directed
+L-turn,Pull-back (drag-back),encompasses,directed
+Push-pull,Pull-back (drag-back),encompasses,directed
+Stop-and-go,Pull-back (drag-back),encompasses,directed
+Stop-and-go,Running with the ball,encompasses,directed
+Turning in two touches,Receiving across the body (back foot),encompasses,directed
+Turning in two touches,Inside hook turn,encompasses,directed
+Rondos (keep-away in a circle),Short pass – inside of foot,encompasses,directed
+Rondos (keep-away in a circle),Receiving with inside of foot,encompasses,directed
+Triangles & diamonds,Support angles,encompasses,directed
+Positional play (juego de posición),Keeping possession,encompasses,directed
+Playing 2v2: attack and defend with a partner,Close-control dribbling,encompasses,directed
+Chasing & dodging games,"Movement basics: run, jump, throw, catch, kick",encompasses,directed

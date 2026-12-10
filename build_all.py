@@ -70,7 +70,7 @@ def ancestors(t):
 GROUPS=[]
 for n in nodes:
     if g(n) not in GROUPS: GROUPS.append(g(n))
-PALETTE=["#4c8bf5","#2fa25a","#a05ff0","#d9772e","#e8467c","#00a3a3","#eab308","#6366f1","#14b8a6","#ef4444","#0ea5e9","#84cc16","#92400e","#475569","#9d174d"]
+PALETTE=["#4c8bf5","#2fa25a","#a05ff0","#d9772e","#e8467c","#00a3a3","#eab308","#6366f1","#14b8a6","#ef4444","#0ea5e9","#84cc16","#92400e","#475569","#9d174d","#c2410c","#0d9488"]
 GC={grp:PALETTE[i%len(PALETTE)] for i,grp in enumerate(GROUPS)}
 TYPE={"skill":"#4c8bf5","question":"#2fa25a","subskill":"#00a3a3","text":"#a05ff0","theme":"#f5a623","scene":"#d9772e","character":"#e8467c","concept":"#4c8bf5","topic":"#98a0ad","law":"#ef4444","principle":"#ef4444","numerical":"#2fa25a","derivation":"#eab308"}
 NF=["Id","Label","Category","Type","Paper","Tier","Description","Example","ExamQ"]

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Football journey</title>
+<meta name="claude:search" content="An illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team. Works like a sticker album or skill tree with a player card that fills as skills are collected.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning for families and coaches, bright like a club's kids' day
+   IDEA a sticker album you fill in at the side of a mown pitch
+   PICTURE the pitch, its six mown stripes are the six stages, each with its game format drawn as players
+   COLOUR pitch green ground, chalk white, five corner colours: orange, blue, yellow, magenta, teal
+   TYPE Barlow Condensed 800 for display, Barlow for text
+   LAYOUT title and pitch across the top in a green band; album below with the player card at right on a laptop, above on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f1,#0d1710);--ink:light-dark(#122018,#ecf2ec);--mute:light-dark(#4d5e53,#a7b7ab);--card:light-dark(#ffffff,#15241a);--line:light-dark(#d9e2d5,#2a3c2f);--soft:light-dark(#eaf0e6,#1b2c20);--pitch:#1b6e35;--pitch2:#207a3c;--chalk:#f4fbf1;--tech:#ff6a1f;--tact:#2b7de9;--phys:#e8b100;--psy:#b23fd6;--soc:#0fa98a}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+button{font:inherit;color:inherit}
+a{color:inherit}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:#124d26;color:var(--chalk);padding-bottom:20px}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:16px}
+.head h1{font-size:clamp(36px,5vw,52px);font-weight:800}
+.head p{margin:6px 0 0;max-width:62ch;color:#cfe6d3}
+.links{display:flex;gap:8px;flex-wrap:wrap}
+.links a{border:1px solid #ffffff55;border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:600;font-size:14px}
+.links a:hover{background:#ffffff1a}
+.fig{position:relative;height:300px;border-radius:14px;overflow:hidden;background:var(--pitch)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.stripe{cursor:pointer;outline:none}
+.stripe:focus-visible .sel{stroke:#ffe14d;stroke-width:4}
+svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+.album{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:start}
+.stagehead{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between}
+.stagehead h2{font-size:clamp(30px,4vw,42px);font-weight:800}
+.theme{font-size:18px;font-weight:600;color:var(--mute)}
+.nav{display:flex;gap:8px}
+.nav button,.chip,.btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600;font-size:14px}
+.nav button:hover,.chip:hover,.btn:hover{border-color:var(--ink)}
+.nav button:disabled{opacity:.35;cursor:default}
+.world{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:16px 0 22px}
+.wn{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:15px;line-height:1.45}
+.wn b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:18px;letter-spacing:.01em}
+.wn small{color:var(--mute);font-size:13px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.tools input{font:inherit;font-size:16px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);min-width:0;flex:1 1 220px;min-height:40px}
+.chip[aria-pressed=false]{opacity:.45}
+.chip i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.col h3{font-size:22px;font-weight:800;display:flex;align-items:center;gap:8px}
+.col h3 i{width:14px;height:14px;border-radius:4px;flex:none}
+.col .sub{font-size:13px;color:var(--mute);margin:2px 0 10px;min-height:2.6em}
+.col .empty{font-size:14px;color:var(--mute);border:1px dashed var(--line);border-radius:10px;padding:10px}
+.st{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:8px 10px;margin-bottom:7px;cursor:pointer;min-height:48px;line-height:1.25;font-size:15px;position:relative;hyphens:auto}
+.st:hover{border-color:var(--c)}
+.st:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.st .b{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;border:2px dashed color-mix(in srgb,var(--c) 70%,transparent)}
+.st .b svg{width:16px;height:16px}
+.st.got{background:color-mix(in srgb,var(--c) 14%,var(--card));border-color:color-mix(in srgb,var(--c) 55%,var(--line))}
+.st.got .b{background:var(--c);border:2px solid var(--c);color:var(--on)}
+.st.ready{border-color:var(--c);box-shadow:inset 4px 0 0 var(--c)}
+.st.ready .b{border-style:solid}
+.st.locked{color:var(--mute)}
+.st>span:nth-child(2){flex:1;overflow-wrap:break-word}
+.st small.core{display:block;margin:2px 0 0;font-size:12px;font-weight:700;color:var(--mute)}
+.st .stg{margin-left:auto;font-size:12px;color:var(--mute);flex:none}
+.st.pop .b{animation:pop .5s ease-out}
+.st.new{animation:glow 1.6s ease-out 2}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 70%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.card{position:sticky;top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{font-size:26px;font-weight:800}
+.lvl{color:var(--mute);font-size:14px;margin:2px 0 8px}
+.card label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.card select{font:inherit;font-size:16px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.radar{height:220px;position:relative;margin:6px 0}
+.radar svg{position:absolute;inset:0;width:100%;height:100%}
+.big{font-family:"Barlow Condensed",sans-serif;font-size:40px;font-weight:800;line-height:1}
+.next h4{margin:14px 0 6px;font-size:15px}
+.next button{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:8px 10px;margin-bottom:6px;cursor:pointer;font-size:14px;line-height:1.3}
+.next button:hover{border-color:var(--ink)}
+.sample{background:#fff4c2;color:#3a2f00;border-radius:12px;padding:10px 14px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:15px}
+.sample button{border:0;background:#3a2f00;color:#fff4c2;border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
+.sheet{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--card);border-left:1px solid var(--line);transform:translateX(105%);transition:transform .25s ease;z-index:20;overflow-y:auto;box-shadow:-10px 0 30px #0003}
+.sheet.open{transform:none}
+.sheet .hd{background:var(--c);color:var(--on);padding:18px 20px 16px}
+.sheet .hd small{font-weight:600;font-size:14px;opacity:.9}
+.sheet .hd h2{font-size:34px;font-weight:800;margin-top:4px}
+.sheet .bd{padding:18px 20px 28px}
+.sheet .x{position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:#0003;color:#fff;font-size:22px;cursor:pointer}
+.chal{border:2px solid var(--c);border-radius:12px;padding:12px 14px;margin:14px 0}
+.chal b{font-family:"Barlow Condensed",sans-serif;font-size:19px;display:block}
+.sheet h4{margin:16px 0 6px;font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:5px 11px;font-size:14px;cursor:pointer}
+.pill.got{background:color-mix(in srgb,var(--soc) 18%,var(--card))}
+.src{font-size:14px;color:var(--mute)}
+.collect{width:100%;margin-top:18px;border:0;border-radius:12px;padding:14px;font-weight:800;font-size:18px;font-family:"Barlow Condensed",sans-serif;letter-spacing:.02em;background:var(--c);color:var(--on);cursor:pointer}
+.collect.undo{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);background:#122018;color:#f4fbf1;border-radius:12px;padding:12px 16px;z-index:30;transition:transform .25s;max-width:min(560px,calc(100% - 32px));display:flex;gap:12px;align-items:center;font-size:15px}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+.toast button{border:0;background:#ffe14d;color:#122018;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer;flex:none}
+.bit{position:fixed;width:8px;height:12px;z-index:40;pointer-events:none;animation:fly .9s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
+.foot{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.foot h3{color:var(--ink);font-size:22px;margin-bottom:8px}
+.foot ul{margin:0;padding-left:18px;columns:2 320px;column-gap:32px}
+.foot li{margin-bottom:6px;break-inside:avoid}
+@media(max-width:1100px){.album{grid-template-columns:minmax(0,1fr)}.card{position:static;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:6px 20px}.card .radar{grid-row:span 3}.cols{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+@media(max-width:640px){.fig{height:470px}.card{grid-template-columns:minmax(0,1fr)}.card .radar{grid-row:auto}.sheet{top:auto;height:86svh;width:100%;border-radius:18px 18px 0 0;transform:translateY(105%)}.sheet.open{transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band top">
+ <div class="wrap">
+  <div class="head">
+   <div>
+    <h1>Football journey</h1>
+    <p>What young players learn, and when, from first kicks to senior football. One map built from the youth programmes of the Netherlands, Belgium, England, Spain, Japan and the USA. Tap a stage on the pitch, then collect the skills your player can already do.</p>
+   </div>
+   <nav class="links"><a href="#album">Sticker album</a><a href="football-skills-trainer.html">Adaptive trainer</a><a href="football-skills-map-interactive.html">Full skill map</a><a href="#sources">Sources</a></nav>
+  </div>
+  <div class="fig" id="pitch" aria-label="Six stages of the journey drawn as stripes on a pitch"></div>
+ </div>
+</header>
+
+<main class="band" id="album">
+ <div class="wrap album">
+  <section>
+   <div id="samplebar"></div>
+   <div class="stagehead">
+    <div><h2 id="sname">Stage</h2><div class="theme" id="stheme"></div></div>
+    <div class="nav"><button id="prev" aria-label="Previous stage">Earlier stage</button><button id="nextS" aria-label="Next stage">Next stage</button></div>
+   </div>
+   <p id="sblurb" style="margin:10px 0 0;max-width:72ch"></p>
+   <div class="world" id="world"></div>
+   <div class="tools">
+    <input id="q" type="search" placeholder="Search every stage, e.g. roulette, rondo, sleep" aria-label="Search skills">
+    <span id="cchips" style="display:contents"></span>
+   </div>
+   <div class="cols" id="cols"></div>
+  </section>
+  <aside class="card" id="pcard">
+   <div>
+    <h3>Player card</h3>
+    <div class="lvl" id="lvl"></div>
+    <label for="age">Age group <select id="age"></select></label>
+   </div>
+   <div class="radar" id="radar"></div>
+   <div><span class="big" id="count">0</span> <span id="countof" class="src"></span></div>
+   <div class="next" id="nextup"></div>
+  </aside>
+ </div>
+</main>
+
+<footer class="band foot" id="sources">
+ <div class="wrap">
+  <h3>Where this comes from</h3>
+  <ul>
+   <li><b>England.</b> The FA, <a href="https://www.thefa.com/bootroom/resources/coaching/the-fas-4-corner-model">4 Corner Model</a>, <a href="https://www.thefa.com/bootroom/england-dna-foundation-phase">Foundation Phase (5–11)</a> and <a href="https://www.thefa.com/bootroom/resources/coaching/developing-players-in-the-youth-development-phase">Youth Development Phase (12–16)</a>. The five corners on this page are the FA's four, with technical and tactical shown apart.</li>
+   <li><b>Netherlands.</b> KNVB, <a href="https://knvb.h5mag.com/dutch_youth_football/the_decision">new youth game formats</a>: 2v2, 4v4 at U7, 6v6 at U8–U10, 8v8 at U11–U12.</li>
+   <li><b>Belgium.</b> FIFA Training Centre on the RBFA's <a href="https://www.fifatrainingcentre.com/en/practice/grassroots/global-grassroots-insights/green-bananas.php">"green bananas" vision</a> and <a href="https://www.fifatrainingcentre.com/en/environment/role-insights/technical-leadership/leading-high-performance/michel-sablon-technical-directors-communication-and-developing-national-playing-philosophies.php">Michel Sablon's small-sided programme</a>. Exact Belgian ages come from secondary slides and are marked as such.</li>
+   <li><b>Spain.</b> FC Barcelona, <a href="https://www.fcbarcelona.com/en/club/news/1475196/the-foundations-of-barca-football">the foundations of Barça football</a> (passing, rondos, positional play) and <a href="https://www.thefa.com/bootroom/resources/coaching/how-spain-and-barcelona-play">The FA on how Spain play</a>. Spanish age categories are from secondary coaching articles.</li>
+   <li><b>Japan.</b> JFA <a href="https://www.jfa.jp/youth_development/players_first/pdf/u6.pdf">U-6</a> and <a href="https://jfa.jp/youth_development/players_first/pdf/u8u10.pdf">U-8/U-10</a> handbooks (in Japanese): movement play, ball feeling, the golden age, health and eating habits.</li>
+   <li><b>USA.</b> US Youth Soccer Player Development Model (2014) for most ages; <a href="https://www.ussoccer.com/us-way/player-development/game/game-models">U.S. Soccer game models</a>; Edison United's <a href="https://www.edisonunitedsoccer.com/programs-amp-schedules/foundation-league-5-10-yrs/skills-by-age-breakdown">skills by age</a> for the ball-mastery moves.</li>
+   <li><b>How to read it.</b> Arrows between skills (shown as "builds on" and "unlocks") are coaching judgement checked against these sources. Every child develops at their own pace: the ages are when a skill is usually introduced, not a deadline.</li>
+  </ul>
+ </div>
+</footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="false" aria-labelledby="dh"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const D=__DATA__;
+const N=D.nodes,by={};N.forEach(n=>{by[n.id]=n;n.post=[];});
+N.forEach(n=>n.pre.forEach(p=>by[p]&&by[p].post.push(n.id)));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const BANDS=['U6','U8','U10','U12','U14','U16','U18'];
+const AGEL={U6:'Under 6',U8:'Under 8',U10:'Under 10',U12:'Under 12',U14:'Under 14',U16:'Under 16',U18:'Under 18 and up'};
+const B2S={U6:0,U8:1,U10:2,U12:3,U14:4,U16:4,U18:5};
+const CORN=[
+ {k:'Technical',name:'Technique',sub:'What feet, body and hands can do with the ball',v:'--tech',on:'#fff'},
+ {k:'Tactical',name:'Game sense',sub:'Seeing the game and knowing what to do',v:'--tact',on:'#fff'},
+ {k:'Physical',name:'Body',sub:'Moving well, staying healthy',v:'--phys',on:'#2a2000'},
+ {k:'Psychological',name:'Mind',sub:'Loving it, trying, bouncing back',v:'--psy',on:'#fff'},
+ {k:'Social',name:'Team',sub:'Playing with and for others',v:'--soc',on:'#fff'}];
+const CK={};CORN.forEach(c=>CK[c.k]=c);
+const ST=[
+ {name:'Play',ages:'ages 4–6',fmt:'2v2',n:2,theme:'Me and the ball',
+  blurb:'Lots of movement and lots of touches. Children chase, dodge, roll and kick, get to know the ball with every part of the body, and find their own way to score.',
+  w:[['Netherlands','First steps in 2v2: more touches, more goals. Mini-tournaments with changing teams and no league.','KNVB'],
+     ['Japan','"Me and the ball." Movement play (walk, run, throw, jump, kick), ball feeling with the whole body, tag games.','JFA U-6 handbook'],
+     ['England','The Foundation Phase starts here: a positive, enjoyable first experience across all four corners, not only technique.','The FA'],
+     ['Belgium','2v2 for the youngest, added in 2014: children of this age mostly want to dribble and score.','RBFA, via FIFA Training Centre and secondary sources'],
+     ['USA','3v3 or 4v4 without keepers on about 15×20 yd. Children discover soccer on their own terms.','Edison United, US Youth Soccer']]},
+ {name:'Explore',ages:'ages 7–8',fmt:'4v4',n:4,theme:'Me, the ball and an opponent',
+  blurb:'Now there is someone in the way. Players learn to keep the ball, turn away from trouble and beat a player 1v1, while trying many different movements.',
+  w:[['Netherlands','4v4 at U7, then 6v6 at U8 and U9.','KNVB'],
+     ['Japan','The pre-golden age: the time to try many basic movements. 4v4 is the basic form of the game.','JFA U-8/U-10 handbook'],
+     ['England','No leagues for U8 and U9: up to three trophy events a season, to learn about winning and losing in a fun setting.','England Football'],
+     ['Spain','Rondos: keeping the ball in a small space while holding positions. "A rondo contains everything you need in football" (Cruyff).','FC Barcelona'],
+     ['USA','5v5 with keepers. 1v1 games, Coerver-style moves (toe taps, bells, L-turns) and 15 minutes of home practice a day.','Edison United']]},
+ {name:'Master',ages:'ages 9–10',fmt:'6v6',n:6,theme:'The golden age begins',
+  blurb:'Body and brain are ready to learn skills fast. Moves get sharper, first touches set up the next action, and simple shapes like triangles appear.',
+  w:[['Japan','The golden age (about 9 to 12) is the best window for learning skills. Many 4v4 variations and 8v8; 11v11 is discouraged at U-10.','JFA'],
+     ['Netherlands','6v6 for U10.','KNVB'],
+     ['England','Foundation Phase advice splits into 5–8 and 9–12: still all four corners, with more challenge.','The FA'],
+     ['USA','7v7 on about 30×47 yd with a build-out line. Roulettes, chops, turning in two touches, triangles and diamonds.','Edison United']]},
+ {name:'Connect',ages:'ages 11–12',fmt:'8v8',n:8,theme:'Me, team-mates and opponents',
+  blurb:'Playing together: support angles, combinations, the first ideas of attacking and defending as a team, and all four moments of the game.',
+  w:[['Netherlands','8v8 for U11 and U12. The jump from half to full pitch at U12–U13 needs care.','KNVB'],
+     ['Japan','8v8 at U-12 since 2011, for more touches and more goal-mouth situations.','JFA guideline'],
+     ['Belgium','8v8 on a "double diamond" pitch, without league tables.','RBFA slides (secondary)'],
+     ['USA','Four moments of the game from U11: attacking, defending and both transitions.','U.S. Soccer game models']]},
+ {name:'Team',ages:'ages 13–16',fmt:'11v11',n:11,theme:'Team, positions and pressure',
+  blurb:'The full game. Positions, team shape, pressing and transitions, plus the mental side: composure, focus and leading others.',
+  w:[['England','Youth Development Phase (12–16): tactical, psychological and social sides grow, and players mature at very different rates.','The FA'],
+     ['Belgium','"Green bananas": judge potential, not today\'s size. Players can play with an older or younger group to match how mature they are.','RBFA, via FIFA Training Centre'],
+     ['Spain','Positional play, and every player learns the jobs of the other positions.','FC Barcelona'],
+     ['USA','11v11 with systems, pressing, overloads and transitions.','US Youth Soccer PDM']]},
+ {name:'Perform',ages:'ages 17+',fmt:'11v11',n:11,theme:'Ready for senior football',
+  blurb:'Managing games, switching systems, building from the back and counter-pressing, with the habits that keep a player fit and learning.',
+  w:[['England','Professional Development Phase (17–21).','The FA'],
+     ['Belgium','A completion phase from 17.','RBFA slides (secondary)'],
+     ['USA','Game management, systems and building from the back.','US Youth Soccer PDM']]}];
+N.forEach(n=>n.s=B2S[n.age]);
+const PROG=[[/\bUSYS\b/,'US Youth Soccer'],[/\bUSSF\b/,'U.S. Soccer'],[/\bEUSA\b/,'Edison United'],[/\bJFA\b/,'Japan (JFA)'],[/\bKNVB\b/,'Netherlands (KNVB)'],[/\bRBFA\b/,'Belgium (RBFA)'],[/\bFCB\b/,'Spain (FC Barcelona)'],[/\bFA\b/,'England (The FA)']];
+const KEY='football-journey-v1';
+let S=null;
+function sample(){const g={};N.forEach(n=>{if(n.s===0||(n.s===1&&n.type!=='subskill'))g[n.id]=1;});
+ Object.keys(g).forEach(id=>by[id].pre.forEach(p=>g[p]=1));
+ const rd=N.filter(n=>n.s===2&&!g[n.id]&&n.pre.every(p=>g[p])&&n.prio==='1').slice(0,6);rd.forEach(n=>g[n.id]=1);
+ return{got:g,stage:2,age:'U10',sample:true,off:{}};}
+function boot(h){try{S=h&&h.got?h:JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){S=null;}
+ if(!S||!S.got)S=sample();S.off=S.off||{};render();}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+const status=id=>S.got[id]?'got':by[id].pre.every(p=>S.got[p])?'ready':'locked';
+const ICK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ILK='<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="7" rx="1.5" fill="currentColor" opacity=".55"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/></svg>';
+const IRD='<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2" fill="var(--c)"/></svg>';
+const cvar=n=>{const c=CK[n.corner];return`--c:var(${c.v});--on:${c.on}`;};
+
+/* ---------- pitch ---------- */
+const pitch=$('#pitch');
+function drawPitch(){
+ const W=pitch.clientWidth,H=pitch.clientHeight;if(!W)return;
+ const vert=W<600,m=vert?10:14,x0=m,y0=m,PW=W-2*m,PH=H-2*m,k=ST.length;
+ const sw=vert?PH/k:PW/k;
+ let o='';
+ const tot=ST.map((_,i)=>N.filter(n=>n.s===i).length),got=ST.map((_,i)=>N.filter(n=>n.s===i&&S.got[n.id]).length);
+ ST.forEach((st,i)=>{
+  const x=vert?x0:x0+i*sw,y=vert?y0+i*sw:y0,w=vert?PW:sw,h=vert?sw:PH,on=S.stage===i;
+  o+=`<g class="stripe" data-s="${i}" role="button" tabindex="0" aria-label="${esc(st.name+', '+st.ages+', '+st.fmt)}" aria-pressed="${on}">`;
+  o+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${i%2?'#1d7439':'#238443'}"/>`;
+  if(on)o+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#ffffff" opacity=".16"/>`;
+  o+=`<rect class="sel" x="${x+2}" y="${y+2}" width="${w-4}" height="${h-4}" fill="none" stroke="${on?'#fff':'none'}" stroke-width="3" rx="6"/>`;
+  const tx=x+(vert?14:12),ty=y+(vert?28:30);
+  o+=`<text x="${tx}" y="${ty}" font-size="${vert?24:Math.min(28,sw/4.2)}" font-weight="800" fill="#fff">${esc(st.name)}</text>`;
+  o+=`<text x="${tx}" y="${ty+20}" font-size="15" font-weight="600" fill="#e3f4e6">${esc(st.ages)}</text>`;
+  o+=`<text x="${tx}" y="${ty+40}" font-size="15" font-weight="700" fill="#ffe14d">${esc(st.fmt)}</text>`;
+  // players
+  const n=st.n,r=vert?5:Math.min(6,sw/22);
+  for(let t=0;t<2;t++)for(let p=0;p<n;p++){
+   let px,py;
+   if(vert){const gx=Math.min(15,(w*.54-20)/Math.max(n-1,1));px=x+w*.46+p*gx;py=y+16+t*(r*2.8);}
+   else{const rows=Math.ceil(n/2),gy=Math.min(16,(h*.42)/rows);px=x+w*(t?.66:.34)+(p%2?(t?7:-7):0)*(n>1?1:0);py=y+h*.42+Math.floor(p/2)*gy;}
+   o+=`<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${r}" fill="${t?'#fff':'#ff6a1f'}" stroke="#0b3d1c" stroke-width="1.2"/>`;}
+  // progress
+  const bx=vert?x+w*.46:x+12,bw=vert?w*.5-14:w-24,by=vert?y+h-16:y+h-26,f=tot[i]?got[i]/tot[i]:0;
+  o+=`<rect x="${bx}" y="${by}" width="${bw}" height="7" rx="3.5" fill="#0b3d1c" opacity=".55"/><rect x="${bx}" y="${by}" width="${(bw*f).toFixed(1)}" height="7" rx="3.5" fill="#ffe14d"/>`;
+  o+=`<text x="${bx+bw}" y="${by-6}" text-anchor="end" font-size="14" font-weight="700" fill="#fff">${got[i]}/${tot[i]}</text>`;
+  if(on&&(vert||sw>170)){const bx2=vert?x+w-26:x+w-24,by2=vert?y+22:y+24;o+=`<g transform="translate(${bx2} ${by2})"><circle r="11" fill="#fff" stroke="#0b3d1c" stroke-width="1.5"/><path d="M0-4.5l4.3 3.1-1.6 5h-5.4l-1.6-5z" fill="#122018"/></g>`;}
+  o+='</g>';});
+ // chalk markings
+ const L='stroke="#f4fbf1" stroke-opacity=".45" fill="none" stroke-width="2" pointer-events="none"';
+ o+=`<rect x="${x0}" y="${y0}" width="${PW}" height="${PH}" ${L}/>`;
+ if(vert){const cy=y0+PH/2,bw=PW*.56,bh=PH*.1;o+=`<line x1="${x0}" y1="${cy}" x2="${x0+PW}" y2="${cy}" ${L}/><circle cx="${x0+PW/2}" cy="${cy}" r="${Math.min(40,PW*.13)}" ${L}/><rect x="${x0+(PW-bw)/2}" y="${y0}" width="${bw}" height="${bh}" ${L}/><rect x="${x0+(PW-bw)/2}" y="${y0+PH-bh}" width="${bw}" height="${bh}" ${L}/>`;}
+ else{const cx=x0+PW/2,bh=PH*.56,bw=Math.min(PW*.1,sw*.55);o+=`<line x1="${cx}" y1="${y0}" x2="${cx}" y2="${y0+PH}" ${L}/><circle cx="${cx}" cy="${y0+PH/2}" r="${Math.min(46,PH*.17)}" ${L}/><rect x="${x0}" y="${y0+(PH-bh)/2}" width="${bw}" height="${bh}" ${L}/><rect x="${x0+PW-bw}" y="${y0+(PH-bh)/2}" width="${bw}" height="${bh}" ${L}/>`;}
+ pitch.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${o}</svg>`;
+}
+const pro=new ResizeObserver(drawPitch);pro.observe(pitch);
+pitch.addEventListener('click',e=>{const g=e.target.closest('.stripe');if(g)setStage(+g.dataset.s);});
+pitch.addEventListener('keydown',e=>{const g=e.target.closest('.stripe');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setStage(+g.dataset.s);}});
+function setStage(i){S.stage=Math.max(0,Math.min(ST.length-1,i));save();render();}
+$('#prev').onclick=()=>setStage(S.stage-1);$('#nextS').onclick=()=>setStage(S.stage+1);
+
+/* ---------- album ---------- */
+const order=(a,b)=>({got:1,ready:0,locked:2}[status(a.id)]-{got:1,ready:0,locked:2}[status(b.id)])||(a.prio==='1'?0:a.prio==='2'?1:2)-(b.prio==='1'?0:b.prio==='2'?1:2)||a.label.localeCompare(b.label);
+function sticker(n,showStage){const s=status(n.id);
+ return`<button class="st ${s}" data-id="${esc(n.id)}" style="${cvar(n)}" aria-label="${esc(n.label)}, ${s==='got'?'collected':s==='ready'?'ready to learn':'locked'}"><span class="b">${s==='got'?ICK:s==='ready'?IRD:ILK}</span><span>${esc(n.label)}${!showStage&&n.prio==='1'?'<small class="core">Core skill</small>':''}</span>${showStage?`<span class="stg">${esc(ST[n.s].name)}</span>`:''}</button>`;}
+function renderAlbum(){
+ const st=ST[S.stage],q=$('#q').value.trim().toLowerCase();
+ $('#sname').textContent=q?'Search results':`${st.name}, ${st.ages}`;
+ $('#stheme').textContent=q?`Matching "${q}" in every stage`:st.theme;
+ $('#sblurb').textContent=q?'':st.blurb;
+ $('#world').innerHTML=q?'':st.w.map(w=>`<div class="wn"><b>${esc(w[0])}</b>${esc(w[1])} <small>${esc(w[2])}</small></div>`).join('');
+ $('#world').style.display=q?'none':'';
+ $('#prev').disabled=!!q||S.stage===0;$('#nextS').disabled=!!q||S.stage===ST.length-1;
+ const vis=CORN.filter(c=>!S.off[c.k]);
+ $('#cols').innerHTML=vis.map(c=>{
+  const list=N.filter(n=>n.corner===c.k&&(q?(n.label+' '+n.desc+' '+n.group).toLowerCase().includes(q):n.s===S.stage)).sort(order);
+  return`<div class="col"><h3><i style="background:var(${c.v})"></i>${c.name}</h3><div class="sub">${c.sub}</div>${list.length?list.map(n=>sticker(n,!!q)).join(''):`<div class="empty">${q?'No matches here.':'Nothing new in this corner at this stage: keep building on the last one.'}</div>`}</div>`;}).join('');
+}
+$('#cchips').innerHTML=CORN.map(c=>`<button class="chip" data-k="${c.k}" aria-pressed="true"><i style="background:var(${c.v})"></i>${c.name}</button>`).join('');
+$('#cchips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;S.off[b.dataset.k]=!S.off[b.dataset.k];if(CORN.every(c=>S.off[c.k]))S.off={};save();render();};
+$('#q').addEventListener('input',renderAlbum);
+$('#cols').onclick=e=>{const b=e.target.closest('.st');if(b)openSheet(b.dataset.id);};
+
+/* ---------- player card ---------- */
+$('#age').innerHTML=BANDS.map(b=>`<option value="${b}">${AGEL[b]}</option>`).join('');
+$('#age').onchange=e=>{S.age=e.target.value;S.stage=B2S[S.age];save();render();};
+const LV=[[0,'Rookie'],[10,'Explorer'],[30,'Ball master'],[60,'Playmaker'],[100,'Captain'],[150,'Legend']];
+const radarBox=$('#radar');
+function drawRadar(){const W=radarBox.clientWidth,H=radarBox.clientHeight;if(!W)return;
+ const cx=W/2,cy=H/2+4,R=Math.min(W*.22,H*.32),lim=B2S[S.age];
+ const pt=(i,f)=>{const a=-Math.PI/2+i*2*Math.PI/5;return[cx+Math.cos(a)*R*f,cy+Math.sin(a)*R*f];};
+ const val=CORN.map(c=>{const sc=N.filter(n=>n.corner===c.k&&n.s<=lim);return sc.length?sc.filter(n=>S.got[n.id]).length/sc.length:0;});
+ let o='';[.25,.5,.75,1].forEach(f=>o+=`<polygon points="${CORN.map((_,i)=>pt(i,f).join(',')).join(' ')}" fill="none" stroke="var(--line)"/>`);
+ CORN.forEach((c,i)=>{const[x,y]=pt(i,1);o+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--line)"/>`;});
+ o+=`<polygon points="${val.map((v,i)=>pt(i,Math.max(.04,v)).join(',')).join(' ')}" fill="color-mix(in srgb,var(--soc) 28%,transparent)" stroke="var(--soc)" stroke-width="2.5" stroke-linejoin="round"/>`;
+ CORN.forEach((c,i)=>{const[x,y]=pt(i,Math.max(.04,val[i]));o+=`<circle cx="${x}" cy="${y}" r="5" fill="var(${c.v})" stroke="var(--card)" stroke-width="2"/>`;
+  const[lx,ly]=pt(i,1.2),an=Math.abs(lx-cx)<8?'middle':lx>cx?'start':'end',dy=i===0?-14:ly>cy?10:-2;
+  o+=`<text x="${lx}" y="${ly+dy}" text-anchor="${an}" font-size="15" font-weight="700" fill="var(--ink)">${c.name}<tspan x="${lx}" dy="16" font-weight="600" fill="var(--mute)">${Math.round(val[i]*100)}%</tspan></text>`;});
+ radarBox.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Share of skills collected in each corner, up to this age">${o}</svg>`;}
+const rro=new ResizeObserver(drawRadar);rro.observe(radarBox);
+function renderCard(){
+ const c=Object.keys(S.got).length;$('#count').textContent=c;$('#countof').textContent=`of ${N.length} stickers`;
+ const lv=LV.filter(l=>c>=l[0]).pop(),nx=LV.find(l=>l[0]>c);
+ $('#lvl').textContent=lv[1]+(nx?`, ${nx[0]-c} more to ${nx[1]}`:'');
+ $('#age').value=S.age;
+ const lim=B2S[S.age];
+ const rd=N.filter(n=>status(n.id)==='ready'&&n.s<=lim).sort((a,b)=>a.s-b.s||(a.prio||'9').localeCompare(b.prio||'9')||b.post.length-a.post.length);
+ const pick=[];CORN.forEach(c=>{const f=rd.find(n=>n.corner===c.k&&!pick.includes(n));if(f)pick.push(f);});
+ rd.forEach(n=>{if(pick.length<5&&!pick.includes(n))pick.push(n);});
+ $('#nextup').innerHTML=`<h4>Ready to learn next</h4>`+(pick.length?pick.slice(0,5).map(n=>`<button data-id="${esc(n.id)}" style="${cvar(n)};box-shadow:inset 4px 0 0 var(--c)">${esc(n.label)}</button>`).join(''):'<div class="src">Everything for this age is collected. Try a later stage.</div>');
+ drawRadar();}
+$('#nextup').onclick=e=>{const b=e.target.closest('button');if(b)openSheet(b.dataset.id);};
+function renderSample(){$('#samplebar').innerHTML=S.sample?`<div class="sample"><span>This is an example album for a 9-year-old.</span><button id="mine">Start my own album</button></div>`:'';
+ const m=$('#mine');if(m)m.onclick=()=>{S={got:{},stage:B2S[S.age],age:S.age,sample:false,off:{}};save();render();toast('Fresh album. Collect the skills your player can already do.');};}
+
+/* ---------- detail sheet ---------- */
+const sheet=$('#sheet');let cur=null;
+function openSheet(id){cur=id;const n=by[id],c=CK[n.corner],s=status(id);
+ const progs=PROG.filter(p=>p[0].test(n.src)).map(p=>p[1]);if(/judgement/.test(n.src))progs.push('Coaching judgement');
+ const pl=ids=>ids.length?`<div class="pills">${ids.map(x=>`<button class="pill ${S.got[x]?'got':''}" data-id="${esc(x)}">${S.got[x]?'✓ ':''}${esc(by[x].label)}</button>`).join('')}</div>`:'<div class="src">Nothing: a starting point.</div>';
+ sheet.setAttribute('style',cvar(n));
+ sheet.innerHTML=`<div class="hd"><button class="x" aria-label="Close">×</button><small>${esc(c.name)}, ${esc(n.group)}. ${esc(ST[n.s].name)} stage, ${esc(AGEL[n.age])}</small><h2 id="dh">${esc(n.label)}</h2></div>
+ <div class="bd"><p style="margin:0">${esc(n.desc)}</p>
+ <div class="chal"><b>Challenge</b>${esc(n.check)}</div>
+ <h4>In a game</h4><p style="margin:0">${esc(n.ex)}</p>
+ <h4>Builds on</h4>${pl(n.pre)}
+ <h4>Unlocks</h4>${n.post.length?pl(n.post):'<div class="src">A finishing skill: it doesn\'t unlock anything new.</div>'}
+ <h4>Where it comes from</h4><div class="src">${esc(progs.join(', ')||'Coaching judgement')}. <span style="opacity:.8">(${esc(n.src)})</span></div>
+ <button class="collect ${s==='got'?'undo':''}" id="col">${s==='got'?'Remove from my album':s==='ready'?'I can do this: collect it':'I can do this already: collect it and what it builds on'}</button></div>`;
+ sheet.classList.add('open');sheet.querySelector('.x').focus();}
+sheet.onclick=e=>{if(e.target.closest('.x')){closeSheet();return;}
+ const p=e.target.closest('.pill');if(p){openSheet(p.dataset.id);return;}
+ if(e.target.id==='col')toggle(cur);};
+function closeSheet(){sheet.classList.remove('open');cur=null;}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+let last=null;
+function anc(id,acc=new Set()){by[id].pre.forEach(p=>{if(!acc.has(p)){acc.add(p);anc(p,acc);}});return acc;}
+function desc(id,acc=new Set()){by[id].post.forEach(p=>{if(!acc.has(p)){acc.add(p);desc(p,acc);}});return acc;}
+function toggle(id){
+ const before=JSON.stringify(S.got);last=before;
+ if(S.got[id]){const d=[...desc(id)].filter(x=>S.got[x]);delete S.got[id];d.forEach(x=>delete S.got[x]);
+  save();render();openSheet(id);toast(`Removed ${by[id].label}`+(d.length?` and ${d.length} skill${d.length>1?'s':''} that build on it`:''),true);return;}
+ const wasReady=new Set(N.filter(n=>status(n.id)==='ready').map(n=>n.id));
+ const a=[...anc(id)].filter(x=>!S.got[x]);S.got[id]=1;a.forEach(x=>S.got[x]=1);S.sample=false;
+ const un=N.filter(n=>status(n.id)==='ready'&&!wasReady.has(n.id));
+ save();render();closeSheet();
+ const el=document.querySelector(`.st[data-id="${CSS.escape(id)}"]`);
+ if(el){el.classList.add('pop');burst(el,by[id]);}
+ un.forEach(n=>{const e2=document.querySelector(`.st[data-id="${CSS.escape(n.id)}"]`);if(e2)e2.classList.add('new');});
+ toast(`Collected ${by[id].label}`+(a.length?` and ${a.length} it builds on`:'')+(un.length?`. Unlocked: ${un.slice(0,3).map(n=>n.label).join(', ')}${un.length>3?` and ${un.length-3} more`:''}`:''),true);}
+function burst(el,n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const r=el.getBoundingClientRect(),cs=getComputedStyle(document.documentElement),cols=CORN.map(c=>cs.getPropertyValue(c.v).trim());
+ for(let i=0;i<18;i++){const b=document.createElement('i');b.className='bit';b.style.left=(r.left+22)+'px';b.style.top=(r.top+r.height/2)+'px';
+  b.style.background=cols[i%5];const a=Math.random()*Math.PI*2,d=40+Math.random()*70;
+  b.style.setProperty('--dx',Math.cos(a)*d+'px');b.style.setProperty('--dy',Math.sin(a)*d-30+'px');b.style.setProperty('--r',(Math.random()*540-270)+'deg');
+  document.body.appendChild(b);setTimeout(()=>b.remove(),950);}}
+let tt=null;
+function toast(msg,undo){const t=$('#toast');t.innerHTML=`<span>${esc(msg)}</span>`+(undo?'<button id="undo">Undo</button>':'');t.classList.add('on');
+ const u=$('#undo');if(u)u.onclick=()=>{if(last){S.got=JSON.parse(last);last=null;save();render();}t.classList.remove('on');};
+ clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),5200);}
+
+function render(){drawPitch();renderSample();renderAlbum();renderCard();
+ document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',S.off[b.dataset.k]?'false':'true'));}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??null);
+}
+</script>
+</body>
+</html>

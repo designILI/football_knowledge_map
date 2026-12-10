@@ -21,7 +21,7 @@ for e in edges:
 data = {"nodes": [{
     "id": n["Id"], "label": n["Label"], "group": n["Category"], "type": n["Type"],
     "prio": n["Tier"], "stage": n["Paper"], "desc": n["Description"],
-    "ex": n["Example"], "check": n["ExamQ"], "age": n["Age"], "src": n["Source"], "pre": pre[n["Id"]], "enc": enc[n["Id"]],
+    "ex": n["Example"], "check": n["ExamQ"], "age": n["Age"], "src": n["Source"], "corner": n.get("Corner", ""), "pre": pre[n["Id"]], "enc": enc[n["Id"]],
 } for n in nodes]}
 
 tpl = open(os.path.join(d, "trainer_template.html")).read()
@@ -30,3 +30,8 @@ out = tpl.replace("__DATA__", blob)
 open(os.path.join(d, "football-skills-trainer.html"), "w").write(out)
 print("trainer built:", len(nodes), "skills,", sum(len(v) for v in pre.values()), "prereqs,",
       sum(len(v) for v in enc.values()), "encompassings")
+
+jt = os.path.join(d, "journey_template.html")
+if os.path.exists(jt):
+    open(os.path.join(d, "football-journey.html"), "w").write(open(jt).read().replace("__DATA__", blob))
+    print("journey built: football-journey.html")

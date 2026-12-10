@@ -18,7 +18,9 @@ element["category"="Awareness"] { color: #0ea5e9; }
 element["category"="Tactics – individual"] { color: #84cc16; }
 element["category"="Team tactics"] { color: #92400e; }
 element["category"="Set pieces"] { color: #475569; }
-element["category"="Mental"] { color: #9d174d; }
+element["category"="Social"] { color: #9d174d; }
+element["category"="Mental"] { color: #c2410c; }
+element["category"="Healthy habits"] { color: #0d9488; }
 
 element["tier"="1"] { border-color: #f5a623; border-width: 4; }
 

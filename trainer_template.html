@@ -141,7 +141,7 @@ textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:1
    <span class="chip"><label>Age <select id="band"><option value="U6">U-6</option><option value="U8">U-8</option><option value="U10">U-10</option><option value="U12">U-12</option><option value="U14">U-14</option><option value="U16">U-16</option><option value="U18">U-18 / adult</option></select></label></span>
    <span class="chip"><label>Role <select id="role"><option value="outfield">Outfield</option><option value="gk">Goalkeeper</option></select></label></span>
   </div></div>
- <nav id="nav"><a href="#session">Today's session</a><a href="#map">Skill map</a><a href="#placement">Placement</a><a href="#progress">Progress</a><a href="#how">How it works</a></nav>
+ <nav id="nav"><a href="#session">Today's session</a><a href="#map">Skill map</a><a href="#placement">Placement</a><a href="#progress">Progress</a><a href="#how">How it works</a><a href="football-journey.html">Football journey</a></nav>
 </header>
 <main>
  <section class="view" id="v-session"><div class="wrap" id="session"></div></section>
@@ -165,7 +165,7 @@ const N=DATA.nodes,by={};
 N.forEach(n=>{by[n.id]=n;n.post=[];n.encBy={};});
 N.forEach(n=>{n.pre.forEach(p=>by[p].post.push(n.id));for(const c in n.enc)by[c].encBy[n.id]=n.enc[c];});
 const GROUPS=[...new Set(N.map(n=>n.group))];
-const PAL=["#2f6fd6","#1f9d55","#8b5cf6","#e07a2d","#d6336c","#0f9b8e","#b58f00","#5b6bd6","#118fa0","#d64545","#2a8bd1","#5f9a22","#8a5a2b","#5d6b78","#a8326e"];
+const PAL=["#2f6fd6","#1f9d55","#8b5cf6","#e07a2d","#d6336c","#0f9b8e","#b58f00","#5b6bd6","#118fa0","#d64545","#2a8bd1","#5f9a22","#8a5a2b","#5d6b78","#a8326e","#c2410c","#0d9488"];
 const GC={};GROUPS.forEach((g,i)=>GC[g]=PAL[i%PAL.length]);
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -186,7 +186,7 @@ const BAND={
  U14:{name:'U-14',theme:'Us',game:'5v5 coaching game (11v11 on match day)',field:'100×65 yd for 11v11',ball:5,mins:90,order:['Technique','Psychology','Tactics','Fitness'],cite:'p79–84'},
  U16:{name:'U-16',theme:'Us',game:'7v7 coaching game (11v11 on match day)',field:'110×70 yd for 11v11',ball:5,mins:90,order:['Tactics','Psychology','Fitness','Technique'],cite:'p85–91'},
  U18:{name:'U-18+',theme:'Us',game:'8v8 to 11v11',field:'120×75 yd for 11v11',ball:5,mins:90,order:['Tactics','Fitness','Psychology','Technique'],cite:'p92–98'}};
-const COMP=g=>g==='Movement'?'Fitness':g==='Mental'?'Psychology':['Awareness','Tactics – individual','Team tactics','Set pieces','Laws'].includes(g)?'Tactics':'Technique';
+const COMP=g=>(g==='Movement'||g==='Healthy habits')?'Fitness':(g==='Mental'||g==='Social')?'Psychology':['Awareness','Tactics – individual','Team tactics','Set pieces','Laws'].includes(g)?'Tactics':'Technique';
 
 /* ---------- state ---------- */
 const KEY='football-skills-trainer-v1';

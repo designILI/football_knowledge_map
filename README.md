@@ -1,17 +1,29 @@
 # Football Skills Knowledge Map & Adaptive Trainer
 
-A prerequisite map of football (soccer) skills, and an adaptive training planner built on top of it. The map shows **what to learn first and what each skill unlocks**. The trainer works out **what a particular player should practise today**.
+A holistic map of what young football players learn, and when, from first kicks to senior football. It brings together the youth programmes of **the Netherlands, Belgium, England, Spain, Japan and the USA**.
 
-- **177 skills** in 15 areas, with **322 prerequisite links** and no cycles.
-- **130 weighted "encompassing" links**: practising an advanced skill also partly reviews the simpler skills inside it.
-- **Every skill has an age band** (U-6 to U-18+). 140 skills cite a page of the US Youth Soccer *Player Development Model* (2014); the other 37 are marked "judgement".
-- Each skill has a description, a match example and a **coach check**: a simple, observable pass test.
+- **208 skills** in five corners, based on The FA's 4 Corner Model with technical and tactical shown apart:
+  - **Technique**
+  - **Game sense**
+  - **Body** (movement and healthy habits)
+  - **Mind**
+  - **Team** (social)
+- **Six stages**:
+  - **Play** (4–6, "me and the ball")
+  - **Explore** (7–8, "me, the ball and an opponent")
+  - **Master** (9–10, the golden age begins)
+  - **Connect** (11–12, "me, team-mates and opponents")
+  - **Team** (13–16)
+  - **Perform** (17+)
+- **375 prerequisite links** with no cycles, and **145 weighted "encompassing" links**: practising an advanced skill partly reviews the simpler skills inside it.
+- **Every skill has an age band and a source.** A build check ensures no skill is introduced before the skills it builds on.
 
 ## Open it
 
 | File | What it is |
 |---|---|
-| `football-skills-trainer.html` | **Start here.** The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
+| `football-journey.html` | **Start here.** The illustrated explorer. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
+| `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
 | `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
 | `study-order.md` | Every skill in one valid learning order. |
 | `graph-*.mmd`, `graph*.dot`, `graph-grouped.graphml`, `kumu.json`, `*-obsidian-vault.zip` | The map for Mermaid, Graphviz, yEd, Kumu and Obsidian. |
@@ -41,21 +53,33 @@ A prerequisite map of football (soccer) skills, and an adaptive training planner
 
 ## Sources
 
-- **US Youth Soccer, *Player Development Model* (2014)**: age bands, game formats, priorities by band, and when each skill is introduced. Each skill is cited by page in `skills.py`.
-- **U.S. Soccer, *Game Models*** (ussoccer.com): two moments of the game up to U-10, four from U-11.
-- **KNVB Dutch youth development**, via a hobbit.football summary (a secondary source): 4v4, progressive resistance, game-form training and two-footedness.
-- **Math Academy, *How Our AI Works***: knowledge graph, encompassings, fractional implicit repetition, diagnostic placement, the frontier, repetition compression, interference and remediation.
-- JFA *Players First*: the web page holds only the child-centred principle; its curriculum is in handbooks. Barça Innovation Hub's page blocked automated access and was not used.
+| Country | Source | What it gave the map |
+|---|---|---|
+| England | The FA: 4 Corner Model; England DNA Foundation Phase (5–11) and Youth Development Phase (12–16) | The five corners, and the phase boundaries for stages |
+| Netherlands | KNVB, new youth game formats (2016 decision) | 2v2 for first steps; 4v4 at U7; 6v6 at U8–U10; 8v8 at U11–U12; two-footedness (via hobbit.football) |
+| Belgium | RBFA, via FIFA Training Centre ("green bananas"; Michel Sablon) | Player-first approach; creativity; mistakes as part of learning; 1v1 and 2v2 for young children; playing up or down an age group. Belgian ages from slides are marked secondary |
+| Spain | FC Barcelona, "The foundations of Barça football"; The FA on how Spain play | Rondos; positional play; every player knows every position |
+| Japan | JFA U-6 and U-8/U-10 handbooks (Japanese) | Movement play; ball feeling; "me and the ball" progression; golden age 9–12; eating habits; speaking up when hurt |
+| USA | US Youth Soccer Player Development Model (2014); U.S. Soccer game models; Edison United skills by age | When most skills are introduced (page cited); two moments of the game up to U-10 and four from U-11; ball-mastery moves (bells, push-pull, swipes, L-turns, chops, roulettes) and 15 minutes of home practice a day |
+
+Math Academy's *How Our AI Works* is the model for the trainer's scheduling: the knowledge graph, encompassings, fractional implicit repetition, diagnostic placement, the frontier, compression, interference and remediation.
+
+Some sources could not be used directly:
+- RFEF and RBFA official curricula are not openly online, so Spanish age categories and some Belgian ages come from secondary articles and slides, and are marked that way.
+- Barça Innovation Hub blocked automated access.
 
 ## Edit and rebuild
 
 All content lives in **`skills.py`**:
 - `SKILLS`: one line per skill;
 - `ENCOMPASS`: weighted component links;
-- `AGES`: band and source for each skill.
+- `AGES`: band and source for each skill;
+- `CORNER`: which corner each area belongs to.
+
+The explorer's stage descriptions and country notes are in `journey_template.html`.
 
 ```bash
-python3 skills.py && python3 build_all.py . football-skills-map && python3 build_trainer.py
+python3 skills.py && python3 build_all.py . football-skills-map && python3 build_trainer.py   # also builds football-journey.html
 ```
 
 `skills.py` refuses unknown IDs, cycles, and encompassing links that aren't real prerequisites. It also prints an **AGE CHECK** line for any skill introduced younger than one of its prerequisites; there are currently none.
