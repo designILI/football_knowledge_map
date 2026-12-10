@@ -32,6 +32,27 @@ A holistic map of what young football players learn, and when, from first kicks 
 | `graph-*.mmd`, `graph*.dot`, `graph-grouped.graphml`, `kumu.json`, `*-obsidian-vault.zip` | The map for Mermaid, Graphviz, yEd, Kumu and Obsidian. |
 | `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data. `nodes.csv` has `Age` and `Source` columns; `edges.csv` has `prerequisite` and weighted `encompasses` rows. |
 
+## The Kickwise game (Play tab)
+
+A top-down football game where one engine runs every mode. Your **defence** (keeper, blockers, pressers, walls) is your base: other players attack it while you're offline. Your **squad** (Striker, Winger who can curve, Playmaker who can chip) unlocks from real skill stickers, so practice in the real world powers the game.
+
+| Mode | How it works |
+|---|---|
+| Campaign | 8 solo levels that teach shooting, passing, curve and chips. The best run is stored with its inputs and replayed to check it. |
+| Rival league | Asynchronous PvP: attack bot defences or a friend's **defence code**, and win or lose trophies. Send back a **result code**, which the defender's app replays to check before it counts. |
+| Duel | Two players on one phone, same defence and same random seed, three rounds. Most stars wins. |
+| Team war | Prep phase: collect member defences into a **team pack** and swap packs with the rival captain. Battle phase: attack rival bases, up to 2 attacks each, and pool the stars. Result codes from both teams are checked by replay. |
+| Co-op raid | A weekly capital with three districts. Everyone's goals are pooled, with 3 attacks per player per week; teammates' raid codes are checked by replay. |
+| Events | Fortnightly rule modifiers, such as Curve Cup, Mini Goals, Windy Day, Feet on the floor and Strikers only, applied to the league and an event challenge. |
+
+**How it's built** (hub and spoke):
+- `game/engine.js` is the core simulation. It's deterministic (fixed time step, seeded random numbers, integer inputs), so any attack can be replayed from its inputs. It knows nothing about modes.
+- `game/rulesets.js` holds every mode, event and campaign level as a data layer merged onto `BASE` with `KWEngine.resolve(BASE, mode, event, level)`. To add a mode or event, add an entry here; the engine doesn't change.
+- `game/play.js` is the Play tab: the hub, the canvas game, the defence builder and one screen per mode.
+- `node game/test.js` checks that runs are deterministic, that replays reject inflated scores, that every event changes the rules, that defences are validated, and that every campaign level can be beaten.
+
+Multiplayer uses share codes, with no accounts or server. Live duels are pass-and-play for now. Because the engine only needs the inputs, a server can sync duels, leagues and wars later without changing it.
+
 ## Youth soccer program
 
 [`youth-program/`](youth-program/) is a plug-and-play club curriculum for ages 5 to 14. It covers the age-group pathway, game-day rules, the session blueprint, 8-week training blocks for each stage, a futsal module and a coach onboarding checklist. It draws on U.S. Soccer, England, Scotland, Norway, Australia, FIFA, Belgium, the Netherlands, Spain, France, Brazil, Argentina and Japan, and every skill it names links back to this map and its drill book.
