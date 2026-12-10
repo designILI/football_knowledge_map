@@ -21,7 +21,7 @@ for e in edges:
 data = {"nodes": [{
     "id": n["Id"], "label": n["Label"], "group": n["Category"], "type": n["Type"],
     "prio": n["Tier"], "stage": n["Paper"], "desc": n["Description"],
-    "ex": n["Example"], "check": n["ExamQ"], "pre": pre[n["Id"]], "enc": enc[n["Id"]],
+    "ex": n["Example"], "check": n["ExamQ"], "age": n["Age"], "src": n["Source"], "pre": pre[n["Id"]], "enc": enc[n["Id"]],
 } for n in nodes]}
 
 tpl = open(os.path.join(d, "trainer_template.html")).read()

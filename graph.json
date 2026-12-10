@@ -149,7 +149,7 @@
       "label": "Toe taps & sole rolls",
       "category": "Ball mastery",
       "type": "subskill",
-      "paper": "Development",
+      "paper": "Foundation",
       "tier": "2",
       "description": "Light alternating sole contacts to keep the ball under control.",
       "example": "Rolling the ball across the body with the sole.",
@@ -182,7 +182,7 @@
       "label": "Juggling \u2013 feet",
       "category": "Ball mastery",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Foundation",
       "tier": "",
       "description": "Keeping the ball up with the laces, building touch and timing.",
       "example": "10 kick-ups alternating feet.",
@@ -204,7 +204,7 @@
       "label": "Two-footedness",
       "category": "Ball mastery",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Foundation",
       "tier": "1",
       "description": "Being comfortable using the weaker foot for basic actions.",
       "example": "Dribbling a slalom with the left foot only.",
@@ -237,7 +237,7 @@
       "label": "Cruyff turn",
       "category": "Ball mastery",
       "type": "subskill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "",
       "description": "Faking a pass/cross, then dragging the ball behind the standing leg.",
       "example": "Wide player fakes a cross and cuts back inside.",
@@ -248,7 +248,7 @@
       "label": "Step-over turn",
       "category": "Ball mastery",
       "type": "subskill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "",
       "description": "Stepping over the ball and turning with the other foot's outside.",
       "example": "Escaping a defender who is tight behind.",
@@ -270,7 +270,7 @@
       "label": "Running with the ball",
       "category": "Dribbling",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Fewer, longer touches to cover space at speed.",
       "example": "Carrying 30 m into open space on a counter.",
@@ -281,7 +281,7 @@
       "label": "Dribbling with head up",
       "category": "Dribbling",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Controlling by feel so the eyes can read the field.",
       "example": "Calling out coach's raised fingers while dribbling.",
@@ -303,7 +303,7 @@
       "label": "Change of direction with ball",
       "category": "Dribbling",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Cutting sharply with the ball to unbalance a defender.",
       "example": "Cutting inside onto the stronger foot.",
@@ -380,7 +380,7 @@
       "label": "Shielding the ball",
       "category": "Dribbling",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Using the body as a barrier between opponent and ball.",
       "example": "Holding the ball near the corner flag to waste time.",
@@ -413,7 +413,7 @@
       "label": "Receiving with inside of foot",
       "category": "Receiving",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Foundation",
       "tier": "1",
       "description": "Stopping a rolling ball with the inside of the foot.",
       "example": "Controlling a teammate's ground pass.",
@@ -446,7 +446,7 @@
       "label": "Directional first touch",
       "category": "Receiving",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "First touch that moves the ball where the next action needs it.",
       "example": "Touching away from a defender into space.",
@@ -479,7 +479,7 @@
       "label": "Chest control",
       "category": "Receiving",
       "type": "subskill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "2",
       "description": "Leaning back and cushioning a high ball with the chest.",
       "example": "Striker chests down a long ball.",
@@ -534,7 +534,7 @@
       "label": "Short pass \u2013 inside of foot",
       "category": "Passing",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Foundation",
       "tier": "1",
       "description": "Side-foot pass with locked ankle and standing foot beside the ball.",
       "example": "10 m pass to a teammate's feet.",
@@ -578,7 +578,7 @@
       "label": "One-touch passing",
       "category": "Passing",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Redirecting a moving ball first time.",
       "example": "Quick combinations in a rondo.",
@@ -622,7 +622,7 @@
       "label": "Chip pass",
       "category": "Passing",
       "type": "subskill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "",
       "description": "Stabbing under the ball for steep lift and backspin over short distances.",
       "example": "Chipping over a defender to a runner.",
@@ -644,7 +644,7 @@
       "label": "Through ball",
       "category": "Passing",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Pass into space behind defenders for a runner.",
       "example": "Slipping a striker in behind the back line.",
@@ -655,7 +655,7 @@
       "label": "Switching play",
       "category": "Passing",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "2",
       "description": "Long pass to move the ball quickly to the far side.",
       "example": "Diagonal to an isolated winger.",
@@ -732,7 +732,7 @@
       "label": "Instep drive (laces)",
       "category": "Shooting",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Powerful shot with laces, body over the ball to keep it low.",
       "example": "Driven shot from the edge of the box.",
@@ -798,7 +798,7 @@
       "label": "Weak-foot finishing",
       "category": "Shooting",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Finishing with the weaker foot.",
       "example": "Left-foot finish when the chance falls left.",
@@ -1103,7 +1103,7 @@
     },
     {
       "id": "gk_wcatch",
-      "label": "W / contour catch",
+      "label": "Catching (diamond & W grip)",
       "category": "Goalkeeping",
       "type": "skill",
       "paper": "Foundation",
@@ -1348,7 +1348,7 @@
       "label": "Decision-making: pass, dribble or shoot",
       "category": "Awareness",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Choosing the best option at the right time.",
       "example": "Passing instead of shooting from a tight angle.",
@@ -1367,10 +1367,10 @@
     },
     {
       "id": "ta_create_space",
-      "label": "Creating space (check away, check back)",
+      "label": "Checking runs (check away, check back)",
       "category": "Tactics \u2013 individual",
       "type": "skill",
-      "paper": "Foundation",
+      "paper": "Development",
       "tier": "1",
       "description": "Moving away from the ball to pull a marker, then returning to receive.",
       "example": "Striker drifts off then darts short.",
@@ -1381,7 +1381,7 @@
       "label": "Off-the-ball runs",
       "category": "Tactics \u2013 individual",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Foundation",
       "tier": "1",
       "description": "Well-timed runs into space to receive or drag defenders.",
       "example": "Diagonal run behind the full-back.",
@@ -1414,7 +1414,7 @@
       "label": "Overlap & underlap",
       "category": "Tactics \u2013 individual",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "2",
       "description": "Running around (overlap) or inside (underlap) the ball carrier.",
       "example": "Full-back overlaps the winger.",
@@ -1469,7 +1469,7 @@
       "label": "Formations",
       "category": "Team tactics",
       "type": "concept",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "2",
       "description": "How players are arranged (4-3-3, 4-4-2, 3-5-2\u2026) and why.",
       "example": "Recognising a 4-4-2 out of possession.",
@@ -1491,7 +1491,7 @@
       "label": "Principles of attack",
       "category": "Team tactics",
       "type": "principle",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "1",
       "description": "Penetration, support, width, mobility, improvisation.",
       "example": "Choosing penetration first, then support.",
@@ -1513,7 +1513,7 @@
       "label": "Cover & balance",
       "category": "Team tactics",
       "type": "skill",
-      "paper": "Development",
+      "paper": "Advanced",
       "tier": "1",
       "description": "Second defender covers the first; third balances the far side.",
       "example": "CB covers behind the full-back who presses.",
@@ -1700,7 +1700,7 @@
       "label": "Free-kick routines",
       "category": "Set pieces",
       "type": "skill",
-      "paper": "Advanced",
+      "paper": "Development",
       "tier": "",
       "description": "Rehearsed indirect and direct free-kick patterns.",
       "example": "Dummy run then square pass for a shot.",
@@ -1782,6 +1782,171 @@
       "description": "Organising teammates and setting standards.",
       "example": "Captain reorganising the shape after a sub.",
       "examq": "Teammates follow their calls."
+    },
+    {
+      "id": "mv_warmup",
+      "label": "Warm-up & cool-down routine",
+      "category": "Movement",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Preparing the body with movement and ball work, then cooling down; FIFA 11+ for older players.",
+      "example": "Dynamic warm-up with a ball before training.",
+      "examq": "Leads a 10-minute warm-up without prompts."
+    },
+    {
+      "id": "mv_recovery",
+      "label": "Recovery, sleep & nutrition",
+      "category": "Movement",
+      "type": "concept",
+      "paper": "Foundation",
+      "tier": "",
+      "description": "Rest, sleep, food and hydration that let training turn into improvement.",
+      "example": "Refuelling and rehydrating after a match.",
+      "examq": "Explains their own match-day eating and sleep plan."
+    },
+    {
+      "id": "ps_takeover",
+      "label": "Take-over",
+      "category": "Passing",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Dribbler and teammate cross paths; the teammate takes the ball, or the dribbler keeps it as a dummy.",
+      "example": "Winger and full-back swap on the touchline.",
+      "examq": "Completes 4/5 take-overs past a passive defender."
+    },
+    {
+      "id": "ps_double",
+      "label": "Double pass",
+      "category": "Passing",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Two wall passes in a row with the same partner to beat two defenders.",
+      "example": "1-2, then 1-2 again through midfield.",
+      "examq": "Completes 3/5 double passes vs passive defenders."
+    },
+    {
+      "id": "ps_heelflick",
+      "label": "Heel & flick passes",
+      "category": "Passing",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "",
+      "description": "Short passes with the heel or a flick of the outside of the foot, often to a runner behind.",
+      "example": "Back-heel to an overlapping midfielder.",
+      "examq": "6/10 heel/flick passes reach a target at 5 m."
+    },
+    {
+      "id": "ps_dummy",
+      "label": "Dummy (letting the ball run)",
+      "category": "Passing",
+      "type": "subskill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Shaping to receive, then letting the ball run through to a teammate.",
+      "example": "Stepping over a cross so it reaches the player behind.",
+      "examq": "Ball reaches the intended teammate 4/5 times."
+    },
+    {
+      "id": "sh_acrobatic",
+      "label": "Scissor & bicycle kicks",
+      "category": "Shooting",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Airborne volleys struck sideways or overhead.",
+      "example": "Scissor volley from a cross to the back post.",
+      "examq": "3/10 on target from tossed balls, on soft ground."
+    },
+    {
+      "id": "hd_diving",
+      "label": "Diving header",
+      "category": "Heading",
+      "type": "subskill",
+      "paper": "Development",
+      "tier": "",
+      "description": "Launching horizontally to head a low cross.",
+      "example": "Diving to meet a cross at the near post.",
+      "examq": "4/10 on target from soft service."
+    },
+    {
+      "id": "df_track",
+      "label": "Tracking runners",
+      "category": "Defending",
+      "type": "skill",
+      "paper": "Development",
+      "tier": "2",
+      "description": "Following an opponent's run so they can't receive free.",
+      "example": "Midfielder tracks a runner into the box.",
+      "examq": "Stays goal-side of a runner 4/5 times."
+    },
+    {
+      "id": "gk_recover",
+      "label": "Recovering to the set position",
+      "category": "Goalkeeping",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Getting up and set again quickly after going down.",
+      "example": "Saving, getting up and setting for the rebound.",
+      "examq": "Back up and set within 2 s, 8/10."
+    },
+    {
+      "id": "aw_numbers",
+      "label": "Reading numbers up and down",
+      "category": "Awareness",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "2",
+      "description": "Spotting where your team has more or fewer players than the opponents.",
+      "example": "Seeing a 3v2 on the far side.",
+      "examq": "Calls 'numbers up' correctly on 4/5 freeze-frames."
+    },
+    {
+      "id": "tm_systems",
+      "label": "Switching systems in a game",
+      "category": "Team tactics",
+      "type": "skill",
+      "paper": "Advanced",
+      "tier": "",
+      "description": "Playing at least two systems and changing between them during play.",
+      "example": "Switching 4-3-3 to 4-4-2 to see out a lead.",
+      "examq": "Team re-shapes within 30 s of the call."
+    },
+    {
+      "id": "mn_fairplay",
+      "label": "Fair play & sportsmanship",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "1",
+      "description": "Playing by the rules and respecting teammates, opponents and referees.",
+      "example": "Helping an opponent up after a challenge.",
+      "examq": "No dissent or diving across 3 matches."
+    },
+    {
+      "id": "mn_analysis",
+      "label": "Reviewing your own game",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "",
+      "description": "Reflecting on what worked, at half-time and after matches, later with video.",
+      "example": "Naming one thing to change at half-time.",
+      "examq": "Gives 2 specific, accurate observations after a match."
+    },
+    {
+      "id": "mn_selftalk",
+      "label": "Goal setting, imagery & self-talk",
+      "category": "Mental",
+      "type": "skill",
+      "paper": "Foundation",
+      "tier": "",
+      "description": "Mental routines to prepare, focus and bounce back.",
+      "example": "Visualising a penalty before stepping up.",
+      "examq": "Sets and reviews a weekly goal for 4 weeks."
     }
   ],
   "edges": [
@@ -1836,7 +2001,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "mv_coord",
+      "source": "mv_balance",
       "target": "bm_surfaces",
       "relation": "prerequisite"
     },
@@ -1966,11 +2131,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "bm_turn_inside",
-      "target": "dr_direction",
-      "relation": "prerequisite"
-    },
-    {
       "source": "dr_direction",
       "target": "dr_feint",
       "relation": "prerequisite"
@@ -2011,12 +2171,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "dr_feint",
+      "source": "dr_direction",
       "target": "dr_1v1",
       "relation": "prerequisite"
     },
     {
-      "source": "dr_pace",
+      "source": "mv_accel",
       "target": "dr_1v1",
       "relation": "prerequisite"
     },
@@ -2216,11 +2376,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_create_space",
-      "target": "ps_wall",
-      "relation": "prerequisite"
-    },
-    {
       "source": "ps_accuracy",
       "target": "ps_driven",
       "relation": "prerequisite"
@@ -2281,11 +2436,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ps_lofted",
-      "target": "ps_cross",
-      "relation": "prerequisite"
-    },
-    {
       "source": "dr_speed",
       "target": "ps_cross",
       "relation": "prerequisite"
@@ -2341,7 +2491,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ps_accuracy",
+      "source": "ps_inside",
       "target": "sh_placement",
       "relation": "prerequisite"
     },
@@ -2466,11 +2616,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "mn_composure",
-      "target": "sh_penalty",
-      "relation": "prerequisite"
-    },
-    {
       "source": "sh_curl",
       "target": "sh_freekick",
       "relation": "prerequisite"
@@ -2586,11 +2731,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "mv_strength",
-      "target": "df_block",
-      "relation": "prerequisite"
-    },
-    {
       "source": "lw_fouls",
       "target": "df_block",
       "relation": "prerequisite"
@@ -2656,7 +2796,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "df_show",
+      "source": "df_jockey",
       "target": "df_1v1",
       "relation": "prerequisite"
     },
@@ -2687,11 +2827,6 @@
     },
     {
       "source": "df_timing",
-      "target": "df_blockshot",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "mn_courage",
       "target": "df_blockshot",
       "relation": "prerequisite"
     },
@@ -2756,7 +2891,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "gk_collapse",
+      "source": "gk_wcatch",
+      "target": "gk_dive",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "gk_scoop",
       "target": "gk_dive",
       "relation": "prerequisite"
     },
@@ -2786,7 +2926,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "gk_highball",
+      "source": "gk_wcatch",
+      "target": "gk_punch",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_jump",
       "target": "gk_punch",
       "relation": "prerequisite"
     },
@@ -2811,11 +2956,6 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ps_lofted",
-      "target": "gk_kick",
-      "relation": "prerequisite"
-    },
-    {
       "source": "sh_instep",
       "target": "gk_kick",
       "relation": "prerequisite"
@@ -2836,7 +2976,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "gk_highball",
+      "source": "gk_angles",
       "target": "gk_command",
       "relation": "prerequisite"
     },
@@ -2906,22 +3046,12 @@
       "relation": "prerequisite"
     },
     {
-      "source": "aw_scan",
-      "target": "aw_decision",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "aw_space",
-      "target": "aw_decision",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "ps_accuracy",
-      "target": "aw_decision",
-      "relation": "prerequisite"
-    },
-    {
       "source": "dr_close",
+      "target": "aw_decision",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_inside",
       "target": "aw_decision",
       "relation": "prerequisite"
     },
@@ -2941,22 +3071,22 @@
       "relation": "prerequisite"
     },
     {
-      "source": "aw_space",
+      "source": "ta_offball",
       "target": "ta_create_space",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "mv_agility",
-      "target": "ta_create_space",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "ta_create_space",
-      "target": "ta_offball",
       "relation": "prerequisite"
     },
     {
       "source": "aw_read_cues",
+      "target": "ta_create_space",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "aw_space",
+      "target": "ta_offball",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_agility",
       "target": "ta_offball",
       "relation": "prerequisite"
     },
@@ -3011,12 +3141,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_overlap",
-      "target": "ta_combination",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "ta_thirdman",
+      "source": "ps_takeover",
       "target": "ta_combination",
       "relation": "prerequisite"
     },
@@ -3072,6 +3197,11 @@
     },
     {
       "source": "tm_defend",
+      "target": "tm_cover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "df_1v1",
       "target": "tm_cover",
       "relation": "prerequisite"
     },
@@ -3221,12 +3351,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_thirdman",
-      "target": "tm_overload",
-      "relation": "prerequisite"
-    },
-    {
-      "source": "tm_lines",
+      "source": "aw_numbers",
       "target": "tm_overload",
       "relation": "prerequisite"
     },
@@ -3301,7 +3426,7 @@
       "relation": "prerequisite"
     },
     {
-      "source": "ta_offball",
+      "source": "lw_rules",
       "target": "sp_freekick_routine",
       "relation": "prerequisite"
     },
@@ -3333,6 +3458,106 @@
     {
       "source": "tm_formation",
       "target": "mn_leader",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_run",
+      "target": "mv_warmup",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_endurance",
+      "target": "mv_recovery",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_close",
+      "target": "ps_takeover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ta_support",
+      "target": "ps_takeover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_wall",
+      "target": "ps_double",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "ps_outside",
+      "target": "ps_heelflick",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "rc_directional",
+      "target": "ps_dummy",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "dr_feint",
+      "target": "ps_dummy",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "sh_volley",
+      "target": "sh_acrobatic",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_jump",
+      "target": "sh_acrobatic",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "hd_power",
+      "target": "hd_diving",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "df_marking",
+      "target": "df_track",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mv_rsa",
+      "target": "df_track",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "gk_stance",
+      "target": "gk_recover",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "aw_space",
+      "target": "aw_numbers",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_formation",
+      "target": "tm_systems",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "tm_compact",
+      "target": "tm_systems",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_focus",
+      "target": "mn_analysis",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_composure",
+      "target": "mn_selftalk",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "mn_focus",
+      "target": "mn_selftalk",
       "relation": "prerequisite"
     },
     {
@@ -3368,11 +3593,6 @@
     {
       "source": "ps_wall",
       "target": "ps_onetouch",
-      "relation": "encompasses"
-    },
-    {
-      "source": "ps_wall",
-      "target": "ta_create_space",
       "relation": "encompasses"
     },
     {
@@ -3413,11 +3633,6 @@
     {
       "source": "ps_cross",
       "target": "ps_driven",
-      "relation": "encompasses"
-    },
-    {
-      "source": "ps_cross",
-      "target": "ps_lofted",
       "relation": "encompasses"
     },
     {
@@ -3566,23 +3781,13 @@
       "relation": "encompasses"
     },
     {
-      "source": "dr_direction",
-      "target": "bm_turn_inside",
-      "relation": "encompasses"
-    },
-    {
       "source": "dr_feint",
       "target": "dr_direction",
       "relation": "encompasses"
     },
     {
       "source": "dr_1v1",
-      "target": "dr_feint",
-      "relation": "encompasses"
-    },
-    {
-      "source": "dr_1v1",
-      "target": "dr_pace",
+      "target": "dr_direction",
       "relation": "encompasses"
     },
     {
@@ -3727,7 +3932,7 @@
     },
     {
       "source": "df_1v1",
-      "target": "df_show",
+      "target": "df_jockey",
       "relation": "encompasses"
     },
     {
@@ -3767,7 +3972,7 @@
     },
     {
       "source": "gk_dive",
-      "target": "gk_collapse",
+      "target": "gk_wcatch",
       "relation": "encompasses"
     },
     {
@@ -3807,12 +4012,7 @@
     },
     {
       "source": "gk_command",
-      "target": "gk_highball",
-      "relation": "encompasses"
-    },
-    {
-      "source": "ta_offball",
-      "target": "ta_create_space",
+      "target": "gk_angles",
       "relation": "encompasses"
     },
     {
@@ -3842,12 +4042,7 @@
     },
     {
       "source": "ta_combination",
-      "target": "ta_overlap",
-      "relation": "encompasses"
-    },
-    {
-      "source": "ta_combination",
-      "target": "ta_thirdman",
+      "target": "ps_takeover",
       "relation": "encompasses"
     },
     {
@@ -3926,11 +4121,6 @@
       "relation": "encompasses"
     },
     {
-      "source": "tm_overload",
-      "target": "ta_thirdman",
-      "relation": "encompasses"
-    },
-    {
       "source": "tm_compact",
       "target": "tm_cover",
       "relation": "encompasses"
@@ -3981,6 +4171,11 @@
       "relation": "encompasses"
     },
     {
+      "source": "ta_create_space",
+      "target": "ta_offball",
+      "relation": "encompasses"
+    },
+    {
       "source": "mv_rsa",
       "target": "mv_accel",
       "relation": "encompasses"
@@ -3988,6 +4183,31 @@
     {
       "source": "mv_rsa",
       "target": "mv_endurance",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_double",
+      "target": "ps_wall",
+      "relation": "encompasses"
+    },
+    {
+      "source": "ps_takeover",
+      "target": "dr_close",
+      "relation": "encompasses"
+    },
+    {
+      "source": "sh_acrobatic",
+      "target": "sh_volley",
+      "relation": "encompasses"
+    },
+    {
+      "source": "hd_diving",
+      "target": "hd_power",
+      "relation": "encompasses"
+    },
+    {
+      "source": "df_track",
+      "target": "df_marking",
       "relation": "encompasses"
     }
   ]

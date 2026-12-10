@@ -116,7 +116,7 @@
 <data key="label">Toe taps &amp; sole rolls</data>
 <data key="category">Ball mastery</data>
 <data key="type">subskill</data>
-<data key="paper">Development</data>
+<data key="paper">Foundation</data>
 <data key="tier">2</data>
 <data key="description">Light alternating sole contacts to keep the ball under control.</data>
 </node>
@@ -140,7 +140,7 @@
 <data key="label">Juggling – feet</data>
 <data key="category">Ball mastery</data>
 <data key="type">skill</data>
-<data key="paper">Development</data>
+<data key="paper">Foundation</data>
 <data key="tier"></data>
 <data key="description">Keeping the ball up with the laces, building touch and timing.</data>
 </node>
@@ -156,7 +156,7 @@
 <data key="label">Two-footedness</data>
 <data key="category">Ball mastery</data>
 <data key="type">skill</data>
-<data key="paper">Development</data>
+<data key="paper">Foundation</data>
 <data key="tier">1</data>
 <data key="description">Being comfortable using the weaker foot for basic actions.</data>
 </node>
@@ -180,7 +180,7 @@
 <data key="label">Cruyff turn</data>
 <data key="category">Ball mastery</data>
 <data key="type">subskill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier"></data>
 <data key="description">Faking a pass/cross, then dragging the ball behind the standing leg.</data>
 </node>
@@ -188,7 +188,7 @@
 <data key="label">Step-over turn</data>
 <data key="category">Ball mastery</data>
 <data key="type">subskill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier"></data>
 <data key="description">Stepping over the ball and turning with the other foot&#x27;s outside.</data>
 </node>
@@ -204,7 +204,7 @@
 <data key="label">Running with the ball</data>
 <data key="category">Dribbling</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Fewer, longer touches to cover space at speed.</data>
 </node>
@@ -212,7 +212,7 @@
 <data key="label">Dribbling with head up</data>
 <data key="category">Dribbling</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Controlling by feel so the eyes can read the field.</data>
 </node>
@@ -228,7 +228,7 @@
 <data key="label">Change of direction with ball</data>
 <data key="category">Dribbling</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Cutting sharply with the ball to unbalance a defender.</data>
 </node>
@@ -284,7 +284,7 @@
 <data key="label">Shielding the ball</data>
 <data key="category">Dribbling</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Using the body as a barrier between opponent and ball.</data>
 </node>
@@ -308,7 +308,7 @@
 <data key="label">Receiving with inside of foot</data>
 <data key="category">Receiving</data>
 <data key="type">skill</data>
-<data key="paper">Development</data>
+<data key="paper">Foundation</data>
 <data key="tier">1</data>
 <data key="description">Stopping a rolling ball with the inside of the foot.</data>
 </node>
@@ -332,7 +332,7 @@
 <data key="label">Directional first touch</data>
 <data key="category">Receiving</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">First touch that moves the ball where the next action needs it.</data>
 </node>
@@ -356,7 +356,7 @@
 <data key="label">Chest control</data>
 <data key="category">Receiving</data>
 <data key="type">subskill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">2</data>
 <data key="description">Leaning back and cushioning a high ball with the chest.</data>
 </node>
@@ -396,7 +396,7 @@
 <data key="label">Short pass – inside of foot</data>
 <data key="category">Passing</data>
 <data key="type">skill</data>
-<data key="paper">Development</data>
+<data key="paper">Foundation</data>
 <data key="tier">1</data>
 <data key="description">Side-foot pass with locked ankle and standing foot beside the ball.</data>
 </node>
@@ -428,7 +428,7 @@
 <data key="label">One-touch passing</data>
 <data key="category">Passing</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Redirecting a moving ball first time.</data>
 </node>
@@ -460,7 +460,7 @@
 <data key="label">Chip pass</data>
 <data key="category">Passing</data>
 <data key="type">subskill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier"></data>
 <data key="description">Stabbing under the ball for steep lift and backspin over short distances.</data>
 </node>
@@ -476,7 +476,7 @@
 <data key="label">Through ball</data>
 <data key="category">Passing</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Pass into space behind defenders for a runner.</data>
 </node>
@@ -484,7 +484,7 @@
 <data key="label">Switching play</data>
 <data key="category">Passing</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">2</data>
 <data key="description">Long pass to move the ball quickly to the far side.</data>
 </node>
@@ -540,7 +540,7 @@
 <data key="label">Instep drive (laces)</data>
 <data key="category">Shooting</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Powerful shot with laces, body over the ball to keep it low.</data>
 </node>
@@ -588,7 +588,7 @@
 <data key="label">Weak-foot finishing</data>
 <data key="category">Shooting</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Finishing with the weaker foot.</data>
 </node>
@@ -809,7 +809,7 @@
 <data key="description">Ready stance: feet shoulder-width, weight forward, hands ready.</data>
 </node>
 <node id="gk_wcatch">
-<data key="label">W / contour catch</data>
+<data key="label">Catching (diamond &amp; W grip)</data>
 <data key="category">Goalkeeping</data>
 <data key="type">skill</data>
 <data key="paper">Foundation</data>
@@ -988,7 +988,7 @@
 <data key="label">Decision-making: pass, dribble or shoot</data>
 <data key="category">Awareness</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Choosing the best option at the right time.</data>
 </node>
@@ -1001,10 +1001,10 @@
 <data key="description">Offering a passing angle off the ball carrier&#x27;s line of pressure.</data>
 </node>
 <node id="ta_create_space">
-<data key="label">Creating space (check away, check back)</data>
+<data key="label">Checking runs (check away, check back)</data>
 <data key="category">Tactics – individual</data>
 <data key="type">skill</data>
-<data key="paper">Foundation</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Moving away from the ball to pull a marker, then returning to receive.</data>
 </node>
@@ -1012,7 +1012,7 @@
 <data key="label">Off-the-ball runs</data>
 <data key="category">Tactics – individual</data>
 <data key="type">skill</data>
-<data key="paper">Development</data>
+<data key="paper">Foundation</data>
 <data key="tier">1</data>
 <data key="description">Well-timed runs into space to receive or drag defenders.</data>
 </node>
@@ -1036,7 +1036,7 @@
 <data key="label">Overlap &amp; underlap</data>
 <data key="category">Tactics – individual</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">2</data>
 <data key="description">Running around (overlap) or inside (underlap) the ball carrier.</data>
 </node>
@@ -1076,7 +1076,7 @@
 <data key="label">Formations</data>
 <data key="category">Team tactics</data>
 <data key="type">concept</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">2</data>
 <data key="description">How players are arranged (4-3-3, 4-4-2, 3-5-2…) and why.</data>
 </node>
@@ -1092,7 +1092,7 @@
 <data key="label">Principles of attack</data>
 <data key="category">Team tactics</data>
 <data key="type">principle</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier">1</data>
 <data key="description">Penetration, support, width, mobility, improvisation.</data>
 </node>
@@ -1108,7 +1108,7 @@
 <data key="label">Cover &amp; balance</data>
 <data key="category">Team tactics</data>
 <data key="type">skill</data>
-<data key="paper">Development</data>
+<data key="paper">Advanced</data>
 <data key="tier">1</data>
 <data key="description">Second defender covers the first; third balances the far side.</data>
 </node>
@@ -1244,7 +1244,7 @@
 <data key="label">Free-kick routines</data>
 <data key="category">Set pieces</data>
 <data key="type">skill</data>
-<data key="paper">Advanced</data>
+<data key="paper">Development</data>
 <data key="tier"></data>
 <data key="description">Rehearsed indirect and direct free-kick patterns.</data>
 </node>
@@ -1304,6 +1304,126 @@
 <data key="tier"></data>
 <data key="description">Organising teammates and setting standards.</data>
 </node>
+<node id="mv_warmup">
+<data key="label">Warm-up &amp; cool-down routine</data>
+<data key="category">Movement</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Preparing the body with movement and ball work, then cooling down; FIFA 11+ for older players.</data>
+</node>
+<node id="mv_recovery">
+<data key="label">Recovery, sleep &amp; nutrition</data>
+<data key="category">Movement</data>
+<data key="type">concept</data>
+<data key="paper">Foundation</data>
+<data key="tier"></data>
+<data key="description">Rest, sleep, food and hydration that let training turn into improvement.</data>
+</node>
+<node id="ps_takeover">
+<data key="label">Take-over</data>
+<data key="category">Passing</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Dribbler and teammate cross paths; the teammate takes the ball, or the dribbler keeps it as a dummy.</data>
+</node>
+<node id="ps_double">
+<data key="label">Double pass</data>
+<data key="category">Passing</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Two wall passes in a row with the same partner to beat two defenders.</data>
+</node>
+<node id="ps_heelflick">
+<data key="label">Heel &amp; flick passes</data>
+<data key="category">Passing</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Short passes with the heel or a flick of the outside of the foot, often to a runner behind.</data>
+</node>
+<node id="ps_dummy">
+<data key="label">Dummy (letting the ball run)</data>
+<data key="category">Passing</data>
+<data key="type">subskill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Shaping to receive, then letting the ball run through to a teammate.</data>
+</node>
+<node id="sh_acrobatic">
+<data key="label">Scissor &amp; bicycle kicks</data>
+<data key="category">Shooting</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Airborne volleys struck sideways or overhead.</data>
+</node>
+<node id="hd_diving">
+<data key="label">Diving header</data>
+<data key="category">Heading</data>
+<data key="type">subskill</data>
+<data key="paper">Development</data>
+<data key="tier"></data>
+<data key="description">Launching horizontally to head a low cross.</data>
+</node>
+<node id="df_track">
+<data key="label">Tracking runners</data>
+<data key="category">Defending</data>
+<data key="type">skill</data>
+<data key="paper">Development</data>
+<data key="tier">2</data>
+<data key="description">Following an opponent&#x27;s run so they can&#x27;t receive free.</data>
+</node>
+<node id="gk_recover">
+<data key="label">Recovering to the set position</data>
+<data key="category">Goalkeeping</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Getting up and set again quickly after going down.</data>
+</node>
+<node id="aw_numbers">
+<data key="label">Reading numbers up and down</data>
+<data key="category">Awareness</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">2</data>
+<data key="description">Spotting where your team has more or fewer players than the opponents.</data>
+</node>
+<node id="tm_systems">
+<data key="label">Switching systems in a game</data>
+<data key="category">Team tactics</data>
+<data key="type">skill</data>
+<data key="paper">Advanced</data>
+<data key="tier"></data>
+<data key="description">Playing at least two systems and changing between them during play.</data>
+</node>
+<node id="mn_fairplay">
+<data key="label">Fair play &amp; sportsmanship</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier">1</data>
+<data key="description">Playing by the rules and respecting teammates, opponents and referees.</data>
+</node>
+<node id="mn_analysis">
+<data key="label">Reviewing your own game</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier"></data>
+<data key="description">Reflecting on what worked, at half-time and after matches, later with video.</data>
+</node>
+<node id="mn_selftalk">
+<data key="label">Goal setting, imagery &amp; self-talk</data>
+<data key="category">Mental</data>
+<data key="type">skill</data>
+<data key="paper">Foundation</data>
+<data key="tier"></data>
+<data key="description">Mental routines to prepare, focus and bounce back.</data>
+</node>
 <edge id="e0" source="lw_rules" target="lw_fouls"><data key="relation">prerequisite</data></edge>
 <edge id="e1" source="lw_rules" target="lw_offside"><data key="relation">prerequisite</data></edge>
 <edge id="e2" source="mv_balance" target="mv_coord"><data key="relation">prerequisite</data></edge>
@@ -1314,7 +1434,7 @@
 <edge id="e7" source="mv_run" target="mv_endurance"><data key="relation">prerequisite</data></edge>
 <edge id="e8" source="mv_accel" target="mv_rsa"><data key="relation">prerequisite</data></edge>
 <edge id="e9" source="mv_endurance" target="mv_rsa"><data key="relation">prerequisite</data></edge>
-<edge id="e10" source="mv_coord" target="bm_surfaces"><data key="relation">prerequisite</data></edge>
+<edge id="e10" source="mv_balance" target="bm_surfaces"><data key="relation">prerequisite</data></edge>
 <edge id="e11" source="bm_surfaces" target="bm_toetaps"><data key="relation">prerequisite</data></edge>
 <edge id="e12" source="mv_balance" target="bm_toetaps"><data key="relation">prerequisite</data></edge>
 <edge id="e13" source="bm_toetaps" target="bm_insideout"><data key="relation">prerequisite</data></edge>
@@ -1340,409 +1460,420 @@
 <edge id="e33" source="dr_speed" target="dr_pace"><data key="relation">prerequisite</data></edge>
 <edge id="e34" source="dr_close" target="dr_direction"><data key="relation">prerequisite</data></edge>
 <edge id="e35" source="mv_agility" target="dr_direction"><data key="relation">prerequisite</data></edge>
-<edge id="e36" source="bm_turn_inside" target="dr_direction"><data key="relation">prerequisite</data></edge>
-<edge id="e37" source="dr_direction" target="dr_feint"><data key="relation">prerequisite</data></edge>
-<edge id="e38" source="dr_feint" target="dr_stepover"><data key="relation">prerequisite</data></edge>
-<edge id="e39" source="bm_turn_stepover" target="dr_stepover"><data key="relation">prerequisite</data></edge>
-<edge id="e40" source="dr_stepover" target="dr_scissors"><data key="relation">prerequisite</data></edge>
-<edge id="e41" source="dr_feint" target="dr_elastico"><data key="relation">prerequisite</data></edge>
-<edge id="e42" source="bm_insideout" target="dr_elastico"><data key="relation">prerequisite</data></edge>
-<edge id="e43" source="dr_feint" target="dr_croqueta"><data key="relation">prerequisite</data></edge>
-<edge id="e44" source="bm_weakfoot" target="dr_croqueta"><data key="relation">prerequisite</data></edge>
-<edge id="e45" source="dr_feint" target="dr_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e46" source="dr_pace" target="dr_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e47" source="dr_close" target="dr_shield"><data key="relation">prerequisite</data></edge>
-<edge id="e48" source="mv_strength" target="dr_shield"><data key="relation">prerequisite</data></edge>
-<edge id="e49" source="dr_shield" target="dr_escape"><data key="relation">prerequisite</data></edge>
-<edge id="e50" source="bm_turn_inside" target="dr_escape"><data key="relation">prerequisite</data></edge>
-<edge id="e51" source="bm_turn_outside" target="dr_escape"><data key="relation">prerequisite</data></edge>
-<edge id="e52" source="dr_headup" target="dr_escape"><data key="relation">prerequisite</data></edge>
-<edge id="e53" source="dr_speed" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
-<edge id="e54" source="dr_headup" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
-<edge id="e55" source="tm_lines" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
-<edge id="e56" source="bm_surfaces" target="rc_inside"><data key="relation">prerequisite</data></edge>
-<edge id="e57" source="mv_balance" target="rc_inside"><data key="relation">prerequisite</data></edge>
-<edge id="e58" source="bm_toetaps" target="rc_sole"><data key="relation">prerequisite</data></edge>
-<edge id="e59" source="rc_inside" target="rc_cushion"><data key="relation">prerequisite</data></edge>
-<edge id="e60" source="rc_cushion" target="rc_directional"><data key="relation">prerequisite</data></edge>
-<edge id="e61" source="dr_close" target="rc_directional"><data key="relation">prerequisite</data></edge>
-<edge id="e62" source="rc_directional" target="rc_halfturn"><data key="relation">prerequisite</data></edge>
-<edge id="e63" source="aw_scan" target="rc_halfturn"><data key="relation">prerequisite</data></edge>
-<edge id="e64" source="bm_juggle_body" target="rc_thigh"><data key="relation">prerequisite</data></edge>
-<edge id="e65" source="rc_cushion" target="rc_thigh"><data key="relation">prerequisite</data></edge>
-<edge id="e66" source="rc_thigh" target="rc_chest"><data key="relation">prerequisite</data></edge>
-<edge id="e67" source="aw_flight" target="rc_chest"><data key="relation">prerequisite</data></edge>
-<edge id="e68" source="bm_juggle_feet" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
-<edge id="e69" source="rc_cushion" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
-<edge id="e70" source="aw_flight" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
-<edge id="e71" source="rc_halfturn" target="rc_pressure"><data key="relation">prerequisite</data></edge>
-<edge id="e72" source="dr_shield" target="rc_pressure"><data key="relation">prerequisite</data></edge>
-<edge id="e73" source="rc_pressure" target="rc_holdup"><data key="relation">prerequisite</data></edge>
-<edge id="e74" source="rc_chest" target="rc_holdup"><data key="relation">prerequisite</data></edge>
-<edge id="e75" source="rc_cushion" target="rc_layoff"><data key="relation">prerequisite</data></edge>
-<edge id="e76" source="ps_inside" target="rc_layoff"><data key="relation">prerequisite</data></edge>
-<edge id="e77" source="bm_surfaces" target="ps_inside"><data key="relation">prerequisite</data></edge>
-<edge id="e78" source="mv_balance" target="ps_inside"><data key="relation">prerequisite</data></edge>
-<edge id="e79" source="ps_inside" target="ps_accuracy"><data key="relation">prerequisite</data></edge>
-<edge id="e80" source="ps_accuracy" target="ps_weight"><data key="relation">prerequisite</data></edge>
-<edge id="e81" source="ps_inside" target="ps_weakfoot"><data key="relation">prerequisite</data></edge>
-<edge id="e82" source="bm_weakfoot" target="ps_weakfoot"><data key="relation">prerequisite</data></edge>
-<edge id="e83" source="ps_weight" target="ps_onetouch"><data key="relation">prerequisite</data></edge>
-<edge id="e84" source="rc_cushion" target="ps_onetouch"><data key="relation">prerequisite</data></edge>
-<edge id="e85" source="ps_onetouch" target="ps_wall"><data key="relation">prerequisite</data></edge>
-<edge id="e86" source="ta_create_space" target="ps_wall"><data key="relation">prerequisite</data></edge>
-<edge id="e87" source="ps_accuracy" target="ps_driven"><data key="relation">prerequisite</data></edge>
-<edge id="e88" source="bm_surfaces" target="ps_driven"><data key="relation">prerequisite</data></edge>
-<edge id="e89" source="ps_accuracy" target="ps_lofted"><data key="relation">prerequisite</data></edge>
-<edge id="e90" source="bm_surfaces" target="ps_lofted"><data key="relation">prerequisite</data></edge>
-<edge id="e91" source="ps_lofted" target="ps_chip"><data key="relation">prerequisite</data></edge>
-<edge id="e92" source="ps_inside" target="ps_outside"><data key="relation">prerequisite</data></edge>
-<edge id="e93" source="bm_insideout" target="ps_outside"><data key="relation">prerequisite</data></edge>
-<edge id="e94" source="ps_weight" target="ps_through"><data key="relation">prerequisite</data></edge>
-<edge id="e95" source="aw_read_runs" target="ps_through"><data key="relation">prerequisite</data></edge>
-<edge id="e96" source="ps_lofted" target="ps_switch"><data key="relation">prerequisite</data></edge>
-<edge id="e97" source="aw_scan" target="ps_switch"><data key="relation">prerequisite</data></edge>
-<edge id="e98" source="ps_driven" target="ps_cross"><data key="relation">prerequisite</data></edge>
-<edge id="e99" source="ps_lofted" target="ps_cross"><data key="relation">prerequisite</data></edge>
-<edge id="e100" source="dr_speed" target="ps_cross"><data key="relation">prerequisite</data></edge>
-<edge id="e101" source="ps_inside" target="ps_cutback"><data key="relation">prerequisite</data></edge>
-<edge id="e102" source="dr_speed" target="ps_cutback"><data key="relation">prerequisite</data></edge>
-<edge id="e103" source="aw_scan" target="ps_cutback"><data key="relation">prerequisite</data></edge>
-<edge id="e104" source="ps_weight" target="ps_disguise"><data key="relation">prerequisite</data></edge>
-<edge id="e105" source="dr_feint" target="ps_disguise"><data key="relation">prerequisite</data></edge>
-<edge id="e106" source="ps_driven" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
-<edge id="e107" source="ps_through" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
-<edge id="e108" source="tm_lines" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
-<edge id="e109" source="ps_onetouch" target="ps_pressure"><data key="relation">prerequisite</data></edge>
-<edge id="e110" source="rc_halfturn" target="ps_pressure"><data key="relation">prerequisite</data></edge>
-<edge id="e111" source="ps_accuracy" target="sh_placement"><data key="relation">prerequisite</data></edge>
-<edge id="e112" source="ps_driven" target="sh_instep"><data key="relation">prerequisite</data></edge>
-<edge id="e113" source="mv_balance" target="sh_instep"><data key="relation">prerequisite</data></edge>
-<edge id="e114" source="sh_placement" target="sh_firsttime"><data key="relation">prerequisite</data></edge>
-<edge id="e115" source="ps_onetouch" target="sh_firsttime"><data key="relation">prerequisite</data></edge>
-<edge id="e116" source="sh_instep" target="sh_volley"><data key="relation">prerequisite</data></edge>
-<edge id="e117" source="rc_aerial_foot" target="sh_volley"><data key="relation">prerequisite</data></edge>
-<edge id="e118" source="sh_instep" target="sh_halfvolley"><data key="relation">prerequisite</data></edge>
-<edge id="e119" source="aw_flight" target="sh_halfvolley"><data key="relation">prerequisite</data></edge>
-<edge id="e120" source="sh_placement" target="sh_curl"><data key="relation">prerequisite</data></edge>
-<edge id="e121" source="sh_instep" target="sh_curl"><data key="relation">prerequisite</data></edge>
-<edge id="e122" source="ps_chip" target="sh_chip"><data key="relation">prerequisite</data></edge>
-<edge id="e123" source="sh_placement" target="sh_chip"><data key="relation">prerequisite</data></edge>
-<edge id="e124" source="sh_placement" target="sh_weakfoot"><data key="relation">prerequisite</data></edge>
-<edge id="e125" source="bm_weakfoot" target="sh_weakfoot"><data key="relation">prerequisite</data></edge>
-<edge id="e126" source="sh_placement" target="sh_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e127" source="dr_speed" target="sh_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e128" source="aw_decision" target="sh_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e129" source="sh_instep" target="sh_long"><data key="relation">prerequisite</data></edge>
-<edge id="e130" source="sh_curl" target="sh_long"><data key="relation">prerequisite</data></edge>
-<edge id="e131" source="hd_power" target="sh_header"><data key="relation">prerequisite</data></edge>
-<edge id="e132" source="hd_jump" target="sh_header"><data key="relation">prerequisite</data></edge>
-<edge id="e133" source="aw_flight" target="sh_header"><data key="relation">prerequisite</data></edge>
-<edge id="e134" source="sh_placement" target="sh_penalty"><data key="relation">prerequisite</data></edge>
-<edge id="e135" source="sh_instep" target="sh_penalty"><data key="relation">prerequisite</data></edge>
-<edge id="e136" source="mn_composure" target="sh_penalty"><data key="relation">prerequisite</data></edge>
-<edge id="e137" source="sh_curl" target="sh_freekick"><data key="relation">prerequisite</data></edge>
-<edge id="e138" source="sh_long" target="sh_freekick"><data key="relation">prerequisite</data></edge>
-<edge id="e139" source="aw_flight" target="hd_basic"><data key="relation">prerequisite</data></edge>
-<edge id="e140" source="mv_balance" target="hd_basic"><data key="relation">prerequisite</data></edge>
-<edge id="e141" source="hd_basic" target="hd_jump"><data key="relation">prerequisite</data></edge>
-<edge id="e142" source="mv_jump" target="hd_jump"><data key="relation">prerequisite</data></edge>
-<edge id="e143" source="hd_basic" target="hd_power"><data key="relation">prerequisite</data></edge>
-<edge id="e144" source="hd_basic" target="hd_flick"><data key="relation">prerequisite</data></edge>
-<edge id="e145" source="aw_flight" target="hd_flick"><data key="relation">prerequisite</data></edge>
-<edge id="e146" source="hd_jump" target="hd_defensive"><data key="relation">prerequisite</data></edge>
-<edge id="e147" source="hd_power" target="hd_defensive"><data key="relation">prerequisite</data></edge>
-<edge id="e148" source="hd_jump" target="hd_duel"><data key="relation">prerequisite</data></edge>
-<edge id="e149" source="mv_strength" target="hd_duel"><data key="relation">prerequisite</data></edge>
-<edge id="e150" source="lw_fouls" target="hd_duel"><data key="relation">prerequisite</data></edge>
-<edge id="e151" source="mv_balance" target="df_stance"><data key="relation">prerequisite</data></edge>
-<edge id="e152" source="mv_agility" target="df_stance"><data key="relation">prerequisite</data></edge>
-<edge id="e153" source="df_stance" target="df_approach"><data key="relation">prerequisite</data></edge>
-<edge id="e154" source="mv_accel" target="df_approach"><data key="relation">prerequisite</data></edge>
-<edge id="e155" source="df_stance" target="df_jockey"><data key="relation">prerequisite</data></edge>
-<edge id="e156" source="df_jockey" target="df_show"><data key="relation">prerequisite</data></edge>
-<edge id="e157" source="df_approach" target="df_show"><data key="relation">prerequisite</data></edge>
-<edge id="e158" source="df_jockey" target="df_poke"><data key="relation">prerequisite</data></edge>
-<edge id="e159" source="df_stance" target="df_block"><data key="relation">prerequisite</data></edge>
-<edge id="e160" source="mv_strength" target="df_block"><data key="relation">prerequisite</data></edge>
-<edge id="e161" source="lw_fouls" target="df_block"><data key="relation">prerequisite</data></edge>
-<edge id="e162" source="df_jockey" target="df_timing"><data key="relation">prerequisite</data></edge>
-<edge id="e163" source="aw_read_cues" target="df_timing"><data key="relation">prerequisite</data></edge>
-<edge id="e164" source="df_block" target="df_slide"><data key="relation">prerequisite</data></edge>
-<edge id="e165" source="df_timing" target="df_slide"><data key="relation">prerequisite</data></edge>
-<edge id="e166" source="lw_fouls" target="df_slide"><data key="relation">prerequisite</data></edge>
-<edge id="e167" source="aw_anticipate" target="df_intercept"><data key="relation">prerequisite</data></edge>
-<edge id="e168" source="mv_accel" target="df_intercept"><data key="relation">prerequisite</data></edge>
-<edge id="e169" source="mv_strength" target="df_duel"><data key="relation">prerequisite</data></edge>
-<edge id="e170" source="df_stance" target="df_duel"><data key="relation">prerequisite</data></edge>
-<edge id="e171" source="lw_fouls" target="df_duel"><data key="relation">prerequisite</data></edge>
-<edge id="e172" source="mv_rsa" target="df_recovery"><data key="relation">prerequisite</data></edge>
-<edge id="e173" source="aw_scan" target="df_recovery"><data key="relation">prerequisite</data></edge>
-<edge id="e174" source="df_show" target="df_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e175" source="df_timing" target="df_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e176" source="df_poke" target="df_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e177" source="df_stance" target="df_marking"><data key="relation">prerequisite</data></edge>
-<edge id="e178" source="aw_scan" target="df_marking"><data key="relation">prerequisite</data></edge>
-<edge id="e179" source="df_stance" target="df_blockshot"><data key="relation">prerequisite</data></edge>
-<edge id="e180" source="df_timing" target="df_blockshot"><data key="relation">prerequisite</data></edge>
-<edge id="e181" source="mn_courage" target="df_blockshot"><data key="relation">prerequisite</data></edge>
-<edge id="e182" source="sh_instep" target="df_clear"><data key="relation">prerequisite</data></edge>
-<edge id="e183" source="hd_defensive" target="df_clear"><data key="relation">prerequisite</data></edge>
-<edge id="e184" source="aw_decision" target="df_clear"><data key="relation">prerequisite</data></edge>
-<edge id="e185" source="mv_balance" target="gk_stance"><data key="relation">prerequisite</data></edge>
-<edge id="e186" source="gk_stance" target="gk_wcatch"><data key="relation">prerequisite</data></edge>
-<edge id="e187" source="mv_coord" target="gk_wcatch"><data key="relation">prerequisite</data></edge>
-<edge id="e188" source="gk_stance" target="gk_scoop"><data key="relation">prerequisite</data></edge>
-<edge id="e189" source="gk_stance" target="gk_footwork"><data key="relation">prerequisite</data></edge>
-<edge id="e190" source="mv_agility" target="gk_footwork"><data key="relation">prerequisite</data></edge>
-<edge id="e191" source="gk_footwork" target="gk_angles"><data key="relation">prerequisite</data></edge>
-<edge id="e192" source="gk_wcatch" target="gk_collapse"><data key="relation">prerequisite</data></edge>
-<edge id="e193" source="gk_scoop" target="gk_collapse"><data key="relation">prerequisite</data></edge>
-<edge id="e194" source="gk_collapse" target="gk_dive"><data key="relation">prerequisite</data></edge>
-<edge id="e195" source="mv_jump" target="gk_dive"><data key="relation">prerequisite</data></edge>
-<edge id="e196" source="gk_dive" target="gk_parry"><data key="relation">prerequisite</data></edge>
-<edge id="e197" source="gk_wcatch" target="gk_highball"><data key="relation">prerequisite</data></edge>
-<edge id="e198" source="mv_jump" target="gk_highball"><data key="relation">prerequisite</data></edge>
-<edge id="e199" source="aw_flight" target="gk_highball"><data key="relation">prerequisite</data></edge>
-<edge id="e200" source="gk_highball" target="gk_punch"><data key="relation">prerequisite</data></edge>
-<edge id="e201" source="gk_angles" target="gk_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e202" source="gk_collapse" target="gk_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e203" source="mn_courage" target="gk_1v1"><data key="relation">prerequisite</data></edge>
-<edge id="e204" source="gk_wcatch" target="gk_throw"><data key="relation">prerequisite</data></edge>
-<edge id="e205" source="ps_lofted" target="gk_kick"><data key="relation">prerequisite</data></edge>
-<edge id="e206" source="sh_instep" target="gk_kick"><data key="relation">prerequisite</data></edge>
-<edge id="e207" source="ps_inside" target="gk_feet"><data key="relation">prerequisite</data></edge>
-<edge id="e208" source="rc_directional" target="gk_feet"><data key="relation">prerequisite</data></edge>
-<edge id="e209" source="aw_scan" target="gk_feet"><data key="relation">prerequisite</data></edge>
-<edge id="e210" source="gk_highball" target="gk_command"><data key="relation">prerequisite</data></edge>
-<edge id="e211" source="mn_comm" target="gk_command"><data key="relation">prerequisite</data></edge>
-<edge id="e212" source="gk_dive" target="gk_penalty"><data key="relation">prerequisite</data></edge>
-<edge id="e213" source="aw_read_cues" target="gk_penalty"><data key="relation">prerequisite</data></edge>
-<edge id="e214" source="gk_feet" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
-<edge id="e215" source="gk_angles" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
-<edge id="e216" source="aw_anticipate" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
-<edge id="e217" source="mv_coord" target="aw_flight"><data key="relation">prerequisite</data></edge>
-<edge id="e218" source="aw_scan" target="aw_space"><data key="relation">prerequisite</data></edge>
-<edge id="e219" source="aw_scan" target="aw_read_cues"><data key="relation">prerequisite</data></edge>
-<edge id="e220" source="aw_scan" target="aw_read_runs"><data key="relation">prerequisite</data></edge>
-<edge id="e221" source="aw_space" target="aw_read_runs"><data key="relation">prerequisite</data></edge>
-<edge id="e222" source="aw_read_cues" target="aw_anticipate"><data key="relation">prerequisite</data></edge>
-<edge id="e223" source="aw_flight" target="aw_anticipate"><data key="relation">prerequisite</data></edge>
-<edge id="e224" source="aw_scan" target="aw_decision"><data key="relation">prerequisite</data></edge>
-<edge id="e225" source="aw_space" target="aw_decision"><data key="relation">prerequisite</data></edge>
-<edge id="e226" source="ps_accuracy" target="aw_decision"><data key="relation">prerequisite</data></edge>
-<edge id="e227" source="dr_close" target="aw_decision"><data key="relation">prerequisite</data></edge>
-<edge id="e228" source="sh_placement" target="aw_decision"><data key="relation">prerequisite</data></edge>
-<edge id="e229" source="aw_space" target="ta_support"><data key="relation">prerequisite</data></edge>
-<edge id="e230" source="ps_inside" target="ta_support"><data key="relation">prerequisite</data></edge>
-<edge id="e231" source="aw_space" target="ta_create_space"><data key="relation">prerequisite</data></edge>
-<edge id="e232" source="mv_agility" target="ta_create_space"><data key="relation">prerequisite</data></edge>
-<edge id="e233" source="ta_create_space" target="ta_offball"><data key="relation">prerequisite</data></edge>
-<edge id="e234" source="aw_read_cues" target="ta_offball"><data key="relation">prerequisite</data></edge>
-<edge id="e235" source="ta_offball" target="ta_onside"><data key="relation">prerequisite</data></edge>
-<edge id="e236" source="lw_offside" target="ta_onside"><data key="relation">prerequisite</data></edge>
-<edge id="e237" source="ta_support" target="ta_width_depth"><data key="relation">prerequisite</data></edge>
-<edge id="e238" source="ta_offball" target="ta_overlap"><data key="relation">prerequisite</data></edge>
-<edge id="e239" source="ta_width_depth" target="ta_overlap"><data key="relation">prerequisite</data></edge>
-<edge id="e240" source="ta_offball" target="ta_thirdman"><data key="relation">prerequisite</data></edge>
-<edge id="e241" source="ps_wall" target="ta_thirdman"><data key="relation">prerequisite</data></edge>
-<edge id="e242" source="ta_offball" target="ta_box"><data key="relation">prerequisite</data></edge>
-<edge id="e243" source="aw_flight" target="ta_box"><data key="relation">prerequisite</data></edge>
-<edge id="e244" source="ps_wall" target="ta_combination"><data key="relation">prerequisite</data></edge>
-<edge id="e245" source="ta_overlap" target="ta_combination"><data key="relation">prerequisite</data></edge>
-<edge id="e246" source="ta_thirdman" target="ta_combination"><data key="relation">prerequisite</data></edge>
-<edge id="e247" source="lw_rules" target="tm_positions"><data key="relation">prerequisite</data></edge>
-<edge id="e248" source="tm_positions" target="tm_formation"><data key="relation">prerequisite</data></edge>
-<edge id="e249" source="ta_width_depth" target="tm_formation"><data key="relation">prerequisite</data></edge>
-<edge id="e250" source="tm_formation" target="tm_lines"><data key="relation">prerequisite</data></edge>
-<edge id="e251" source="aw_space" target="tm_lines"><data key="relation">prerequisite</data></edge>
-<edge id="e252" source="ta_width_depth" target="tm_attack"><data key="relation">prerequisite</data></edge>
-<edge id="e253" source="ta_support" target="tm_attack"><data key="relation">prerequisite</data></edge>
-<edge id="e254" source="ta_offball" target="tm_attack"><data key="relation">prerequisite</data></edge>
-<edge id="e255" source="df_jockey" target="tm_defend"><data key="relation">prerequisite</data></edge>
-<edge id="e256" source="df_marking" target="tm_defend"><data key="relation">prerequisite</data></edge>
-<edge id="e257" source="tm_defend" target="tm_cover"><data key="relation">prerequisite</data></edge>
-<edge id="e258" source="tm_cover" target="tm_compact"><data key="relation">prerequisite</data></edge>
-<edge id="e259" source="tm_formation" target="tm_compact"><data key="relation">prerequisite</data></edge>
-<edge id="e260" source="tm_compact" target="tm_backline"><data key="relation">prerequisite</data></edge>
-<edge id="e261" source="lw_offside" target="tm_backline"><data key="relation">prerequisite</data></edge>
-<edge id="e262" source="mn_comm" target="tm_backline"><data key="relation">prerequisite</data></edge>
-<edge id="e263" source="tm_compact" target="tm_zonal"><data key="relation">prerequisite</data></edge>
-<edge id="e264" source="df_marking" target="tm_zonal"><data key="relation">prerequisite</data></edge>
-<edge id="e265" source="tm_compact" target="tm_press"><data key="relation">prerequisite</data></edge>
-<edge id="e266" source="df_approach" target="tm_press"><data key="relation">prerequisite</data></edge>
-<edge id="e267" source="aw_read_cues" target="tm_press"><data key="relation">prerequisite</data></edge>
-<edge id="e268" source="mv_rsa" target="tm_press"><data key="relation">prerequisite</data></edge>
-<edge id="e269" source="tm_compact" target="tm_lowblock"><data key="relation">prerequisite</data></edge>
-<edge id="e270" source="df_blockshot" target="tm_lowblock"><data key="relation">prerequisite</data></edge>
-<edge id="e271" source="ta_support" target="tm_possession"><data key="relation">prerequisite</data></edge>
-<edge id="e272" source="ps_onetouch" target="tm_possession"><data key="relation">prerequisite</data></edge>
-<edge id="e273" source="rc_halfturn" target="tm_possession"><data key="relation">prerequisite</data></edge>
-<edge id="e274" source="tm_possession" target="tm_buildup"><data key="relation">prerequisite</data></edge>
-<edge id="e275" source="tm_formation" target="tm_buildup"><data key="relation">prerequisite</data></edge>
-<edge id="e276" source="ps_pressure" target="tm_buildup"><data key="relation">prerequisite</data></edge>
-<edge id="e277" source="gk_feet" target="tm_buildup"><data key="relation">prerequisite</data></edge>
-<edge id="e278" source="tm_attack" target="tm_transition"><data key="relation">prerequisite</data></edge>
-<edge id="e279" source="tm_defend" target="tm_transition"><data key="relation">prerequisite</data></edge>
-<edge id="e280" source="tm_transition" target="tm_counter"><data key="relation">prerequisite</data></edge>
-<edge id="e281" source="dr_speed" target="tm_counter"><data key="relation">prerequisite</data></edge>
-<edge id="e282" source="ps_through" target="tm_counter"><data key="relation">prerequisite</data></edge>
-<edge id="e283" source="ta_offball" target="tm_counter"><data key="relation">prerequisite</data></edge>
-<edge id="e284" source="tm_transition" target="tm_counterpress"><data key="relation">prerequisite</data></edge>
-<edge id="e285" source="tm_press" target="tm_counterpress"><data key="relation">prerequisite</data></edge>
-<edge id="e286" source="tm_possession" target="tm_overload"><data key="relation">prerequisite</data></edge>
-<edge id="e287" source="ta_thirdman" target="tm_overload"><data key="relation">prerequisite</data></edge>
-<edge id="e288" source="tm_lines" target="tm_overload"><data key="relation">prerequisite</data></edge>
-<edge id="e289" source="tm_transition" target="tm_management"><data key="relation">prerequisite</data></edge>
-<edge id="e290" source="tm_lowblock" target="tm_management"><data key="relation">prerequisite</data></edge>
-<edge id="e291" source="tm_possession" target="tm_management"><data key="relation">prerequisite</data></edge>
-<edge id="e292" source="mn_composure" target="tm_management"><data key="relation">prerequisite</data></edge>
-<edge id="e293" source="lw_rules" target="sp_throw"><data key="relation">prerequisite</data></edge>
-<edge id="e294" source="mv_coord" target="sp_throw"><data key="relation">prerequisite</data></edge>
-<edge id="e295" source="ps_cross" target="sp_corner_delivery"><data key="relation">prerequisite</data></edge>
-<edge id="e296" source="ta_box" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
-<edge id="e297" source="sh_header" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
-<edge id="e298" source="sp_corner_delivery" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
-<edge id="e299" source="tm_zonal" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
-<edge id="e300" source="hd_defensive" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
-<edge id="e301" source="gk_command" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
-<edge id="e302" source="ps_weight" target="sp_freekick_routine"><data key="relation">prerequisite</data></edge>
-<edge id="e303" source="ta_offball" target="sp_freekick_routine"><data key="relation">prerequisite</data></edge>
-<edge id="e304" source="gk_angles" target="sp_wall"><data key="relation">prerequisite</data></edge>
-<edge id="e305" source="mn_comm" target="sp_wall"><data key="relation">prerequisite</data></edge>
-<edge id="e306" source="mn_focus" target="mn_composure"><data key="relation">prerequisite</data></edge>
-<edge id="e307" source="mn_comm" target="mn_leader"><data key="relation">prerequisite</data></edge>
-<edge id="e308" source="mn_composure" target="mn_leader"><data key="relation">prerequisite</data></edge>
-<edge id="e309" source="tm_formation" target="mn_leader"><data key="relation">prerequisite</data></edge>
-<edge id="e310" source="ps_accuracy" target="ps_inside"><data key="relation">encompasses</data></edge>
-<edge id="e311" source="ps_weight" target="ps_accuracy"><data key="relation">encompasses</data></edge>
-<edge id="e312" source="ps_weakfoot" target="ps_inside"><data key="relation">encompasses</data></edge>
-<edge id="e313" source="ps_weakfoot" target="bm_weakfoot"><data key="relation">encompasses</data></edge>
-<edge id="e314" source="ps_onetouch" target="ps_weight"><data key="relation">encompasses</data></edge>
-<edge id="e315" source="ps_onetouch" target="rc_cushion"><data key="relation">encompasses</data></edge>
-<edge id="e316" source="ps_wall" target="ps_onetouch"><data key="relation">encompasses</data></edge>
-<edge id="e317" source="ps_wall" target="ta_create_space"><data key="relation">encompasses</data></edge>
-<edge id="e318" source="ps_driven" target="ps_accuracy"><data key="relation">encompasses</data></edge>
-<edge id="e319" source="ps_lofted" target="ps_accuracy"><data key="relation">encompasses</data></edge>
-<edge id="e320" source="ps_chip" target="ps_lofted"><data key="relation">encompasses</data></edge>
-<edge id="e321" source="ps_through" target="ps_weight"><data key="relation">encompasses</data></edge>
-<edge id="e322" source="ps_through" target="aw_read_runs"><data key="relation">encompasses</data></edge>
-<edge id="e323" source="ps_switch" target="ps_lofted"><data key="relation">encompasses</data></edge>
-<edge id="e324" source="ps_switch" target="aw_scan"><data key="relation">encompasses</data></edge>
-<edge id="e325" source="ps_cross" target="ps_driven"><data key="relation">encompasses</data></edge>
-<edge id="e326" source="ps_cross" target="ps_lofted"><data key="relation">encompasses</data></edge>
-<edge id="e327" source="ps_cross" target="dr_speed"><data key="relation">encompasses</data></edge>
-<edge id="e328" source="ps_cutback" target="ps_inside"><data key="relation">encompasses</data></edge>
-<edge id="e329" source="ps_cutback" target="dr_speed"><data key="relation">encompasses</data></edge>
-<edge id="e330" source="ps_linebreak" target="ps_driven"><data key="relation">encompasses</data></edge>
-<edge id="e331" source="ps_linebreak" target="ps_through"><data key="relation">encompasses</data></edge>
-<edge id="e332" source="ps_linebreak" target="tm_lines"><data key="relation">encompasses</data></edge>
-<edge id="e333" source="ps_pressure" target="ps_onetouch"><data key="relation">encompasses</data></edge>
-<edge id="e334" source="ps_pressure" target="rc_halfturn"><data key="relation">encompasses</data></edge>
-<edge id="e335" source="ps_disguise" target="ps_weight"><data key="relation">encompasses</data></edge>
-<edge id="e336" source="ps_disguise" target="dr_feint"><data key="relation">encompasses</data></edge>
-<edge id="e337" source="rc_cushion" target="rc_inside"><data key="relation">encompasses</data></edge>
-<edge id="e338" source="rc_directional" target="rc_cushion"><data key="relation">encompasses</data></edge>
-<edge id="e339" source="rc_directional" target="dr_close"><data key="relation">encompasses</data></edge>
-<edge id="e340" source="rc_halfturn" target="rc_directional"><data key="relation">encompasses</data></edge>
-<edge id="e341" source="rc_halfturn" target="aw_scan"><data key="relation">encompasses</data></edge>
-<edge id="e342" source="rc_pressure" target="rc_halfturn"><data key="relation">encompasses</data></edge>
-<edge id="e343" source="rc_pressure" target="dr_shield"><data key="relation">encompasses</data></edge>
-<edge id="e344" source="rc_holdup" target="rc_pressure"><data key="relation">encompasses</data></edge>
-<edge id="e345" source="rc_holdup" target="rc_chest"><data key="relation">encompasses</data></edge>
-<edge id="e346" source="rc_chest" target="rc_thigh"><data key="relation">encompasses</data></edge>
-<edge id="e347" source="rc_chest" target="aw_flight"><data key="relation">encompasses</data></edge>
-<edge id="e348" source="rc_layoff" target="rc_cushion"><data key="relation">encompasses</data></edge>
-<edge id="e349" source="rc_layoff" target="ps_inside"><data key="relation">encompasses</data></edge>
-<edge id="e350" source="dr_speed" target="dr_close"><data key="relation">encompasses</data></edge>
-<edge id="e351" source="dr_speed" target="mv_accel"><data key="relation">encompasses</data></edge>
-<edge id="e352" source="dr_headup" target="dr_close"><data key="relation">encompasses</data></edge>
-<edge id="e353" source="dr_headup" target="aw_scan"><data key="relation">encompasses</data></edge>
-<edge id="e354" source="dr_pace" target="dr_speed"><data key="relation">encompasses</data></edge>
-<edge id="e355" source="dr_direction" target="dr_close"><data key="relation">encompasses</data></edge>
-<edge id="e356" source="dr_direction" target="bm_turn_inside"><data key="relation">encompasses</data></edge>
-<edge id="e357" source="dr_feint" target="dr_direction"><data key="relation">encompasses</data></edge>
-<edge id="e358" source="dr_1v1" target="dr_feint"><data key="relation">encompasses</data></edge>
-<edge id="e359" source="dr_1v1" target="dr_pace"><data key="relation">encompasses</data></edge>
-<edge id="e360" source="dr_shield" target="dr_close"><data key="relation">encompasses</data></edge>
-<edge id="e361" source="dr_escape" target="dr_shield"><data key="relation">encompasses</data></edge>
-<edge id="e362" source="dr_escape" target="bm_turn_inside"><data key="relation">encompasses</data></edge>
-<edge id="e363" source="dr_escape" target="bm_turn_outside"><data key="relation">encompasses</data></edge>
-<edge id="e364" source="dr_escape" target="dr_headup"><data key="relation">encompasses</data></edge>
-<edge id="e365" source="dr_carry_lines" target="dr_speed"><data key="relation">encompasses</data></edge>
-<edge id="e366" source="dr_carry_lines" target="dr_headup"><data key="relation">encompasses</data></edge>
-<edge id="e367" source="sh_firsttime" target="sh_placement"><data key="relation">encompasses</data></edge>
-<edge id="e368" source="sh_firsttime" target="ps_onetouch"><data key="relation">encompasses</data></edge>
-<edge id="e369" source="sh_curl" target="sh_placement"><data key="relation">encompasses</data></edge>
-<edge id="e370" source="sh_curl" target="sh_instep"><data key="relation">encompasses</data></edge>
-<edge id="e371" source="sh_1v1" target="sh_placement"><data key="relation">encompasses</data></edge>
-<edge id="e372" source="sh_1v1" target="dr_speed"><data key="relation">encompasses</data></edge>
-<edge id="e373" source="sh_1v1" target="aw_decision"><data key="relation">encompasses</data></edge>
-<edge id="e374" source="sh_long" target="sh_instep"><data key="relation">encompasses</data></edge>
-<edge id="e375" source="sh_long" target="sh_curl"><data key="relation">encompasses</data></edge>
-<edge id="e376" source="sh_freekick" target="sh_curl"><data key="relation">encompasses</data></edge>
-<edge id="e377" source="sh_freekick" target="sh_long"><data key="relation">encompasses</data></edge>
-<edge id="e378" source="sh_penalty" target="sh_placement"><data key="relation">encompasses</data></edge>
-<edge id="e379" source="sh_volley" target="sh_instep"><data key="relation">encompasses</data></edge>
-<edge id="e380" source="sh_volley" target="rc_aerial_foot"><data key="relation">encompasses</data></edge>
-<edge id="e381" source="sh_header" target="hd_power"><data key="relation">encompasses</data></edge>
-<edge id="e382" source="sh_header" target="hd_jump"><data key="relation">encompasses</data></edge>
-<edge id="e383" source="hd_defensive" target="hd_jump"><data key="relation">encompasses</data></edge>
-<edge id="e384" source="hd_defensive" target="hd_power"><data key="relation">encompasses</data></edge>
-<edge id="e385" source="hd_duel" target="hd_jump"><data key="relation">encompasses</data></edge>
-<edge id="e386" source="df_show" target="df_jockey"><data key="relation">encompasses</data></edge>
-<edge id="e387" source="df_show" target="df_approach"><data key="relation">encompasses</data></edge>
-<edge id="e388" source="df_1v1" target="df_show"><data key="relation">encompasses</data></edge>
-<edge id="e389" source="df_1v1" target="df_timing"><data key="relation">encompasses</data></edge>
-<edge id="e390" source="df_1v1" target="df_poke"><data key="relation">encompasses</data></edge>
-<edge id="e391" source="df_timing" target="df_jockey"><data key="relation">encompasses</data></edge>
-<edge id="e392" source="df_slide" target="df_timing"><data key="relation">encompasses</data></edge>
-<edge id="e393" source="df_slide" target="df_block"><data key="relation">encompasses</data></edge>
-<edge id="e394" source="df_clear" target="hd_defensive"><data key="relation">encompasses</data></edge>
-<edge id="e395" source="df_clear" target="sh_instep"><data key="relation">encompasses</data></edge>
-<edge id="e396" source="gk_dive" target="gk_collapse"><data key="relation">encompasses</data></edge>
-<edge id="e397" source="gk_parry" target="gk_dive"><data key="relation">encompasses</data></edge>
-<edge id="e398" source="gk_1v1" target="gk_angles"><data key="relation">encompasses</data></edge>
-<edge id="e399" source="gk_1v1" target="gk_collapse"><data key="relation">encompasses</data></edge>
-<edge id="e400" source="gk_highball" target="gk_wcatch"><data key="relation">encompasses</data></edge>
-<edge id="e401" source="gk_sweeper" target="gk_feet"><data key="relation">encompasses</data></edge>
-<edge id="e402" source="gk_sweeper" target="gk_angles"><data key="relation">encompasses</data></edge>
-<edge id="e403" source="gk_penalty" target="gk_dive"><data key="relation">encompasses</data></edge>
-<edge id="e404" source="gk_command" target="gk_highball"><data key="relation">encompasses</data></edge>
-<edge id="e405" source="ta_offball" target="ta_create_space"><data key="relation">encompasses</data></edge>
-<edge id="e406" source="ta_onside" target="ta_offball"><data key="relation">encompasses</data></edge>
-<edge id="e407" source="ta_overlap" target="ta_offball"><data key="relation">encompasses</data></edge>
-<edge id="e408" source="ta_thirdman" target="ta_offball"><data key="relation">encompasses</data></edge>
-<edge id="e409" source="ta_thirdman" target="ps_wall"><data key="relation">encompasses</data></edge>
-<edge id="e410" source="ta_combination" target="ps_wall"><data key="relation">encompasses</data></edge>
-<edge id="e411" source="ta_combination" target="ta_overlap"><data key="relation">encompasses</data></edge>
-<edge id="e412" source="ta_combination" target="ta_thirdman"><data key="relation">encompasses</data></edge>
-<edge id="e413" source="ta_box" target="ta_offball"><data key="relation">encompasses</data></edge>
-<edge id="e414" source="tm_possession" target="ta_support"><data key="relation">encompasses</data></edge>
-<edge id="e415" source="tm_possession" target="ps_onetouch"><data key="relation">encompasses</data></edge>
-<edge id="e416" source="tm_possession" target="rc_halfturn"><data key="relation">encompasses</data></edge>
-<edge id="e417" source="tm_buildup" target="tm_possession"><data key="relation">encompasses</data></edge>
-<edge id="e418" source="tm_buildup" target="ps_pressure"><data key="relation">encompasses</data></edge>
-<edge id="e419" source="tm_buildup" target="gk_feet"><data key="relation">encompasses</data></edge>
-<edge id="e420" source="tm_press" target="tm_compact"><data key="relation">encompasses</data></edge>
-<edge id="e421" source="tm_press" target="df_approach"><data key="relation">encompasses</data></edge>
-<edge id="e422" source="tm_counterpress" target="tm_press"><data key="relation">encompasses</data></edge>
-<edge id="e423" source="tm_counterpress" target="tm_transition"><data key="relation">encompasses</data></edge>
-<edge id="e424" source="tm_counter" target="tm_transition"><data key="relation">encompasses</data></edge>
-<edge id="e425" source="tm_counter" target="dr_speed"><data key="relation">encompasses</data></edge>
-<edge id="e426" source="tm_counter" target="ps_through"><data key="relation">encompasses</data></edge>
-<edge id="e427" source="tm_overload" target="tm_possession"><data key="relation">encompasses</data></edge>
-<edge id="e428" source="tm_overload" target="ta_thirdman"><data key="relation">encompasses</data></edge>
-<edge id="e429" source="tm_compact" target="tm_cover"><data key="relation">encompasses</data></edge>
-<edge id="e430" source="tm_backline" target="tm_compact"><data key="relation">encompasses</data></edge>
-<edge id="e431" source="tm_lowblock" target="tm_compact"><data key="relation">encompasses</data></edge>
-<edge id="e432" source="tm_lowblock" target="df_blockshot"><data key="relation">encompasses</data></edge>
-<edge id="e433" source="sp_corner_attack" target="ta_box"><data key="relation">encompasses</data></edge>
-<edge id="e434" source="sp_corner_attack" target="sh_header"><data key="relation">encompasses</data></edge>
-<edge id="e435" source="sp_corner_attack" target="sp_corner_delivery"><data key="relation">encompasses</data></edge>
-<edge id="e436" source="sp_corner_defend" target="hd_defensive"><data key="relation">encompasses</data></edge>
-<edge id="e437" source="sp_corner_defend" target="gk_command"><data key="relation">encompasses</data></edge>
-<edge id="e438" source="sp_corner_delivery" target="ps_cross"><data key="relation">encompasses</data></edge>
-<edge id="e439" source="mv_rsa" target="mv_accel"><data key="relation">encompasses</data></edge>
-<edge id="e440" source="mv_rsa" target="mv_endurance"><data key="relation">encompasses</data></edge>
+<edge id="e36" source="dr_direction" target="dr_feint"><data key="relation">prerequisite</data></edge>
+<edge id="e37" source="dr_feint" target="dr_stepover"><data key="relation">prerequisite</data></edge>
+<edge id="e38" source="bm_turn_stepover" target="dr_stepover"><data key="relation">prerequisite</data></edge>
+<edge id="e39" source="dr_stepover" target="dr_scissors"><data key="relation">prerequisite</data></edge>
+<edge id="e40" source="dr_feint" target="dr_elastico"><data key="relation">prerequisite</data></edge>
+<edge id="e41" source="bm_insideout" target="dr_elastico"><data key="relation">prerequisite</data></edge>
+<edge id="e42" source="dr_feint" target="dr_croqueta"><data key="relation">prerequisite</data></edge>
+<edge id="e43" source="bm_weakfoot" target="dr_croqueta"><data key="relation">prerequisite</data></edge>
+<edge id="e44" source="dr_direction" target="dr_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e45" source="mv_accel" target="dr_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e46" source="dr_close" target="dr_shield"><data key="relation">prerequisite</data></edge>
+<edge id="e47" source="mv_strength" target="dr_shield"><data key="relation">prerequisite</data></edge>
+<edge id="e48" source="dr_shield" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e49" source="bm_turn_inside" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e50" source="bm_turn_outside" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e51" source="dr_headup" target="dr_escape"><data key="relation">prerequisite</data></edge>
+<edge id="e52" source="dr_speed" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e53" source="dr_headup" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e54" source="tm_lines" target="dr_carry_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e55" source="bm_surfaces" target="rc_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e56" source="mv_balance" target="rc_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e57" source="bm_toetaps" target="rc_sole"><data key="relation">prerequisite</data></edge>
+<edge id="e58" source="rc_inside" target="rc_cushion"><data key="relation">prerequisite</data></edge>
+<edge id="e59" source="rc_cushion" target="rc_directional"><data key="relation">prerequisite</data></edge>
+<edge id="e60" source="dr_close" target="rc_directional"><data key="relation">prerequisite</data></edge>
+<edge id="e61" source="rc_directional" target="rc_halfturn"><data key="relation">prerequisite</data></edge>
+<edge id="e62" source="aw_scan" target="rc_halfturn"><data key="relation">prerequisite</data></edge>
+<edge id="e63" source="bm_juggle_body" target="rc_thigh"><data key="relation">prerequisite</data></edge>
+<edge id="e64" source="rc_cushion" target="rc_thigh"><data key="relation">prerequisite</data></edge>
+<edge id="e65" source="rc_thigh" target="rc_chest"><data key="relation">prerequisite</data></edge>
+<edge id="e66" source="aw_flight" target="rc_chest"><data key="relation">prerequisite</data></edge>
+<edge id="e67" source="bm_juggle_feet" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
+<edge id="e68" source="rc_cushion" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
+<edge id="e69" source="aw_flight" target="rc_aerial_foot"><data key="relation">prerequisite</data></edge>
+<edge id="e70" source="rc_halfturn" target="rc_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e71" source="dr_shield" target="rc_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e72" source="rc_pressure" target="rc_holdup"><data key="relation">prerequisite</data></edge>
+<edge id="e73" source="rc_chest" target="rc_holdup"><data key="relation">prerequisite</data></edge>
+<edge id="e74" source="rc_cushion" target="rc_layoff"><data key="relation">prerequisite</data></edge>
+<edge id="e75" source="ps_inside" target="rc_layoff"><data key="relation">prerequisite</data></edge>
+<edge id="e76" source="bm_surfaces" target="ps_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e77" source="mv_balance" target="ps_inside"><data key="relation">prerequisite</data></edge>
+<edge id="e78" source="ps_inside" target="ps_accuracy"><data key="relation">prerequisite</data></edge>
+<edge id="e79" source="ps_accuracy" target="ps_weight"><data key="relation">prerequisite</data></edge>
+<edge id="e80" source="ps_inside" target="ps_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e81" source="bm_weakfoot" target="ps_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e82" source="ps_weight" target="ps_onetouch"><data key="relation">prerequisite</data></edge>
+<edge id="e83" source="rc_cushion" target="ps_onetouch"><data key="relation">prerequisite</data></edge>
+<edge id="e84" source="ps_onetouch" target="ps_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e85" source="ps_accuracy" target="ps_driven"><data key="relation">prerequisite</data></edge>
+<edge id="e86" source="bm_surfaces" target="ps_driven"><data key="relation">prerequisite</data></edge>
+<edge id="e87" source="ps_accuracy" target="ps_lofted"><data key="relation">prerequisite</data></edge>
+<edge id="e88" source="bm_surfaces" target="ps_lofted"><data key="relation">prerequisite</data></edge>
+<edge id="e89" source="ps_lofted" target="ps_chip"><data key="relation">prerequisite</data></edge>
+<edge id="e90" source="ps_inside" target="ps_outside"><data key="relation">prerequisite</data></edge>
+<edge id="e91" source="bm_insideout" target="ps_outside"><data key="relation">prerequisite</data></edge>
+<edge id="e92" source="ps_weight" target="ps_through"><data key="relation">prerequisite</data></edge>
+<edge id="e93" source="aw_read_runs" target="ps_through"><data key="relation">prerequisite</data></edge>
+<edge id="e94" source="ps_lofted" target="ps_switch"><data key="relation">prerequisite</data></edge>
+<edge id="e95" source="aw_scan" target="ps_switch"><data key="relation">prerequisite</data></edge>
+<edge id="e96" source="ps_driven" target="ps_cross"><data key="relation">prerequisite</data></edge>
+<edge id="e97" source="dr_speed" target="ps_cross"><data key="relation">prerequisite</data></edge>
+<edge id="e98" source="ps_inside" target="ps_cutback"><data key="relation">prerequisite</data></edge>
+<edge id="e99" source="dr_speed" target="ps_cutback"><data key="relation">prerequisite</data></edge>
+<edge id="e100" source="aw_scan" target="ps_cutback"><data key="relation">prerequisite</data></edge>
+<edge id="e101" source="ps_weight" target="ps_disguise"><data key="relation">prerequisite</data></edge>
+<edge id="e102" source="dr_feint" target="ps_disguise"><data key="relation">prerequisite</data></edge>
+<edge id="e103" source="ps_driven" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
+<edge id="e104" source="ps_through" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
+<edge id="e105" source="tm_lines" target="ps_linebreak"><data key="relation">prerequisite</data></edge>
+<edge id="e106" source="ps_onetouch" target="ps_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e107" source="rc_halfturn" target="ps_pressure"><data key="relation">prerequisite</data></edge>
+<edge id="e108" source="ps_inside" target="sh_placement"><data key="relation">prerequisite</data></edge>
+<edge id="e109" source="ps_driven" target="sh_instep"><data key="relation">prerequisite</data></edge>
+<edge id="e110" source="mv_balance" target="sh_instep"><data key="relation">prerequisite</data></edge>
+<edge id="e111" source="sh_placement" target="sh_firsttime"><data key="relation">prerequisite</data></edge>
+<edge id="e112" source="ps_onetouch" target="sh_firsttime"><data key="relation">prerequisite</data></edge>
+<edge id="e113" source="sh_instep" target="sh_volley"><data key="relation">prerequisite</data></edge>
+<edge id="e114" source="rc_aerial_foot" target="sh_volley"><data key="relation">prerequisite</data></edge>
+<edge id="e115" source="sh_instep" target="sh_halfvolley"><data key="relation">prerequisite</data></edge>
+<edge id="e116" source="aw_flight" target="sh_halfvolley"><data key="relation">prerequisite</data></edge>
+<edge id="e117" source="sh_placement" target="sh_curl"><data key="relation">prerequisite</data></edge>
+<edge id="e118" source="sh_instep" target="sh_curl"><data key="relation">prerequisite</data></edge>
+<edge id="e119" source="ps_chip" target="sh_chip"><data key="relation">prerequisite</data></edge>
+<edge id="e120" source="sh_placement" target="sh_chip"><data key="relation">prerequisite</data></edge>
+<edge id="e121" source="sh_placement" target="sh_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e122" source="bm_weakfoot" target="sh_weakfoot"><data key="relation">prerequisite</data></edge>
+<edge id="e123" source="sh_placement" target="sh_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e124" source="dr_speed" target="sh_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e125" source="aw_decision" target="sh_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e126" source="sh_instep" target="sh_long"><data key="relation">prerequisite</data></edge>
+<edge id="e127" source="sh_curl" target="sh_long"><data key="relation">prerequisite</data></edge>
+<edge id="e128" source="hd_power" target="sh_header"><data key="relation">prerequisite</data></edge>
+<edge id="e129" source="hd_jump" target="sh_header"><data key="relation">prerequisite</data></edge>
+<edge id="e130" source="aw_flight" target="sh_header"><data key="relation">prerequisite</data></edge>
+<edge id="e131" source="sh_placement" target="sh_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e132" source="sh_instep" target="sh_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e133" source="sh_curl" target="sh_freekick"><data key="relation">prerequisite</data></edge>
+<edge id="e134" source="sh_long" target="sh_freekick"><data key="relation">prerequisite</data></edge>
+<edge id="e135" source="aw_flight" target="hd_basic"><data key="relation">prerequisite</data></edge>
+<edge id="e136" source="mv_balance" target="hd_basic"><data key="relation">prerequisite</data></edge>
+<edge id="e137" source="hd_basic" target="hd_jump"><data key="relation">prerequisite</data></edge>
+<edge id="e138" source="mv_jump" target="hd_jump"><data key="relation">prerequisite</data></edge>
+<edge id="e139" source="hd_basic" target="hd_power"><data key="relation">prerequisite</data></edge>
+<edge id="e140" source="hd_basic" target="hd_flick"><data key="relation">prerequisite</data></edge>
+<edge id="e141" source="aw_flight" target="hd_flick"><data key="relation">prerequisite</data></edge>
+<edge id="e142" source="hd_jump" target="hd_defensive"><data key="relation">prerequisite</data></edge>
+<edge id="e143" source="hd_power" target="hd_defensive"><data key="relation">prerequisite</data></edge>
+<edge id="e144" source="hd_jump" target="hd_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e145" source="mv_strength" target="hd_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e146" source="lw_fouls" target="hd_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e147" source="mv_balance" target="df_stance"><data key="relation">prerequisite</data></edge>
+<edge id="e148" source="mv_agility" target="df_stance"><data key="relation">prerequisite</data></edge>
+<edge id="e149" source="df_stance" target="df_approach"><data key="relation">prerequisite</data></edge>
+<edge id="e150" source="mv_accel" target="df_approach"><data key="relation">prerequisite</data></edge>
+<edge id="e151" source="df_stance" target="df_jockey"><data key="relation">prerequisite</data></edge>
+<edge id="e152" source="df_jockey" target="df_show"><data key="relation">prerequisite</data></edge>
+<edge id="e153" source="df_approach" target="df_show"><data key="relation">prerequisite</data></edge>
+<edge id="e154" source="df_jockey" target="df_poke"><data key="relation">prerequisite</data></edge>
+<edge id="e155" source="df_stance" target="df_block"><data key="relation">prerequisite</data></edge>
+<edge id="e156" source="lw_fouls" target="df_block"><data key="relation">prerequisite</data></edge>
+<edge id="e157" source="df_jockey" target="df_timing"><data key="relation">prerequisite</data></edge>
+<edge id="e158" source="aw_read_cues" target="df_timing"><data key="relation">prerequisite</data></edge>
+<edge id="e159" source="df_block" target="df_slide"><data key="relation">prerequisite</data></edge>
+<edge id="e160" source="df_timing" target="df_slide"><data key="relation">prerequisite</data></edge>
+<edge id="e161" source="lw_fouls" target="df_slide"><data key="relation">prerequisite</data></edge>
+<edge id="e162" source="aw_anticipate" target="df_intercept"><data key="relation">prerequisite</data></edge>
+<edge id="e163" source="mv_accel" target="df_intercept"><data key="relation">prerequisite</data></edge>
+<edge id="e164" source="mv_strength" target="df_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e165" source="df_stance" target="df_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e166" source="lw_fouls" target="df_duel"><data key="relation">prerequisite</data></edge>
+<edge id="e167" source="mv_rsa" target="df_recovery"><data key="relation">prerequisite</data></edge>
+<edge id="e168" source="aw_scan" target="df_recovery"><data key="relation">prerequisite</data></edge>
+<edge id="e169" source="df_jockey" target="df_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e170" source="df_timing" target="df_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e171" source="df_poke" target="df_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e172" source="df_stance" target="df_marking"><data key="relation">prerequisite</data></edge>
+<edge id="e173" source="aw_scan" target="df_marking"><data key="relation">prerequisite</data></edge>
+<edge id="e174" source="df_stance" target="df_blockshot"><data key="relation">prerequisite</data></edge>
+<edge id="e175" source="df_timing" target="df_blockshot"><data key="relation">prerequisite</data></edge>
+<edge id="e176" source="sh_instep" target="df_clear"><data key="relation">prerequisite</data></edge>
+<edge id="e177" source="hd_defensive" target="df_clear"><data key="relation">prerequisite</data></edge>
+<edge id="e178" source="aw_decision" target="df_clear"><data key="relation">prerequisite</data></edge>
+<edge id="e179" source="mv_balance" target="gk_stance"><data key="relation">prerequisite</data></edge>
+<edge id="e180" source="gk_stance" target="gk_wcatch"><data key="relation">prerequisite</data></edge>
+<edge id="e181" source="mv_coord" target="gk_wcatch"><data key="relation">prerequisite</data></edge>
+<edge id="e182" source="gk_stance" target="gk_scoop"><data key="relation">prerequisite</data></edge>
+<edge id="e183" source="gk_stance" target="gk_footwork"><data key="relation">prerequisite</data></edge>
+<edge id="e184" source="mv_agility" target="gk_footwork"><data key="relation">prerequisite</data></edge>
+<edge id="e185" source="gk_footwork" target="gk_angles"><data key="relation">prerequisite</data></edge>
+<edge id="e186" source="gk_wcatch" target="gk_collapse"><data key="relation">prerequisite</data></edge>
+<edge id="e187" source="gk_scoop" target="gk_collapse"><data key="relation">prerequisite</data></edge>
+<edge id="e188" source="gk_wcatch" target="gk_dive"><data key="relation">prerequisite</data></edge>
+<edge id="e189" source="gk_scoop" target="gk_dive"><data key="relation">prerequisite</data></edge>
+<edge id="e190" source="mv_jump" target="gk_dive"><data key="relation">prerequisite</data></edge>
+<edge id="e191" source="gk_dive" target="gk_parry"><data key="relation">prerequisite</data></edge>
+<edge id="e192" source="gk_wcatch" target="gk_highball"><data key="relation">prerequisite</data></edge>
+<edge id="e193" source="mv_jump" target="gk_highball"><data key="relation">prerequisite</data></edge>
+<edge id="e194" source="aw_flight" target="gk_highball"><data key="relation">prerequisite</data></edge>
+<edge id="e195" source="gk_wcatch" target="gk_punch"><data key="relation">prerequisite</data></edge>
+<edge id="e196" source="mv_jump" target="gk_punch"><data key="relation">prerequisite</data></edge>
+<edge id="e197" source="gk_angles" target="gk_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e198" source="gk_collapse" target="gk_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e199" source="mn_courage" target="gk_1v1"><data key="relation">prerequisite</data></edge>
+<edge id="e200" source="gk_wcatch" target="gk_throw"><data key="relation">prerequisite</data></edge>
+<edge id="e201" source="sh_instep" target="gk_kick"><data key="relation">prerequisite</data></edge>
+<edge id="e202" source="ps_inside" target="gk_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e203" source="rc_directional" target="gk_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e204" source="aw_scan" target="gk_feet"><data key="relation">prerequisite</data></edge>
+<edge id="e205" source="gk_angles" target="gk_command"><data key="relation">prerequisite</data></edge>
+<edge id="e206" source="mn_comm" target="gk_command"><data key="relation">prerequisite</data></edge>
+<edge id="e207" source="gk_dive" target="gk_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e208" source="aw_read_cues" target="gk_penalty"><data key="relation">prerequisite</data></edge>
+<edge id="e209" source="gk_feet" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
+<edge id="e210" source="gk_angles" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
+<edge id="e211" source="aw_anticipate" target="gk_sweeper"><data key="relation">prerequisite</data></edge>
+<edge id="e212" source="mv_coord" target="aw_flight"><data key="relation">prerequisite</data></edge>
+<edge id="e213" source="aw_scan" target="aw_space"><data key="relation">prerequisite</data></edge>
+<edge id="e214" source="aw_scan" target="aw_read_cues"><data key="relation">prerequisite</data></edge>
+<edge id="e215" source="aw_scan" target="aw_read_runs"><data key="relation">prerequisite</data></edge>
+<edge id="e216" source="aw_space" target="aw_read_runs"><data key="relation">prerequisite</data></edge>
+<edge id="e217" source="aw_read_cues" target="aw_anticipate"><data key="relation">prerequisite</data></edge>
+<edge id="e218" source="aw_flight" target="aw_anticipate"><data key="relation">prerequisite</data></edge>
+<edge id="e219" source="dr_close" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e220" source="ps_inside" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e221" source="sh_placement" target="aw_decision"><data key="relation">prerequisite</data></edge>
+<edge id="e222" source="aw_space" target="ta_support"><data key="relation">prerequisite</data></edge>
+<edge id="e223" source="ps_inside" target="ta_support"><data key="relation">prerequisite</data></edge>
+<edge id="e224" source="ta_offball" target="ta_create_space"><data key="relation">prerequisite</data></edge>
+<edge id="e225" source="aw_read_cues" target="ta_create_space"><data key="relation">prerequisite</data></edge>
+<edge id="e226" source="aw_space" target="ta_offball"><data key="relation">prerequisite</data></edge>
+<edge id="e227" source="mv_agility" target="ta_offball"><data key="relation">prerequisite</data></edge>
+<edge id="e228" source="ta_offball" target="ta_onside"><data key="relation">prerequisite</data></edge>
+<edge id="e229" source="lw_offside" target="ta_onside"><data key="relation">prerequisite</data></edge>
+<edge id="e230" source="ta_support" target="ta_width_depth"><data key="relation">prerequisite</data></edge>
+<edge id="e231" source="ta_offball" target="ta_overlap"><data key="relation">prerequisite</data></edge>
+<edge id="e232" source="ta_width_depth" target="ta_overlap"><data key="relation">prerequisite</data></edge>
+<edge id="e233" source="ta_offball" target="ta_thirdman"><data key="relation">prerequisite</data></edge>
+<edge id="e234" source="ps_wall" target="ta_thirdman"><data key="relation">prerequisite</data></edge>
+<edge id="e235" source="ta_offball" target="ta_box"><data key="relation">prerequisite</data></edge>
+<edge id="e236" source="aw_flight" target="ta_box"><data key="relation">prerequisite</data></edge>
+<edge id="e237" source="ps_wall" target="ta_combination"><data key="relation">prerequisite</data></edge>
+<edge id="e238" source="ps_takeover" target="ta_combination"><data key="relation">prerequisite</data></edge>
+<edge id="e239" source="lw_rules" target="tm_positions"><data key="relation">prerequisite</data></edge>
+<edge id="e240" source="tm_positions" target="tm_formation"><data key="relation">prerequisite</data></edge>
+<edge id="e241" source="ta_width_depth" target="tm_formation"><data key="relation">prerequisite</data></edge>
+<edge id="e242" source="tm_formation" target="tm_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e243" source="aw_space" target="tm_lines"><data key="relation">prerequisite</data></edge>
+<edge id="e244" source="ta_width_depth" target="tm_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e245" source="ta_support" target="tm_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e246" source="ta_offball" target="tm_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e247" source="df_jockey" target="tm_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e248" source="df_marking" target="tm_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e249" source="tm_defend" target="tm_cover"><data key="relation">prerequisite</data></edge>
+<edge id="e250" source="df_1v1" target="tm_cover"><data key="relation">prerequisite</data></edge>
+<edge id="e251" source="tm_cover" target="tm_compact"><data key="relation">prerequisite</data></edge>
+<edge id="e252" source="tm_formation" target="tm_compact"><data key="relation">prerequisite</data></edge>
+<edge id="e253" source="tm_compact" target="tm_backline"><data key="relation">prerequisite</data></edge>
+<edge id="e254" source="lw_offside" target="tm_backline"><data key="relation">prerequisite</data></edge>
+<edge id="e255" source="mn_comm" target="tm_backline"><data key="relation">prerequisite</data></edge>
+<edge id="e256" source="tm_compact" target="tm_zonal"><data key="relation">prerequisite</data></edge>
+<edge id="e257" source="df_marking" target="tm_zonal"><data key="relation">prerequisite</data></edge>
+<edge id="e258" source="tm_compact" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e259" source="df_approach" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e260" source="aw_read_cues" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e261" source="mv_rsa" target="tm_press"><data key="relation">prerequisite</data></edge>
+<edge id="e262" source="tm_compact" target="tm_lowblock"><data key="relation">prerequisite</data></edge>
+<edge id="e263" source="df_blockshot" target="tm_lowblock"><data key="relation">prerequisite</data></edge>
+<edge id="e264" source="ta_support" target="tm_possession"><data key="relation">prerequisite</data></edge>
+<edge id="e265" source="ps_onetouch" target="tm_possession"><data key="relation">prerequisite</data></edge>
+<edge id="e266" source="rc_halfturn" target="tm_possession"><data key="relation">prerequisite</data></edge>
+<edge id="e267" source="tm_possession" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e268" source="tm_formation" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e269" source="ps_pressure" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e270" source="gk_feet" target="tm_buildup"><data key="relation">prerequisite</data></edge>
+<edge id="e271" source="tm_attack" target="tm_transition"><data key="relation">prerequisite</data></edge>
+<edge id="e272" source="tm_defend" target="tm_transition"><data key="relation">prerequisite</data></edge>
+<edge id="e273" source="tm_transition" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e274" source="dr_speed" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e275" source="ps_through" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e276" source="ta_offball" target="tm_counter"><data key="relation">prerequisite</data></edge>
+<edge id="e277" source="tm_transition" target="tm_counterpress"><data key="relation">prerequisite</data></edge>
+<edge id="e278" source="tm_press" target="tm_counterpress"><data key="relation">prerequisite</data></edge>
+<edge id="e279" source="tm_possession" target="tm_overload"><data key="relation">prerequisite</data></edge>
+<edge id="e280" source="aw_numbers" target="tm_overload"><data key="relation">prerequisite</data></edge>
+<edge id="e281" source="tm_transition" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e282" source="tm_lowblock" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e283" source="tm_possession" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e284" source="mn_composure" target="tm_management"><data key="relation">prerequisite</data></edge>
+<edge id="e285" source="lw_rules" target="sp_throw"><data key="relation">prerequisite</data></edge>
+<edge id="e286" source="mv_coord" target="sp_throw"><data key="relation">prerequisite</data></edge>
+<edge id="e287" source="ps_cross" target="sp_corner_delivery"><data key="relation">prerequisite</data></edge>
+<edge id="e288" source="ta_box" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e289" source="sh_header" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e290" source="sp_corner_delivery" target="sp_corner_attack"><data key="relation">prerequisite</data></edge>
+<edge id="e291" source="tm_zonal" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e292" source="hd_defensive" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e293" source="gk_command" target="sp_corner_defend"><data key="relation">prerequisite</data></edge>
+<edge id="e294" source="ps_weight" target="sp_freekick_routine"><data key="relation">prerequisite</data></edge>
+<edge id="e295" source="lw_rules" target="sp_freekick_routine"><data key="relation">prerequisite</data></edge>
+<edge id="e296" source="gk_angles" target="sp_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e297" source="mn_comm" target="sp_wall"><data key="relation">prerequisite</data></edge>
+<edge id="e298" source="mn_focus" target="mn_composure"><data key="relation">prerequisite</data></edge>
+<edge id="e299" source="mn_comm" target="mn_leader"><data key="relation">prerequisite</data></edge>
+<edge id="e300" source="mn_composure" target="mn_leader"><data key="relation">prerequisite</data></edge>
+<edge id="e301" source="tm_formation" target="mn_leader"><data key="relation">prerequisite</data></edge>
+<edge id="e302" source="mv_run" target="mv_warmup"><data key="relation">prerequisite</data></edge>
+<edge id="e303" source="mv_endurance" target="mv_recovery"><data key="relation">prerequisite</data></edge>
+<edge id="e304" source="dr_close" target="ps_takeover"><data key="relation">prerequisite</data></edge>
+<edge id="e305" source="ta_support" target="ps_takeover"><data key="relation">prerequisite</data></edge>
+<edge id="e306" source="ps_wall" target="ps_double"><data key="relation">prerequisite</data></edge>
+<edge id="e307" source="ps_outside" target="ps_heelflick"><data key="relation">prerequisite</data></edge>
+<edge id="e308" source="rc_directional" target="ps_dummy"><data key="relation">prerequisite</data></edge>
+<edge id="e309" source="dr_feint" target="ps_dummy"><data key="relation">prerequisite</data></edge>
+<edge id="e310" source="sh_volley" target="sh_acrobatic"><data key="relation">prerequisite</data></edge>
+<edge id="e311" source="mv_jump" target="sh_acrobatic"><data key="relation">prerequisite</data></edge>
+<edge id="e312" source="hd_power" target="hd_diving"><data key="relation">prerequisite</data></edge>
+<edge id="e313" source="df_marking" target="df_track"><data key="relation">prerequisite</data></edge>
+<edge id="e314" source="mv_rsa" target="df_track"><data key="relation">prerequisite</data></edge>
+<edge id="e315" source="gk_stance" target="gk_recover"><data key="relation">prerequisite</data></edge>
+<edge id="e316" source="aw_space" target="aw_numbers"><data key="relation">prerequisite</data></edge>
+<edge id="e317" source="tm_formation" target="tm_systems"><data key="relation">prerequisite</data></edge>
+<edge id="e318" source="tm_compact" target="tm_systems"><data key="relation">prerequisite</data></edge>
+<edge id="e319" source="mn_focus" target="mn_analysis"><data key="relation">prerequisite</data></edge>
+<edge id="e320" source="mn_composure" target="mn_selftalk"><data key="relation">prerequisite</data></edge>
+<edge id="e321" source="mn_focus" target="mn_selftalk"><data key="relation">prerequisite</data></edge>
+<edge id="e322" source="ps_accuracy" target="ps_inside"><data key="relation">encompasses</data></edge>
+<edge id="e323" source="ps_weight" target="ps_accuracy"><data key="relation">encompasses</data></edge>
+<edge id="e324" source="ps_weakfoot" target="ps_inside"><data key="relation">encompasses</data></edge>
+<edge id="e325" source="ps_weakfoot" target="bm_weakfoot"><data key="relation">encompasses</data></edge>
+<edge id="e326" source="ps_onetouch" target="ps_weight"><data key="relation">encompasses</data></edge>
+<edge id="e327" source="ps_onetouch" target="rc_cushion"><data key="relation">encompasses</data></edge>
+<edge id="e328" source="ps_wall" target="ps_onetouch"><data key="relation">encompasses</data></edge>
+<edge id="e329" source="ps_driven" target="ps_accuracy"><data key="relation">encompasses</data></edge>
+<edge id="e330" source="ps_lofted" target="ps_accuracy"><data key="relation">encompasses</data></edge>
+<edge id="e331" source="ps_chip" target="ps_lofted"><data key="relation">encompasses</data></edge>
+<edge id="e332" source="ps_through" target="ps_weight"><data key="relation">encompasses</data></edge>
+<edge id="e333" source="ps_through" target="aw_read_runs"><data key="relation">encompasses</data></edge>
+<edge id="e334" source="ps_switch" target="ps_lofted"><data key="relation">encompasses</data></edge>
+<edge id="e335" source="ps_switch" target="aw_scan"><data key="relation">encompasses</data></edge>
+<edge id="e336" source="ps_cross" target="ps_driven"><data key="relation">encompasses</data></edge>
+<edge id="e337" source="ps_cross" target="dr_speed"><data key="relation">encompasses</data></edge>
+<edge id="e338" source="ps_cutback" target="ps_inside"><data key="relation">encompasses</data></edge>
+<edge id="e339" source="ps_cutback" target="dr_speed"><data key="relation">encompasses</data></edge>
+<edge id="e340" source="ps_linebreak" target="ps_driven"><data key="relation">encompasses</data></edge>
+<edge id="e341" source="ps_linebreak" target="ps_through"><data key="relation">encompasses</data></edge>
+<edge id="e342" source="ps_linebreak" target="tm_lines"><data key="relation">encompasses</data></edge>
+<edge id="e343" source="ps_pressure" target="ps_onetouch"><data key="relation">encompasses</data></edge>
+<edge id="e344" source="ps_pressure" target="rc_halfturn"><data key="relation">encompasses</data></edge>
+<edge id="e345" source="ps_disguise" target="ps_weight"><data key="relation">encompasses</data></edge>
+<edge id="e346" source="ps_disguise" target="dr_feint"><data key="relation">encompasses</data></edge>
+<edge id="e347" source="rc_cushion" target="rc_inside"><data key="relation">encompasses</data></edge>
+<edge id="e348" source="rc_directional" target="rc_cushion"><data key="relation">encompasses</data></edge>
+<edge id="e349" source="rc_directional" target="dr_close"><data key="relation">encompasses</data></edge>
+<edge id="e350" source="rc_halfturn" target="rc_directional"><data key="relation">encompasses</data></edge>
+<edge id="e351" source="rc_halfturn" target="aw_scan"><data key="relation">encompasses</data></edge>
+<edge id="e352" source="rc_pressure" target="rc_halfturn"><data key="relation">encompasses</data></edge>
+<edge id="e353" source="rc_pressure" target="dr_shield"><data key="relation">encompasses</data></edge>
+<edge id="e354" source="rc_holdup" target="rc_pressure"><data key="relation">encompasses</data></edge>
+<edge id="e355" source="rc_holdup" target="rc_chest"><data key="relation">encompasses</data></edge>
+<edge id="e356" source="rc_chest" target="rc_thigh"><data key="relation">encompasses</data></edge>
+<edge id="e357" source="rc_chest" target="aw_flight"><data key="relation">encompasses</data></edge>
+<edge id="e358" source="rc_layoff" target="rc_cushion"><data key="relation">encompasses</data></edge>
+<edge id="e359" source="rc_layoff" target="ps_inside"><data key="relation">encompasses</data></edge>
+<edge id="e360" source="dr_speed" target="dr_close"><data key="relation">encompasses</data></edge>
+<edge id="e361" source="dr_speed" target="mv_accel"><data key="relation">encompasses</data></edge>
+<edge id="e362" source="dr_headup" target="dr_close"><data key="relation">encompasses</data></edge>
+<edge id="e363" source="dr_headup" target="aw_scan"><data key="relation">encompasses</data></edge>
+<edge id="e364" source="dr_pace" target="dr_speed"><data key="relation">encompasses</data></edge>
+<edge id="e365" source="dr_direction" target="dr_close"><data key="relation">encompasses</data></edge>
+<edge id="e366" source="dr_feint" target="dr_direction"><data key="relation">encompasses</data></edge>
+<edge id="e367" source="dr_1v1" target="dr_direction"><data key="relation">encompasses</data></edge>
+<edge id="e368" source="dr_shield" target="dr_close"><data key="relation">encompasses</data></edge>
+<edge id="e369" source="dr_escape" target="dr_shield"><data key="relation">encompasses</data></edge>
+<edge id="e370" source="dr_escape" target="bm_turn_inside"><data key="relation">encompasses</data></edge>
+<edge id="e371" source="dr_escape" target="bm_turn_outside"><data key="relation">encompasses</data></edge>
+<edge id="e372" source="dr_escape" target="dr_headup"><data key="relation">encompasses</data></edge>
+<edge id="e373" source="dr_carry_lines" target="dr_speed"><data key="relation">encompasses</data></edge>
+<edge id="e374" source="dr_carry_lines" target="dr_headup"><data key="relation">encompasses</data></edge>
+<edge id="e375" source="sh_firsttime" target="sh_placement"><data key="relation">encompasses</data></edge>
+<edge id="e376" source="sh_firsttime" target="ps_onetouch"><data key="relation">encompasses</data></edge>
+<edge id="e377" source="sh_curl" target="sh_placement"><data key="relation">encompasses</data></edge>
+<edge id="e378" source="sh_curl" target="sh_instep"><data key="relation">encompasses</data></edge>
+<edge id="e379" source="sh_1v1" target="sh_placement"><data key="relation">encompasses</data></edge>
+<edge id="e380" source="sh_1v1" target="dr_speed"><data key="relation">encompasses</data></edge>
+<edge id="e381" source="sh_1v1" target="aw_decision"><data key="relation">encompasses</data></edge>
+<edge id="e382" source="sh_long" target="sh_instep"><data key="relation">encompasses</data></edge>
+<edge id="e383" source="sh_long" target="sh_curl"><data key="relation">encompasses</data></edge>
+<edge id="e384" source="sh_freekick" target="sh_curl"><data key="relation">encompasses</data></edge>
+<edge id="e385" source="sh_freekick" target="sh_long"><data key="relation">encompasses</data></edge>
+<edge id="e386" source="sh_penalty" target="sh_placement"><data key="relation">encompasses</data></edge>
+<edge id="e387" source="sh_volley" target="sh_instep"><data key="relation">encompasses</data></edge>
+<edge id="e388" source="sh_volley" target="rc_aerial_foot"><data key="relation">encompasses</data></edge>
+<edge id="e389" source="sh_header" target="hd_power"><data key="relation">encompasses</data></edge>
+<edge id="e390" source="sh_header" target="hd_jump"><data key="relation">encompasses</data></edge>
+<edge id="e391" source="hd_defensive" target="hd_jump"><data key="relation">encompasses</data></edge>
+<edge id="e392" source="hd_defensive" target="hd_power"><data key="relation">encompasses</data></edge>
+<edge id="e393" source="hd_duel" target="hd_jump"><data key="relation">encompasses</data></edge>
+<edge id="e394" source="df_show" target="df_jockey"><data key="relation">encompasses</data></edge>
+<edge id="e395" source="df_show" target="df_approach"><data key="relation">encompasses</data></edge>
+<edge id="e396" source="df_1v1" target="df_jockey"><data key="relation">encompasses</data></edge>
+<edge id="e397" source="df_1v1" target="df_timing"><data key="relation">encompasses</data></edge>
+<edge id="e398" source="df_1v1" target="df_poke"><data key="relation">encompasses</data></edge>
+<edge id="e399" source="df_timing" target="df_jockey"><data key="relation">encompasses</data></edge>
+<edge id="e400" source="df_slide" target="df_timing"><data key="relation">encompasses</data></edge>
+<edge id="e401" source="df_slide" target="df_block"><data key="relation">encompasses</data></edge>
+<edge id="e402" source="df_clear" target="hd_defensive"><data key="relation">encompasses</data></edge>
+<edge id="e403" source="df_clear" target="sh_instep"><data key="relation">encompasses</data></edge>
+<edge id="e404" source="gk_dive" target="gk_wcatch"><data key="relation">encompasses</data></edge>
+<edge id="e405" source="gk_parry" target="gk_dive"><data key="relation">encompasses</data></edge>
+<edge id="e406" source="gk_1v1" target="gk_angles"><data key="relation">encompasses</data></edge>
+<edge id="e407" source="gk_1v1" target="gk_collapse"><data key="relation">encompasses</data></edge>
+<edge id="e408" source="gk_highball" target="gk_wcatch"><data key="relation">encompasses</data></edge>
+<edge id="e409" source="gk_sweeper" target="gk_feet"><data key="relation">encompasses</data></edge>
+<edge id="e410" source="gk_sweeper" target="gk_angles"><data key="relation">encompasses</data></edge>
+<edge id="e411" source="gk_penalty" target="gk_dive"><data key="relation">encompasses</data></edge>
+<edge id="e412" source="gk_command" target="gk_angles"><data key="relation">encompasses</data></edge>
+<edge id="e413" source="ta_onside" target="ta_offball"><data key="relation">encompasses</data></edge>
+<edge id="e414" source="ta_overlap" target="ta_offball"><data key="relation">encompasses</data></edge>
+<edge id="e415" source="ta_thirdman" target="ta_offball"><data key="relation">encompasses</data></edge>
+<edge id="e416" source="ta_thirdman" target="ps_wall"><data key="relation">encompasses</data></edge>
+<edge id="e417" source="ta_combination" target="ps_wall"><data key="relation">encompasses</data></edge>
+<edge id="e418" source="ta_combination" target="ps_takeover"><data key="relation">encompasses</data></edge>
+<edge id="e419" source="ta_box" target="ta_offball"><data key="relation">encompasses</data></edge>
+<edge id="e420" source="tm_possession" target="ta_support"><data key="relation">encompasses</data></edge>
+<edge id="e421" source="tm_possession" target="ps_onetouch"><data key="relation">encompasses</data></edge>
+<edge id="e422" source="tm_possession" target="rc_halfturn"><data key="relation">encompasses</data></edge>
+<edge id="e423" source="tm_buildup" target="tm_possession"><data key="relation">encompasses</data></edge>
+<edge id="e424" source="tm_buildup" target="ps_pressure"><data key="relation">encompasses</data></edge>
+<edge id="e425" source="tm_buildup" target="gk_feet"><data key="relation">encompasses</data></edge>
+<edge id="e426" source="tm_press" target="tm_compact"><data key="relation">encompasses</data></edge>
+<edge id="e427" source="tm_press" target="df_approach"><data key="relation">encompasses</data></edge>
+<edge id="e428" source="tm_counterpress" target="tm_press"><data key="relation">encompasses</data></edge>
+<edge id="e429" source="tm_counterpress" target="tm_transition"><data key="relation">encompasses</data></edge>
+<edge id="e430" source="tm_counter" target="tm_transition"><data key="relation">encompasses</data></edge>
+<edge id="e431" source="tm_counter" target="dr_speed"><data key="relation">encompasses</data></edge>
+<edge id="e432" source="tm_counter" target="ps_through"><data key="relation">encompasses</data></edge>
+<edge id="e433" source="tm_overload" target="tm_possession"><data key="relation">encompasses</data></edge>
+<edge id="e434" source="tm_compact" target="tm_cover"><data key="relation">encompasses</data></edge>
+<edge id="e435" source="tm_backline" target="tm_compact"><data key="relation">encompasses</data></edge>
+<edge id="e436" source="tm_lowblock" target="tm_compact"><data key="relation">encompasses</data></edge>
+<edge id="e437" source="tm_lowblock" target="df_blockshot"><data key="relation">encompasses</data></edge>
+<edge id="e438" source="sp_corner_attack" target="ta_box"><data key="relation">encompasses</data></edge>
+<edge id="e439" source="sp_corner_attack" target="sh_header"><data key="relation">encompasses</data></edge>
+<edge id="e440" source="sp_corner_attack" target="sp_corner_delivery"><data key="relation">encompasses</data></edge>
+<edge id="e441" source="sp_corner_defend" target="hd_defensive"><data key="relation">encompasses</data></edge>
+<edge id="e442" source="sp_corner_defend" target="gk_command"><data key="relation">encompasses</data></edge>
+<edge id="e443" source="sp_corner_delivery" target="ps_cross"><data key="relation">encompasses</data></edge>
+<edge id="e444" source="ta_create_space" target="ta_offball"><data key="relation">encompasses</data></edge>
+<edge id="e445" source="mv_rsa" target="mv_accel"><data key="relation">encompasses</data></edge>
+<edge id="e446" source="mv_rsa" target="mv_endurance"><data key="relation">encompasses</data></edge>
+<edge id="e447" source="ps_double" target="ps_wall"><data key="relation">encompasses</data></edge>
+<edge id="e448" source="ps_takeover" target="dr_close"><data key="relation">encompasses</data></edge>
+<edge id="e449" source="sh_acrobatic" target="sh_volley"><data key="relation">encompasses</data></edge>
+<edge id="e450" source="hd_diving" target="hd_power"><data key="relation">encompasses</data></edge>
+<edge id="e451" source="df_track" target="df_marking"><data key="relation">encompasses</data></edge>
 </graph></graphml>

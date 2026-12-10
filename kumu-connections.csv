@@ -9,7 +9,7 @@ Balance & body control,Jumping & landing,prerequisite,directed
 Running technique,Aerobic endurance,prerequisite,directed
 Acceleration,Repeated sprint ability,prerequisite,directed
 Aerobic endurance,Repeated sprint ability,prerequisite,directed
-Foot-eye coordination,Foot surfaces,prerequisite,directed
+Balance & body control,Foot surfaces,prerequisite,directed
 Foot surfaces,Toe taps & sole rolls,prerequisite,directed
 Balance & body control,Toe taps & sole rolls,prerequisite,directed
 Toe taps & sole rolls,Inside–outside touches,prerequisite,directed
@@ -35,7 +35,6 @@ Scanning (checking shoulders),Dribbling with head up,prerequisite,directed
 Running with the ball,Change of pace,prerequisite,directed
 Close-control dribbling,Change of direction with ball,prerequisite,directed
 Agility & change of direction,Change of direction with ball,prerequisite,directed
-Inside hook turn,Change of direction with ball,prerequisite,directed
 Change of direction with ball,Body feint / shoulder drop,prerequisite,directed
 Body feint / shoulder drop,Step-over (dribbling move),prerequisite,directed
 Step-over turn,Step-over (dribbling move),prerequisite,directed
@@ -44,8 +43,8 @@ Body feint / shoulder drop,Elastico (flip-flap),prerequisite,directed
 Inside–outside touches,Elastico (flip-flap),prerequisite,directed
 Body feint / shoulder drop,La croqueta,prerequisite,directed
 Two-footedness,La croqueta,prerequisite,directed
-Body feint / shoulder drop,Beating a defender 1v1,prerequisite,directed
-Change of pace,Beating a defender 1v1,prerequisite,directed
+Change of direction with ball,Beating a defender 1v1,prerequisite,directed
+Acceleration,Beating a defender 1v1,prerequisite,directed
 Close-control dribbling,Shielding the ball,prerequisite,directed
 Core & body strength,Shielding the ball,prerequisite,directed
 Shielding the ball,Dribbling out of pressure,prerequisite,directed
@@ -85,7 +84,6 @@ Two-footedness,Weak-foot passing,prerequisite,directed
 Pass weight,One-touch passing,prerequisite,directed
 Cushioned touch,One-touch passing,prerequisite,directed
 One-touch passing,Wall pass (give-and-go),prerequisite,directed
-"Creating space (check away, check back)",Wall pass (give-and-go),prerequisite,directed
 Passing accuracy,Driven pass (laces),prerequisite,directed
 Foot surfaces,Driven pass (laces),prerequisite,directed
 Passing accuracy,Lofted pass,prerequisite,directed
@@ -98,7 +96,6 @@ Reading teammates' runs,Through ball,prerequisite,directed
 Lofted pass,Switching play,prerequisite,directed
 Scanning (checking shoulders),Switching play,prerequisite,directed
 Driven pass (laces),Crossing,prerequisite,directed
-Lofted pass,Crossing,prerequisite,directed
 Running with the ball,Crossing,prerequisite,directed
 Short pass – inside of foot,Cut-back,prerequisite,directed
 Running with the ball,Cut-back,prerequisite,directed
@@ -110,7 +107,7 @@ Through ball,Line-breaking pass,prerequisite,directed
 Lines & half-spaces,Line-breaking pass,prerequisite,directed
 One-touch passing,Passing under pressure,prerequisite,directed
 Receiving on the half-turn,Passing under pressure,prerequisite,directed
-Passing accuracy,Placement shot (side-foot),prerequisite,directed
+Short pass – inside of foot,Placement shot (side-foot),prerequisite,directed
 Driven pass (laces),Instep drive (laces),prerequisite,directed
 Balance & body control,Instep drive (laces),prerequisite,directed
 Placement shot (side-foot),First-time finish,prerequisite,directed
@@ -135,7 +132,6 @@ Jumping header,Attacking header,prerequisite,directed
 Judging ball flight,Attacking header,prerequisite,directed
 Placement shot (side-foot),Penalty kick,prerequisite,directed
 Instep drive (laces),Penalty kick,prerequisite,directed
-Composure under pressure,Penalty kick,prerequisite,directed
 Curled finish,Direct free kick,prerequisite,directed
 Long-range shooting,Direct free kick,prerequisite,directed
 Judging ball flight,Heading technique,prerequisite,directed
@@ -159,7 +155,6 @@ Jockeying,Showing one way,prerequisite,directed
 Closing down,Showing one way,prerequisite,directed
 Jockeying,Poke tackle,prerequisite,directed
 Defensive stance,Block tackle,prerequisite,directed
-Core & body strength,Block tackle,prerequisite,directed
 Fouls & fair challenges,Block tackle,prerequisite,directed
 Jockeying,Tackle timing,prerequisite,directed
 Reading body cues,Tackle timing,prerequisite,directed
@@ -173,43 +168,43 @@ Defensive stance,Physical duel / shoulder charge,prerequisite,directed
 Fouls & fair challenges,Physical duel / shoulder charge,prerequisite,directed
 Repeated sprint ability,Recovery run,prerequisite,directed
 Scanning (checking shoulders),Recovery run,prerequisite,directed
-Showing one way,1v1 defending,prerequisite,directed
+Jockeying,1v1 defending,prerequisite,directed
 Tackle timing,1v1 defending,prerequisite,directed
 Poke tackle,1v1 defending,prerequisite,directed
 Defensive stance,Marking (goal-side),prerequisite,directed
 Scanning (checking shoulders),Marking (goal-side),prerequisite,directed
 Defensive stance,Blocking shots & crosses,prerequisite,directed
 Tackle timing,Blocking shots & crosses,prerequisite,directed
-Courage in challenges,Blocking shots & crosses,prerequisite,directed
 Instep drive (laces),Clearances,prerequisite,directed
 Defensive header,Clearances,prerequisite,directed
 "Decision-making: pass, dribble or shoot",Clearances,prerequisite,directed
 Balance & body control,GK set position,prerequisite,directed
-GK set position,W / contour catch,prerequisite,directed
-Foot-eye coordination,W / contour catch,prerequisite,directed
+GK set position,Catching (diamond & W grip),prerequisite,directed
+Foot-eye coordination,Catching (diamond & W grip),prerequisite,directed
 GK set position,Scoop catch (low balls),prerequisite,directed
 GK set position,GK footwork,prerequisite,directed
 Agility & change of direction,GK footwork,prerequisite,directed
 GK footwork,Positioning & angles,prerequisite,directed
-W / contour catch,Collapse dive,prerequisite,directed
+Catching (diamond & W grip),Collapse dive,prerequisite,directed
 Scoop catch (low balls),Collapse dive,prerequisite,directed
-Collapse dive,Extension dive,prerequisite,directed
+Catching (diamond & W grip),Extension dive,prerequisite,directed
+Scoop catch (low balls),Extension dive,prerequisite,directed
 Jumping & landing,Extension dive,prerequisite,directed
 Extension dive,Parrying & deflecting,prerequisite,directed
-W / contour catch,Claiming crosses & high balls,prerequisite,directed
+Catching (diamond & W grip),Claiming crosses & high balls,prerequisite,directed
 Jumping & landing,Claiming crosses & high balls,prerequisite,directed
 Judging ball flight,Claiming crosses & high balls,prerequisite,directed
-Claiming crosses & high balls,Punching,prerequisite,directed
+Catching (diamond & W grip),Punching,prerequisite,directed
+Jumping & landing,Punching,prerequisite,directed
 Positioning & angles,Smothering 1v1s,prerequisite,directed
 Collapse dive,Smothering 1v1s,prerequisite,directed
 Courage in challenges,Smothering 1v1s,prerequisite,directed
-W / contour catch,Throw & roll distribution,prerequisite,directed
-Lofted pass,"Goal kicks, punts & drop-kicks",prerequisite,directed
+Catching (diamond & W grip),Throw & roll distribution,prerequisite,directed
 Instep drive (laces),"Goal kicks, punts & drop-kicks",prerequisite,directed
 Short pass – inside of foot,Playing with the feet,prerequisite,directed
 Directional first touch,Playing with the feet,prerequisite,directed
 Scanning (checking shoulders),Playing with the feet,prerequisite,directed
-Claiming crosses & high balls,Commanding the box,prerequisite,directed
+Positioning & angles,Commanding the box,prerequisite,directed
 Communication,Commanding the box,prerequisite,directed
 Extension dive,Penalty saving,prerequisite,directed
 Reading body cues,Penalty saving,prerequisite,directed
@@ -223,17 +218,15 @@ Scanning (checking shoulders),Reading teammates' runs,prerequisite,directed
 Recognising space,Reading teammates' runs,prerequisite,directed
 Reading body cues,Anticipation,prerequisite,directed
 Judging ball flight,Anticipation,prerequisite,directed
-Scanning (checking shoulders),"Decision-making: pass, dribble or shoot",prerequisite,directed
-Recognising space,"Decision-making: pass, dribble or shoot",prerequisite,directed
-Passing accuracy,"Decision-making: pass, dribble or shoot",prerequisite,directed
 Close-control dribbling,"Decision-making: pass, dribble or shoot",prerequisite,directed
+Short pass – inside of foot,"Decision-making: pass, dribble or shoot",prerequisite,directed
 Placement shot (side-foot),"Decision-making: pass, dribble or shoot",prerequisite,directed
 Recognising space,Support angles,prerequisite,directed
 Short pass – inside of foot,Support angles,prerequisite,directed
-Recognising space,"Creating space (check away, check back)",prerequisite,directed
-Agility & change of direction,"Creating space (check away, check back)",prerequisite,directed
-"Creating space (check away, check back)",Off-the-ball runs,prerequisite,directed
-Reading body cues,Off-the-ball runs,prerequisite,directed
+Off-the-ball runs,"Checking runs (check away, check back)",prerequisite,directed
+Reading body cues,"Checking runs (check away, check back)",prerequisite,directed
+Recognising space,Off-the-ball runs,prerequisite,directed
+Agility & change of direction,Off-the-ball runs,prerequisite,directed
 Off-the-ball runs,Timing runs to stay onside,prerequisite,directed
 Offside law,Timing runs to stay onside,prerequisite,directed
 Support angles,Width & depth,prerequisite,directed
@@ -244,8 +237,7 @@ Wall pass (give-and-go),Third-man runs,prerequisite,directed
 Off-the-ball runs,Movement in the box,prerequisite,directed
 Judging ball flight,Movement in the box,prerequisite,directed
 Wall pass (give-and-go),Combination play,prerequisite,directed
-Overlap & underlap,Combination play,prerequisite,directed
-Third-man runs,Combination play,prerequisite,directed
+Take-over,Combination play,prerequisite,directed
 Basic laws of the game,Positions & roles,prerequisite,directed
 Positions & roles,Formations,prerequisite,directed
 Width & depth,Formations,prerequisite,directed
@@ -257,6 +249,7 @@ Off-the-ball runs,Principles of attack,prerequisite,directed
 Jockeying,Principles of defence,prerequisite,directed
 Marking (goal-side),Principles of defence,prerequisite,directed
 Principles of defence,Cover & balance,prerequisite,directed
+1v1 defending,Cover & balance,prerequisite,directed
 Cover & balance,Compactness & shape,prerequisite,directed
 Formations,Compactness & shape,prerequisite,directed
 Compactness & shape,Back-line unit & offside trap,prerequisite,directed
@@ -286,8 +279,7 @@ Off-the-ball runs,Counter-attacking,prerequisite,directed
 Transitions,Counter-pressing,prerequisite,directed
 Pressing & pressing triggers,Counter-pressing,prerequisite,directed
 Keeping possession,Overloads & superiority,prerequisite,directed
-Third-man runs,Overloads & superiority,prerequisite,directed
-Lines & half-spaces,Overloads & superiority,prerequisite,directed
+Reading numbers up and down,Overloads & superiority,prerequisite,directed
 Transitions,Game management,prerequisite,directed
 Low-block defending,Game management,prerequisite,directed
 Keeping possession,Game management,prerequisite,directed
@@ -302,13 +294,33 @@ Zonal vs man marking,Defending corners,prerequisite,directed
 Defensive header,Defending corners,prerequisite,directed
 Commanding the box,Defending corners,prerequisite,directed
 Pass weight,Free-kick routines,prerequisite,directed
-Off-the-ball runs,Free-kick routines,prerequisite,directed
+Basic laws of the game,Free-kick routines,prerequisite,directed
 Positioning & angles,Defending free kicks (the wall),prerequisite,directed
 Communication,Defending free kicks (the wall),prerequisite,directed
 Concentration,Composure under pressure,prerequisite,directed
 Communication,Leadership & organising,prerequisite,directed
 Composure under pressure,Leadership & organising,prerequisite,directed
 Formations,Leadership & organising,prerequisite,directed
+Running technique,Warm-up & cool-down routine,prerequisite,directed
+Aerobic endurance,"Recovery, sleep & nutrition",prerequisite,directed
+Close-control dribbling,Take-over,prerequisite,directed
+Support angles,Take-over,prerequisite,directed
+Wall pass (give-and-go),Double pass,prerequisite,directed
+Outside-of-foot pass,Heel & flick passes,prerequisite,directed
+Directional first touch,Dummy (letting the ball run),prerequisite,directed
+Body feint / shoulder drop,Dummy (letting the ball run),prerequisite,directed
+Volley,Scissor & bicycle kicks,prerequisite,directed
+Jumping & landing,Scissor & bicycle kicks,prerequisite,directed
+Power & direction heading,Diving header,prerequisite,directed
+Marking (goal-side),Tracking runners,prerequisite,directed
+Repeated sprint ability,Tracking runners,prerequisite,directed
+GK set position,Recovering to the set position,prerequisite,directed
+Recognising space,Reading numbers up and down,prerequisite,directed
+Formations,Switching systems in a game,prerequisite,directed
+Compactness & shape,Switching systems in a game,prerequisite,directed
+Concentration,Reviewing your own game,prerequisite,directed
+Composure under pressure,"Goal setting, imagery & self-talk",prerequisite,directed
+Concentration,"Goal setting, imagery & self-talk",prerequisite,directed
 Passing accuracy,Short pass – inside of foot,encompasses,directed
 Pass weight,Passing accuracy,encompasses,directed
 Weak-foot passing,Short pass – inside of foot,encompasses,directed
@@ -316,7 +328,6 @@ Weak-foot passing,Two-footedness,encompasses,directed
 One-touch passing,Pass weight,encompasses,directed
 One-touch passing,Cushioned touch,encompasses,directed
 Wall pass (give-and-go),One-touch passing,encompasses,directed
-Wall pass (give-and-go),"Creating space (check away, check back)",encompasses,directed
 Driven pass (laces),Passing accuracy,encompasses,directed
 Lofted pass,Passing accuracy,encompasses,directed
 Chip pass,Lofted pass,encompasses,directed
@@ -325,7 +336,6 @@ Through ball,Reading teammates' runs,encompasses,directed
 Switching play,Lofted pass,encompasses,directed
 Switching play,Scanning (checking shoulders),encompasses,directed
 Crossing,Driven pass (laces),encompasses,directed
-Crossing,Lofted pass,encompasses,directed
 Crossing,Running with the ball,encompasses,directed
 Cut-back,Short pass – inside of foot,encompasses,directed
 Cut-back,Running with the ball,encompasses,directed
@@ -355,10 +365,8 @@ Dribbling with head up,Close-control dribbling,encompasses,directed
 Dribbling with head up,Scanning (checking shoulders),encompasses,directed
 Change of pace,Running with the ball,encompasses,directed
 Change of direction with ball,Close-control dribbling,encompasses,directed
-Change of direction with ball,Inside hook turn,encompasses,directed
 Body feint / shoulder drop,Change of direction with ball,encompasses,directed
-Beating a defender 1v1,Body feint / shoulder drop,encompasses,directed
-Beating a defender 1v1,Change of pace,encompasses,directed
+Beating a defender 1v1,Change of direction with ball,encompasses,directed
 Shielding the ball,Close-control dribbling,encompasses,directed
 Dribbling out of pressure,Shielding the ball,encompasses,directed
 Dribbling out of pressure,Inside hook turn,encompasses,directed
@@ -387,7 +395,7 @@ Defensive header,Power & direction heading,encompasses,directed
 Aerial duel,Jumping header,encompasses,directed
 Showing one way,Jockeying,encompasses,directed
 Showing one way,Closing down,encompasses,directed
-1v1 defending,Showing one way,encompasses,directed
+1v1 defending,Jockeying,encompasses,directed
 1v1 defending,Tackle timing,encompasses,directed
 1v1 defending,Poke tackle,encompasses,directed
 Tackle timing,Jockeying,encompasses,directed
@@ -395,23 +403,21 @@ Slide tackle,Tackle timing,encompasses,directed
 Slide tackle,Block tackle,encompasses,directed
 Clearances,Defensive header,encompasses,directed
 Clearances,Instep drive (laces),encompasses,directed
-Extension dive,Collapse dive,encompasses,directed
+Extension dive,Catching (diamond & W grip),encompasses,directed
 Parrying & deflecting,Extension dive,encompasses,directed
 Smothering 1v1s,Positioning & angles,encompasses,directed
 Smothering 1v1s,Collapse dive,encompasses,directed
-Claiming crosses & high balls,W / contour catch,encompasses,directed
+Claiming crosses & high balls,Catching (diamond & W grip),encompasses,directed
 Sweeper-keeper,Playing with the feet,encompasses,directed
 Sweeper-keeper,Positioning & angles,encompasses,directed
 Penalty saving,Extension dive,encompasses,directed
-Commanding the box,Claiming crosses & high balls,encompasses,directed
-Off-the-ball runs,"Creating space (check away, check back)",encompasses,directed
+Commanding the box,Positioning & angles,encompasses,directed
 Timing runs to stay onside,Off-the-ball runs,encompasses,directed
 Overlap & underlap,Off-the-ball runs,encompasses,directed
 Third-man runs,Off-the-ball runs,encompasses,directed
 Third-man runs,Wall pass (give-and-go),encompasses,directed
 Combination play,Wall pass (give-and-go),encompasses,directed
-Combination play,Overlap & underlap,encompasses,directed
-Combination play,Third-man runs,encompasses,directed
+Combination play,Take-over,encompasses,directed
 Movement in the box,Off-the-ball runs,encompasses,directed
 Keeping possession,Support angles,encompasses,directed
 Keeping possession,One-touch passing,encompasses,directed
@@ -427,7 +433,6 @@ Counter-attacking,Transitions,encompasses,directed
 Counter-attacking,Running with the ball,encompasses,directed
 Counter-attacking,Through ball,encompasses,directed
 Overloads & superiority,Keeping possession,encompasses,directed
-Overloads & superiority,Third-man runs,encompasses,directed
 Compactness & shape,Cover & balance,encompasses,directed
 Back-line unit & offside trap,Compactness & shape,encompasses,directed
 Low-block defending,Compactness & shape,encompasses,directed
@@ -438,5 +443,11 @@ Attacking corners,Corner delivery,encompasses,directed
 Defending corners,Defensive header,encompasses,directed
 Defending corners,Commanding the box,encompasses,directed
 Corner delivery,Crossing,encompasses,directed
+"Checking runs (check away, check back)",Off-the-ball runs,encompasses,directed
 Repeated sprint ability,Acceleration,encompasses,directed
 Repeated sprint ability,Aerobic endurance,encompasses,directed
+Double pass,Wall pass (give-and-go),encompasses,directed
+Take-over,Close-control dribbling,encompasses,directed
+Scissor & bicycle kicks,Volley,encompasses,directed
+Diving header,Power & direction heading,encompasses,directed
+Tracking runners,Marking (goal-side),encompasses,directed
