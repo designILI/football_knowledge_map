@@ -51,6 +51,7 @@ const MODES = {
   duel:     { name: 'Duel', icon: 'bolt', blurb: 'Two players, same defence, same conditions. Most stars wins.', rules: { attempts: 1, touches: 3, clock: 40, stars: [{ goals: 1 }, { goals: 1, maxTouches: 2 }, { goals: 1, minPasses: 1, maxTouches: 2 }] } },
   war:      { name: 'Team Match', icon: 'shield', blurb: 'Your team against another team. Pool your stars.', rules: { attempts: 2, touches: 4, stars: [{ goals: 1 }, { goals: 2 }, { goals: 2, maxTouches: 2 }] } },
   raid:     { name: 'Team Quest', icon: 'castle', blurb: 'Everyone attacks one big castle together. Every goal counts.', rules: { attempts: 3, touches: 5, budget: 16, maxPieces: 7 } },
+  tour:     { name: 'World Tour', icon: 'plane', blurb: 'Travel to football countries. Win local matches, collect stamps and kits.', rules: { attempts: 3, touches: 4 } },
   practice: { name: 'Try my defence', icon: 'wall', blurb: 'Try to beat your own defence.', rules: {} }
 };
 
@@ -102,6 +103,43 @@ function botDefence(seed, level, rng) {
   return { keeper, pieces };
 }
 
+/* World Tour: places to travel to. Each place is a ruleset layer plus a pitch look, three
+   local matches (bot defence levels) and the real skills its football style is known for.
+   Tickets need stickers (real practice) and coins. Win all three matches for a passport stamp. */
+const PLACES = [
+  { id: 'park', name: 'Local park', country: 'Home', flag: ['#1f9d55', '#ffc93c'], seed: 11, need: 0, ticket: 0,
+    blurb: 'Jumpers for goalposts. Every great player started somewhere like this.', look: { g1: '#2f8f3e', g2: '#2a8438', line: '#ffffffaa', surface: 'Park grass' },
+    focus: ['Ball mastery'], kit: null, rules: {}, matches: [{ n: 'The kids next door', lv: 0 }, { n: 'Park regulars', lv: 1 }, { n: 'Sunday league dads', lv: 1 }] },
+  { id: 'town', name: 'Town club', country: 'Home', flag: ['#3d8bff', '#fff'], seed: 23, need: 10, ticket: 60,
+    blurb: 'Your first proper club pitch, with nets, corner flags and a few parents cheering.', look: { g1: '#1f7a3c', g2: '#1b6e35', line: '#ffffffcc', surface: 'Club grass' },
+    focus: ['Passing', 'Receiving'], kit: null, rules: {}, matches: [{ n: 'Riverside Rovers U12', lv: 1 }, { n: 'Northgate United', lv: 2 }, { n: 'Meadow Park', lv: 2 }] },
+  { id: 'city', name: 'City stadium', country: 'Home', flag: ['#221d42', '#ffc93c'], seed: 37, need: 25, ticket: 120,
+    blurb: 'Floodlights and a real crowd. The keepers here react quicker.', look: { g1: '#18663a', g2: '#145a33', line: '#ffffff', surface: 'Stadium turf under lights' },
+    focus: ['Shooting'], kit: null, rules: { keeper: { line: { react: 0.2 }, sweeper: { react: 0.25 } } }, matches: [{ n: 'City Academy', lv: 2 }, { n: 'Harbour City', lv: 3 }, { n: 'Stonebridge FC', lv: 3 }] },
+  { id: 'rio', name: 'Rio de Janeiro', country: 'Brazil', flag: ['#ffd400', '#1f9d55'], seed: 41, need: 40, ticket: 200,
+    blurb: 'Beach football on the sand, where Brazil learns tricks, flair and close control. The ball rolls slower on sand.', look: { g1: '#ecd29a', g2: '#e3c788', line: '#ffffffdd', surface: 'Beach sand' },
+    focus: ['Dribbling', 'Ball mastery'], kit: 'k_rio', rules: { ball: { roll: 3.2 } }, matches: [{ n: 'Copacabana Sand', lv: 2 }, { n: 'Ipanema Waves', lv: 3 }, { n: 'Sugarloaf Stars', lv: 4 }] },
+  { id: 'ams', name: 'Amsterdam', country: 'Netherlands', flag: ['#ff6b35', '#fff'], seed: 53, need: 55, ticket: 250,
+    blurb: 'Home of total football: everyone passes, everyone moves. Passes are worth extra here.', look: { g1: '#22844a', g2: '#1d7741', line: '#ffffffcc', surface: 'Canal-side grass' },
+    focus: ['Passing', 'Movement'], kit: 'k_ams', rules: { score: { pass: 400 } }, matches: [{ n: 'Canal Kickers', lv: 3 }, { n: 'Windmill FC', lv: 3 }, { n: 'Tulip Total', lv: 4 }] },
+  { id: 'bcn', name: 'Barcelona', country: 'Spain', flag: ['#d42a2a', '#ffc93c'], seed: 67, need: 70, ticket: 300,
+    blurb: 'Rondos and quick passing in tight spaces. You get more touches but less time.', look: { g1: '#2b8a47', g2: '#257d40', line: '#ffffffcc', surface: 'Training pitch' },
+    focus: ['Receiving', 'Passing'], kit: 'k_bcn', rules: { touches: 6, clock: 75 }, matches: [{ n: 'Rondo Masters', lv: 3 }, { n: 'Mediterranean FC', lv: 4 }, { n: 'Ramblas United', lv: 4 }] },
+  { id: 'mun', name: 'Munich', country: 'Germany', flag: ['#221d42', '#fff'], seed: 79, need: 85, ticket: 350,
+    blurb: 'Fit, organised and pressing hard. Their pressers sprint faster, so move the ball quickly.', look: { g1: '#1d7a3a', g2: '#186d33', line: '#ffffffdd', surface: 'Cold, firm grass' },
+    focus: ['Defending', 'Movement'], kit: 'k_mun', rules: { def: { press: { speed: 3.6 } } }, matches: [{ n: 'Alpine Athletic', lv: 3 }, { n: 'Bavaria Press', lv: 4 }, { n: 'Isar Eleven', lv: 5 }] },
+  { id: 'tok', name: 'Tokyo', country: 'Japan', flag: ['#fff', '#d42a2a'], seed: 83, need: 100, ticket: 400,
+    blurb: 'Precise technique and respect for everyone on the pitch. The goals are a little smaller.', look: { g1: '#2a8c55', g2: '#24804d', line: '#ffffff', surface: 'Rooftop pitch' },
+    focus: ['Ball mastery', 'Social'], kit: 'k_tok', rules: { goal: { w: 6.8 } }, matches: [{ n: 'Shibuya Samurai', lv: 3 }, { n: 'Cherry Blossom FC', lv: 4 }, { n: 'Rising Sun', lv: 5 }] },
+  { id: 'bue', name: 'Buenos Aires', country: 'Argentina', flag: ['#7cc4f2', '#fff'], seed: 97, need: 120, ticket: 450,
+    blurb: 'Street football in the potrero: concrete, fast and full of nerve. The ball zips along.', look: { g1: '#8d8f96', g2: '#83858c', line: '#ffffffaa', surface: 'Street concrete' },
+    focus: ['Dribbling', 'Mental'], kit: 'k_bue', rules: { ball: { roll: 1.6 } }, matches: [{ n: 'Barrio Ballers', lv: 4 }, { n: 'Tango Street', lv: 4 }, { n: 'La Boca Cage', lv: 5 }] },
+  { id: 'lon', name: 'London', country: 'England', flag: ['#fff', '#3d8bff'], seed: 101, need: 140, ticket: 500,
+    blurb: 'Wind, rain and big crowds. A crosswind pushes the ball, so aim with care.', look: { g1: '#1c6f39', g2: '#176231', line: '#ffffffcc', surface: 'Rainy grass' },
+    focus: ['Heading', 'Set pieces'], kit: 'k_lon', rules: { wind: 1.2 }, matches: [{ n: 'Thames Tigers', lv: 4 }, { n: 'Fog Town FC', lv: 5 }, { n: 'Big Smoke United', lv: 5 }] }
+];
+const tourDefence = (pl, i, rng) => botDefence(pl.seed * 10 + i, pl.matches[i].lv, rng);
+
 /* Co-op raid: a weekly capital with three districts, each needing a number of team goals. */
 function raidFor(weekKey, rng) {
   const s = parseInt(weekKey.replace(/\D/g, ''), 10) || 1;
@@ -114,6 +152,6 @@ function raidFor(weekKey, rng) {
 
 const LEAGUES = [[0, 'Bronze league', '#c47a3a'], [100, 'Silver league', '#9aabb6'], [300, 'Gold league', '#f0bd22'], [600, 'Champions league', '#b23fd6']];
 
-const Rules = { BASE, UNLOCKS, MODES, EVENTS, activeEvents, LEVELS, BOT_NAMES, botDefence, raidFor, LEAGUES };
+const Rules = { BASE, UNLOCKS, MODES, EVENTS, activeEvents, LEVELS, BOT_NAMES, botDefence, raidFor, LEAGUES, PLACES, tourDefence };
 if (typeof module !== 'undefined' && module.exports) module.exports = Rules; else root.KWRules = Rules;
 })(typeof self !== 'undefined' ? self : this);

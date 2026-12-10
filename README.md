@@ -23,7 +23,7 @@ A holistic map of what young football players learn, and when, from first kicks 
 
 | File | What it is |
 |---|---|
-| `index.html` | **Start here: the Kickwise app.** Players get a profile, a one-minute placement trial, a daily challenge with a drill, and a streak that allows two rest days a week. Stickers come in four tiers: bronze (I can do it), silver (a grown-up saw it), gold (a coach checked it) and shiny (done in a game). The app has five tabs: **Today**, **Skills** (the path), **Play** (the game), **Stickers** (the sticker book) and **Me** (player card, badges, kit and the grown-ups' tools). Several players can share one phone, and a player code backs up a sticker book. Built from `app_template.html` by `build_trainer.py`. |
+| `index.html` | **Start here: the Kickwise app.** Players get a profile, a one-minute placement trial, a daily challenge with a drill, and a streak that allows two rest days a week. Stickers come in four tiers: bronze (I can do it), silver (a grown-up saw it), gold (a coach checked it) and shiny (done in a game). To win bronze, the player films a short clip of the skill; a parent or coach then watches that clip to award silver or gold. Clips stay on the device (IndexedDB) and are never uploaded; **Me → My clips** lists them for watching or deleting. Skills that can't be filmed (healthy habits, mental, social and laws) use a grown-up check instead. The app has five tabs: **Today**, **Skills** (the path), **Play** (the game), **Stickers** (the sticker book) and **Me** (player card, badges, kit and the grown-ups' tools). Several players can share one phone, and a player code backs up a sticker book. Built from `app_template.html` by `build_trainer.py`. |
 | `football-journey.html` | **Kickwise Skill explorer.** The illustrated explorer, sharing stickers with the active Kickwise player. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
 | `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
 | `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
@@ -33,6 +33,8 @@ A holistic map of what young football players learn, and when, from first kicks 
 | `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data. `nodes.csv` has `Age` and `Source` columns; `edges.csv` has `prerequisite` and weighted `encompasses` rows. |
 
 ## The Kickwise game (Play tab)
+
+**Coins and the Locker.** Coins are worked out from progress: every sticker tier, training day, game star and tour stamp adds to them. In **Me → Locker** a player spends them on shirts, boots, extras (headbands, sweatbands, keeper gloves, captain's armband) and goal celebrations, and picks their own look. The drawn footballer wears it all, and the game uses the player's shirt colours and celebration. Rare items also need a level, a streak or a gold or shiny sticker.
 
 A top-down football game where one engine runs every mode. Your **defence** (keeper, blockers, pressers, walls) is your base: other players attack it while you're offline. Your **squad** (Striker, Winger who can curve, Playmaker who can chip) unlocks from real skill stickers, so practice in the real world powers the game.
 
@@ -44,11 +46,13 @@ A top-down football game where one engine runs every mode. Your **defence** (kee
 | Team Match | Prep phase: collect member defences into a **team pack** and swap packs with the rival captain. Battle phase: attack rival bases, up to 2 attacks each, and pool the stars. Result codes from both teams are checked by replay. |
 | Team Quest | A weekly castle with three parts. Everyone's goals are pooled, with 3 attacks per player per week; teammates' quest codes are checked by replay. |
 | Events | Fortnightly rule modifiers, such as Curve Cup, Mini Goals, Windy Day, Feet on the floor and Strikers only, applied to the league and an event challenge. |
+| World Tour | Travel from the local park to Rio, Amsterdam, Barcelona, Munich, Tokyo, Buenos Aires and London. Each place has its own pitch (sand, street concrete, rain) and rule twist, three local matches, and a real skill from that country's football style. Tickets need stickers and coins; winning all three matches earns a passport stamp and a souvenir kit. |
 
 **How it's built** (hub and spoke):
 - `game/engine.js` is the core simulation. It's deterministic (fixed time step, seeded random numbers, integer inputs), so any attack can be replayed from its inputs. It knows nothing about modes.
 - `game/rulesets.js` holds every mode, event and campaign level as a data layer merged onto `BASE` with `KWEngine.resolve(BASE, mode, event, level)`. To add a mode or event, add an entry here; the engine doesn't change.
 - `game/play.js` is the Play tab: the hub, the canvas game, the defence builder and one screen per mode.
+- `game/career.js` holds coins, the Locker items, the drawn footballer and the World Tour screens.
 - `node game/test.js` checks that runs are deterministic, that replays reject inflated scores, that every event changes the rules, that defences are validated, and that every campaign level can be beaten.
 
 Multiplayer uses share codes, with no accounts or server. Live duels are pass-and-play for now. Because the engine only needs the inputs, a server can sync duels, leagues and wars later without changing it.

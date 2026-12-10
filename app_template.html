@@ -197,6 +197,30 @@ input,select{font:inherit}
 .sh h3{font-size:22px;margin:20px 0 6px}
 .sh p{margin:6px 0}
 .sh ul{margin:6px 0;padding-left:20px}
+.lnk{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+/* career: coins, locker, tour */
+.coin{display:inline-flex;align-items:center;gap:4px;font-weight:800;color:var(--ink)}.coin .ic{width:20px;height:20px;color:var(--sun2);fill:var(--sun);stroke:var(--sun2)}
+.count .coin{font-size:inherit;margin-left:8px}
+.avatar{display:block;width:100%;height:auto}.avatar.mini{width:72px;margin:0 auto}
+.stage-av{display:flex;align-items:center;gap:16px;border-radius:var(--r);padding:14px 18px;background:repeating-linear-gradient(0deg,var(--pg1) 0 22px,var(--pg2) 22px 44px);color:#fff}
+.stage-av .avatar{width:120px;flex:none;filter:drop-shadow(0 6px 10px #0003)}.stage-av b{font-family:"Barlow Condensed",sans-serif;font-size:30px;display:block;line-height:1}.stage-av small{display:block;margin-top:4px;opacity:.95;font-weight:600}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.item{border:2px solid var(--line);background:var(--card);border-radius:var(--r);padding:12px 10px;display:grid;gap:4px;justify-items:center;text-align:center;color:var(--ink);transition:transform .2s var(--ease)}
+.item:active{transform:scale(.97)}.item b{font-size:15px;line-height:1.2}.item small{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:4px;justify-content:center;flex-wrap:wrap}.item small .ic{width:15px;height:15px}
+.item.on{border-color:var(--grass);background:light-dark(#eaf7ef,#1d3a2c)}.item .wearing{color:var(--grass)}.item.lk>svg,.item.lk>.sw{opacity:.55}
+.sw{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;color:#fff;box-shadow:inset 0 -4px 0 #0002}.sw .ic{width:38px;height:38px}
+.route{display:grid;gap:8px;position:relative}
+.stop{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:10px 12px;text-align:left;color:var(--ink)}
+.stop span:nth-child(2){flex:1;min-width:0}.stop b{display:block;font-size:17px}.stop small{color:var(--mute);font-size:13px}
+.stop .go .ic{width:20px;height:20px;color:var(--mute)}.stop.lk{opacity:.7}.stop.here{border:2px solid var(--sky)}.stop.done .flag{box-shadow:0 0 0 3px var(--grass)}
+.flag{width:48px;height:48px;flex:none;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--f1) 0 50%,var(--f2) 50%);color:var(--navy)}
+.flag .ic{width:24px;height:24px;background:#ffffffd9;border-radius:999px;padding:3px;box-sizing:content-box}
+.place{border-radius:var(--r);padding:22px 20px;color:#fff;background:repeating-linear-gradient(0deg,var(--pg1) 0 26px,var(--pg2) 26px 52px);position:relative;overflow:hidden;text-shadow:0 1px 6px #0006}
+.place h1{font-size:40px;margin:10px 0 2px}.place p{margin:0;font-weight:700}
+.ava-hi{width:64px;flex:none}
+video.clip{display:block;width:100%;max-height:52vh;border-radius:14px;background:#000;margin:8px 0 12px}
+.cliprow{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.cliprow:first-child{border-top:0}.cliprow span{flex:1;min-width:0}.cliprow small{display:block;color:var(--mute)}.cliprow .btn{width:auto;flex:none;min-height:40px;padding:6px 14px}
+.note{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:12px;padding:10px 12px;font-size:14px;margin:0 0 12px}.note .ic{flex:none;width:20px;height:20px;margin-top:2px}
 .ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0 12px}
 .ladder div{border-radius:12px;padding:8px 4px;text-align:center;font-size:12px;font-weight:700;background:var(--soft);color:var(--mute);border:2px solid transparent;line-height:1.2;display:grid;justify-items:center;gap:4px}
 .ladder div.on{color:var(--ink);background:var(--card)}
@@ -284,6 +308,7 @@ h1[tabindex="-1"]:focus{outline:none}
 <script src="game/engine.js"></script>
 <script src="game/rulesets.js"></script>
 <script src="game/play.js"></script>
+<script src="game/career.js"></script>
 <script>
 const D=__DATA__,STG=__STAGES__;
 const N=D.nodes,by={};N.forEach(n=>{by[n.id]=n;n.post=[];});N.forEach(n=>n.pre.forEach(p=>by[p]&&by[p].post.push(n.id)));
@@ -341,6 +366,12 @@ x:'<path d="M6 6l12 12M18 6L6 18"/>',
 plus:'<path d="M12 5v14M5 12h14"/>',
 thumb:'<path d="M7 11v10H4V11zM7 11l4-8c1.5 0 2.5 1 2.5 2.5V9h5a2 2 0 0 1 2 2.3l-1.2 7A2 2 0 0 1 17.3 20H7"/>',
 party:'<path d="M4 20l4-12 8 8z"/><path d="M14 4v2M19 9h2M18 5l-1.5 1.5M11 3l.5 2M20 13l-2 .5"/>',
+video:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10.5l6-3.5v10l-6-3.5"/>',
+trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/>',
+coin:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><path d="M12 9.5v5"/>',
+boot:'<path d="M5 4h6v7l7 3c2 .8 3 2 3 4v1H3V6a2 2 0 0 1 2-2z"/><path d="M3 19v1h18v-1M8 19v2M12 19v2M16 19v2"/>',
+plane:'<path d="M2.5 13.5l7-1.5L14 4.5c.7-1.2 2.7-.7 2.4.8L15.5 12l5.5 1.5-1 2.5-6-1-3.5 5H8.5l1.5-5.5-6.5 1z"/>',
+pin:'<path d="M12 21s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
 key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/>',
 };
 const ic=(n,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]||IC.ball}</svg>`;
@@ -407,11 +438,11 @@ function levelUp(p){const t=TODAY();return Object.keys(p.s).filter(id=>p.s[id]==
 /* ---------- rendering ---------- */
 const TABS=['today','skills','play','stickers','me'],ALIAS={pitch:'skills',album:'stickers'};
 function parseRoute(h){const r=String(h||'').replace(/^#/,'')||'today',[t0,sub]=r.split('/'),t=ALIAS[t0]||t0;return TABS.includes(t)?{t,sub:sub||null}:{t:'today',sub:null};}
-let route=parseRoute(location.hash).t;playView=parseRoute(location.hash).sub||'hub';
-const scrollMem={};let lastKey='';const curKey=()=>route+(route==='play'?'/'+playView:'');
+let route=parseRoute(location.hash).t;playView=route==='play'&&parseRoute(location.hash).sub||'hub';let meView=route==='me'?parseRoute(location.hash).sub:null;
+const scrollMem={};let lastKey='';const curKey=()=>route+(route==='play'?'/'+playView:route==='me'&&meView?'/'+meView:'');
 let pstage=null,astage=null,acorner=null;
-function go(r,push){scrollMem[curKey()]=scrollY;const x=parseRoute(r);route=x.t;if(route==='play')playView=x.sub||'hub';
- const h='#'+(route==='play'&&playView!=='hub'?'play/'+playView:route);
+function go(r,push){scrollMem[curKey()]=scrollY;const x=parseRoute(r);route=x.t;if(route==='play')playView=x.sub||'hub';if(route==='me')meView=x.sub||null;
+ const h='#'+(route==='play'&&playView!=='hub'?'play/'+playView:route==='me'&&meView?'me/'+meView:route);
  if(location.hash!==h){if(push)history.pushState({kw:1},'',h);else history.replaceState(history.state,'',h);}
  render();scrollTo(0,scrollMem[curKey()]||0);}
 function render(){const p=P();
@@ -420,7 +451,7 @@ function render(){const p=P();
  $('#who').innerHTML=`<span class="av" style="--kit:${KITS[p.kit][1]}">${esc(p.name.slice(0,1).toUpperCase())}</span>${esc(p.name)}`;
  document.querySelectorAll('.tabs button').forEach(b=>{b.setAttribute('aria-current',b.dataset.t===route?'page':'false');const d=b.querySelector('.dot');if(d)d.remove();});
  if(p.today&&p.today.d===TODAY()&&p.today.done){}else{const b=document.querySelector('.tabs [data-t=today]');if(route!=='today')b.insertAdjacentHTML('beforeend','<span class="dot" aria-hidden="true"></span>');}
- ({today:vToday,play:vPlay,skills:vPitch,stickers:vAlbum,me:vMe})[route](p);
+ ({today:vToday,play:vPlay,skills:vPitch,stickers:vAlbum,me:meView==='locker'?vLocker:vMe})[route](p);
  const k=curKey();if(k!==lastKey){const v=$('#view').firstElementChild;if(v)v.classList.add('enter');lastKey=k;}}
 const tileH=(n,cls='',extra='')=>`<span class="tile ${cls}" style="${cvar(n)}"><span aria-hidden="true">${em(n)}</span>${extra}</span>`;
 
@@ -433,27 +464,62 @@ function vToday(p){const id=pick(p),n=id&&by[id],s=streak(p),wk=week(p),L=level(
   ch=`<section class="card chal ${c.dark?'dark':''}" style="${cvar(n)}">${ic(GI[n.group]||'ball','big')}<h2>${esc(n.label)}</h2><div class="meta"><span>Today's challenge</span><span>${esc(c.n)}</span></div><p>${esc(n.desc)}</p><button class="btn" id="startc">Let's go</button></section>`;}
  const lucard=lu?`<button class="mini" data-open="${esc(lu)}">${tileH(by[lu],'t1')}<span><b>Level up: ${esc(by[lu].label)}</b><small>Show a grown-up to make it silver</small></span><span class="go">${ic('chev')}</span></button>`:'';
  const ev=RL.activeEvents(TODAY())[0];
+ const buy=ITEMS.filter(i=>i.price&&!owns(p,i.id)&&reqOK(p,i.req)&&i.price<=coins(p)).sort((a,b)=>b.price-a.price)[0];
+ const shopcard=buy?`<button class="mini" data-go="me/locker"><span class="tile" style="--c:var(--sun)">${ic('coin')}</span><span><b>You can buy: ${esc(buy.name)}</b><small>${buy.price} coins in your Locker. You have ${coins(p)}.</small></span><span class="go">${ic('chev')}</span></button>`:'';
  const playcard=`<button class="mini" data-go="play"><span class="tile" style="--c:var(--sky)">${ic(ev.icon)}</span><span><b>Play: ${esc(ev.name)}</b><small>${esc(ev.blurb)}</small></span><span class="go">${ic('chev')}</span></button>`;
  $('#view').innerHTML=`<div class="stack">
- <div class="pagehd"><h1>${hi}, ${esc(p.name)}!</h1></div><p class="lede">${STG[myStage(p)].name} stage · ${esc(STG[myStage(p)].theme)}</p>
+ <div class="row" style="gap:14px;align-items:center"><button class="ava-hi" data-go="me/locker" aria-label="Open my locker" style="border:0;background:none;padding:0">${avatar(p)}</button><div style="flex:1;min-width:0"><div class="pagehd"><h1>${hi}, ${esc(p.name)}!</h1></div><div>${coinH(coins(p))}</div></div></div><p class="lede">${STG[myStage(p)].name} stage · ${esc(STG[myStage(p)].theme)}</p>
  ${ch}
  <section class="card"><div class="streak"><span class="flame ${s?'':'off'}">${ic('flame')}</span><div><b>${s} day${s===1?'':'s'}</b><div class="mute small">${s?'in a row. Two rest days a week keep it safe.':'Do today\'s challenge to start your streak.'}</div></div></div>
  <div class="week">${wk.map(w=>`<div class="wd ${w.st} ${w.now?'now':''}">${w.l}<span>${w.st==='tr'?ic('check'):w.st==='rs'?ic('moon'):''}</span></div>`).join('')}</div></section>
  <section class="card"><div class="row" style="margin-bottom:8px"><b class="dsp" style="font-size:22px;flex:none">Level ${L.lv}</b><span class="mute small" style="text-align:right">${cnt(p)} stickers · ${xp(p)} XP</span></div><div class="lvl"><i style="width:${Math.round(L.f*100)}%"></i></div></section>
  ${lucard}
+ ${shopcard}
  ${playcard}
  </div>`;
  const b=$('#startc');if(b)b.onclick=()=>challenge(id);
- document.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>go(x.dataset.go));
+ document.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>go(x.dataset.go,x.dataset.go.includes('/')));
  bindOpen();}
 
 function drillH(n){const d=n.drill;if(!d)return'';return`<h3>The drill: ${esc(d.name)}</h3><p><b>Set up:</b> ${esc(d.setup)}</p><p>${esc(d.how)}</p><ul>${d.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p><b>Too hard?</b> ${esc(d.easier)}</p><p><b>Too easy?</b> ${esc(d.harder)}</p><p><a class="yt" href="${yt(d.video)}" target="_blank" rel="noopener">${ic('playtri','fill')}Watch how on YouTube</a></p>`;}
+/* clips: kept on this device only, in IndexedDB; one clip per player and skill */
+const CLIPS=(()=>{let dp;const db=()=>dp||(dp=new Promise((res,rej)=>{const r=indexedDB.open('kickwise-clips',1);r.onupgradeneeded=()=>r.result.createObjectStore('c');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);}));
+ const tx=(m,fn)=>db().then(d=>new Promise((res,rej)=>{const t=d.transaction('c',m),r=fn(t.objectStore('c'));t.oncomplete=()=>res(r&&r.result);t.onerror=t.onabort=()=>rej(t.error);}));
+ return{put:(k,v)=>tx('readwrite',o=>o.put(v,k)),get:k=>tx('readonly',o=>o.get(k)),del:k=>tx('readwrite',o=>o.delete(k))};})();
+const NOFILM=new Set(['Healthy habits','Mental','Social','Laws']);const film=n=>!NOFILM.has(n.group);
+const ckey=(p,id)=>p.id+'|'+id;let clipURL=null;
+const freeURL=()=>{if(clipURL){URL.revokeObjectURL(clipURL);clipURL=null;}};
+const mb=b=>b<1048576?Math.max(1,Math.round(b/1024))+' KB':(b/1048576).toFixed(b<1048576*10?1:0)+' MB';
+function showClip(sel,p,id){CLIPS.get(ckey(p,id)).then(c=>{const v=$(sel);if(!v)return;if(!c){v.outerHTML='<p class="mute small">This clip is no longer on this phone.</p>';return;}freeURL();clipURL=URL.createObjectURL(c.b);v.src=clipURL;}).catch(()=>{const v=$(sel);if(v)v.outerHTML='<p class="mute small">Clips can\'t be opened in this browser.</p>';});}
+/* record (or pick) a clip, preview it, keep it; then ok() */
+function recordClip(n,ok,again){const p=P();
+ sheet(`<div class="sh"><div class="hd">${tileH(n)}<div><h2>${esc(n.label)}</h2><div class="mute small">${again?'Record a new clip':'Film it to win the sticker'}</div></div></div>
+ <div class="card"><p style="margin:0"><b>Show this:</b> ${esc(n.check)}</p></div>
+ <p>Ask someone to film you, or lean the phone against something. Keep it short: 30 seconds is plenty.</p>
+ <div class="note">${ic('lock')}<span>Your clip stays on this phone. It is never uploaded, and you can delete it in Me.</span></div>
+ <input type="file" id="cam" accept="video/*" capture="environment" hidden><input type="file" id="pickv" accept="video/*" hidden>
+ <div class="stack"><button class="btn" id="rec">${ic('video')}Record my clip</button><button class="btn sec" id="pick">Choose a clip I already filmed</button></div></div>`);
+ const take=fl=>{if(!fl)return;if(!/^video\//.test(fl.type||'video/'))return toast('That file is not a video');if(fl.size>150*1048576)return toast('That clip is too big. Try a shorter one.');
+  freeURL();clipURL=URL.createObjectURL(fl);
+  sheet(`<div class="sh"><div class="hd">${tileH(n)}<div><h2>Your clip</h2><div class="mute small">${esc(n.label)} · ${mb(fl.size)}</div></div></div>
+  <video class="clip" id="pv" controls playsinline src="${clipURL}"></video><p>Does it show you doing it? <b>${esc(n.check)}</b></p>
+  <div class="stack"><button class="btn" id="use">Yes, use this clip</button><button class="btn sec" id="redo">Film it again</button></div></div>`);
+  $('#pv').onloadedmetadata=e=>{const d=e.target.duration;if(isFinite(d)&&d>120)toast('Long clip! Shorter ones are easier to check.');};
+  $('#redo').onclick=()=>recordClip(n,ok,again);
+  $('#use').onclick=()=>{const b=$('#use');b.disabled=true;
+   CLIPS.put(ckey(p,n.id),{b:fl,t:fl.type,at:TODAY(),n:fl.size}).then(()=>{p.clip=p.clip||{};p.clip[n.id]={at:TODAY(),n:fl.size};save();
+    if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});ok();})
+   .catch(()=>{b.disabled=false;toast('No room for clips on this phone. Delete some in Me, then try again.');});};};
+ $('#rec').onclick=()=>$('#cam').click();$('#pick').onclick=()=>$('#pickv').click();
+ $('#cam').onchange=e=>take(e.target.files[0]);$('#pickv').onchange=e=>take(e.target.files[0]);}
+/* bronze: film it, or for skills you can't film, a grown-up check */
+function earn1(n,ok){if(film(n))recordClip(n,ok);else gate(n,1,ok);}
 function challenge(id){const n=by[id],d=n.drill||{};
  sheet(`<div class="sh"><div class="hd">${tileH(n)}<div><div class="chip" style="${cvar(n)}"><i></i>${esc((CB[n.corner]||CORN[0]).n)}</div><h2>${esc(n.label)}</h2></div></div>
  <ol class="steps"><li><b>1</b><div><b>Set up.</b> ${esc(d.setup||'Find a ball and some space.')}</div></li><li><b>2</b><div><b>Play it.</b> ${esc(d.how||n.ex)}</div></li><li><b>3</b><div><b>Can you…</b> ${esc(n.check)}</div></li></ol>
  <details style="margin-top:12px"><summary><b>Tips, easier and harder</b></summary>${drillH(n)}</details>
- <div class="stack" style="margin-top:16px"><button class="btn" id="cando">I can do it! Get the sticker</button><button class="btn sec" id="tried">I practised! Getting closer</button></div></div>`);
- $('#cando').onclick=()=>{closeSheet();finish(id,true);};
+ <div class="stack" style="margin-top:16px"><button class="btn" id="cando">${film(n)?ic('video')+'I can do it! Film it':'I can do it! Ask a grown-up'}</button><button class="btn sec" id="tried">I practised! Getting closer</button></div></div>`);
+ $('#cando').onclick=()=>earn1(n,()=>{closeSheet();finish(id,true);});
  $('#tried').onclick=()=>{closeSheet();finish(id,false);};}
 function finish(id,got){const p=P(),t=TODAY(),before=xp(p),bb=BADGES.filter(b=>b[2](p)).length;p.days[t]='train';
  if(p.today&&p.today.id===id)p.today.done=true;let fresh=[];if(got)fresh=award(id,1);p.best=best(p);save();
@@ -486,6 +552,7 @@ function vAlbum(p){if(astage==null)astage=myStage(p);let ns=N.filter(n=>n.s===as
  document.querySelectorAll('.seg [data-c]').forEach(b=>b.onclick=()=>{acorner=b.dataset.c||null;render();});
  bindOpen();}
 
+let cshow=5;
 function vMe(p){const r=ratings(p),o=ovr(r),ra=rarity(o),L=level(xp(p)),kit=KITS[p.kit][1];
  $('#view').innerHTML=`<div class="stack">
  <section class="pc" style="--kit:${kit};--rar:${ra[1]}"><span class="rar"></span><div class="top"><div class="ovr">${o}<small>OVR</small></div><div class="small" style="font-weight:700;opacity:.9;margin-top:6px">${esc(ra[0])}<br>${STG[myStage(p)].name} · age ${p.age}</div><div class="num">${p.num||''}</div></div>
@@ -493,7 +560,13 @@ function vMe(p){const r=ratings(p),o=ovr(r),ra=rarity(o),L=level(xp(p)),kit=KITS
  <div class="rt">${CORN.map((c,i)=>`<div><b>${r[i]}</b><small>${c.a}</small></div>`).join('')}</div></section>
  <p class="mute small" style="margin:-4px 0 0">Your ratings grow with every sticker. TEC technique, SEN game sense, BOD body, MND mind, TMW teamwork.</p>
  <section class="card"><h2 class="sec">Badges</h2><div class="bdg">${BADGES.map(b=>{const on=b[2](p);return`<div class="${on?'':'no'}"><span>${ic(b[0])}</span>${esc(b[1])}</div>`;}).join('')}</div></section>
- <section class="card"><h2 class="sec" style="margin-bottom:0">Kit</h2><p class="mute small" style="margin:4px 0 10px">New colours unlock as you level up.</p><div class="kits">${KITS.map((k,i)=>`<button data-k="${i}" style="--k:${k[1]}" aria-pressed="${p.kit===i}" ${L.lv<k[2]?'disabled':''} aria-label="${esc(k[0])}${L.lv<k[2]?', unlocks at level '+k[2]:''}" title="${esc(k[0])}${L.lv<k[2]?' · level '+k[2]:''}">${L.lv<k[2]?ic('lock'):''}</button>`).join('')}</div></section>
+ <section class="card"><div class="row" style="gap:14px"><div style="width:96px;flex:none">${avatar(p)}</div><div style="flex:1"><h2 class="sec" style="margin:0">Locker</h2><p class="mute small" style="margin:2px 0 8px">Shirts, boots, extras and goal celebrations.</p><div>${coinH(coins(p))}</div></div></div>
+ <button class="btn" id="locker" style="margin-top:12px">${ic('shirt')}Open my locker</button></section>
+ ${(()=>{const cl=Object.entries(p.clip||{}).sort((a,b)=>a[1].at<b[1].at?1:-1);const tot=cl.reduce((a,c)=>a+c[1].n,0);
+ return`<section class="card"><div class="row"><h2 class="sec" style="margin:0">My clips</h2><span class="mute small" style="flex:none">${cl.length?cl.length+' · '+mb(tot):''}</span></div>
+ <p class="mute small" style="margin:4px 0 8px">Clips stay on this phone and are never uploaded. A grown-up or coach watches them here to check a skill.</p>
+ ${cl.length?`<div>${cl.slice(0,cshow).map(([id,c])=>by[id]?`<div class="cliprow"><span><b>${esc(by[id].label)}</b><small>${esc(c.at)} · ${mb(c.n)}</small></span><button class="btn ghost" data-wc="${esc(id)}">${ic('playtri')}Watch</button></div>`:'').join('')}</div>
+ ${cl.length>cshow?`<button class="btn ghost" id="cmore">Show all ${cl.length}</button>`:''}<button class="btn ghost" id="cdel" style="margin-top:8px">${ic('trash')}Delete all clips</button>`:'<p class="small" style="margin:0">No clips yet. Film a skill to win its sticker.</p>'}</section>`;})()}
  <section class="card"><h2 class="sec">Players on this phone</h2><div class="plist">${K.players.map(q=>`<button data-p="${esc(q.id)}" aria-current="${q.id===p.id}"><span class="av" style="--kit:${KITS[q.kit][1]}">${esc(q.name.slice(0,1).toUpperCase())}</span>${esc(q.name)}<small>${cnt(q)} stickers</small></button>`).join('')}</div>
  <div class="row" style="margin-top:10px"><button class="btn ghost" id="addp">${ic('plus')}Add a player</button></div></section>
  <section class="card"><h2 class="sec" style="margin-bottom:0">Player code</h2><p class="mute small" style="margin:4px 0 10px">A backup of ${esc(p.name)}'s sticker book. Copy it to move to a new phone or to share with a coach. No account needed.</p>
@@ -508,23 +581,28 @@ function vMe(p){const r=ratings(p),o=ovr(r),ra=rarity(o),L=level(xp(p)),kit=KITS
  document.querySelectorAll('.plist [data-p]').forEach(b=>b.onclick=()=>{K.cur=b.dataset.p;pstage=astage=null;save();render();toast('Now playing: '+P().name);});
  $('#addp').onclick=()=>onboard();
  $('#edit').onclick=()=>onboard(p);
- $('#del').onclick=()=>{if(!confirm('Remove '+p.name+' and all their stickers from this phone? Copy the player code first if you want to keep them.'))return;K.players=K.players.filter(q=>q.id!==p.id);K.cur=K.players[0]?K.players[0].id:null;save();go('today');};
+ document.querySelectorAll('[data-wc]').forEach(b=>b.onclick=()=>watchClip(b.dataset.wc));
+ $('#locker').onclick=()=>go('me/locker',true);
+ const cm=$('#cmore');if(cm)cm.onclick=()=>{cshow=999;render();};
+ const cd=$('#cdel');if(cd)cd.onclick=()=>{if(!confirm('Delete all of '+p.name+'\'s clips from this phone? Stickers stay.'))return;delColl(p,Object.keys(p.clip||{})).then(()=>{render();toast('Clips deleted');});};
+ $('#del').onclick=()=>{if(!confirm('Remove '+p.name+' and all their stickers and clips from this phone? Copy the player code first if you want to keep them.'))return;delColl(p,Object.keys(p.clip||{}));K.players=K.players.filter(q=>q.id!==p.id);K.cur=K.players[0]?K.players[0].id:null;save();go('today');};
  $('#copyc').onclick=()=>{const c=code(p),ta=$('#code');ta.hidden=false;ta.value=c;ta.select();(navigator.clipboard?navigator.clipboard.writeText(c):Promise.reject()).then(()=>toast('Player code copied'),()=>toast('Select the code and copy it'));};
  $('#loadc').onclick=()=>{const ta=$('#code');if(ta.hidden||!ta.value||ta.value===code(p)){ta.hidden=false;ta.value='';ta.placeholder='Paste a player code here, then tap Paste a code again';ta.focus();return;}
   const q=uncode(ta.value.trim());if(!q)return toast('That code did not work. Check it was copied in full.');
   const ex=K.players.find(x=>x.id===q.id);if(ex)Object.assign(ex,q);else K.players.push(q);K.cur=q.id;save();toast('Loaded '+q.name);go('me');};}
 /* player code: compact, versioned, ready for coach share codes in phase 2 */
-function code(p){const o={v:1,id:p.id,n:p.name,a:p.age,u:p.num,k:p.kit,m:p.made,b:p.best||0,s:p.s,t:p.at,d:Object.keys(p.days)};return'KW1.'+btoa(unescape(encodeURIComponent(JSON.stringify(o))));}
+function code(p){const o={v:1,id:p.id,n:p.name,a:p.age,u:p.num,k:p.kit,m:p.made,b:p.best||0,s:p.s,t:p.at,d:Object.keys(p.days),c:p.k?{spent:p.k.spent,own:p.k.own,wear:p.k.wear,look:p.k.look,tour:p.k.tour,at:p.k.at}:undefined};return'KW1.'+btoa(unescape(encodeURIComponent(JSON.stringify(o))));}
 function uncode(c){try{if(!c.startsWith('KW1.'))return null;const o=JSON.parse(decodeURIComponent(escape(atob(c.slice(4)))));if(!o.id||!o.n||typeof o.s!=='object')return null;
  const s={};for(const k in o.s)if(by[k]&&o.s[k]>=1&&o.s[k]<=4)s[k]=o.s[k]|0;const days={};(o.d||[]).forEach(d=>{if(/^\d{4}-\d\d-\d\d$/.test(d))days[d]='train';});
- return fix({id:String(o.id),name:String(o.n).slice(0,24),age:Math.min(18,Math.max(4,+o.a||9)),num:+o.u||'',kit:Math.min(KITS.length-1,Math.max(0,+o.k||0)),made:o.m||TODAY(),best:+o.b||0,s,at:o.t||{},days,trial:true});}catch(e){return null;}}
+ return fix({id:String(o.id),name:String(o.n).slice(0,24),age:Math.min(18,Math.max(4,+o.a||9)),num:+o.u||'',kit:Math.min(KITS.length-1,Math.max(0,+o.k||0)),made:o.m||TODAY(),best:+o.b||0,s,at:o.t||{},days,trial:true,k:o.c&&typeof o.c==='object'?{spent:+o.c.spent||0,own:Array.isArray(o.c.own)?o.c.own.filter(x=>IT[x]):[],wear:o.c.wear,look:o.c.look,tour:o.c.tour||{},at:o.c.at}:undefined});}catch(e){return null;}}
 
 /* skill sheet */
 function openSkill(id){const p=P(),n=by[id],t=p.s[id]||0,s=status(id),c=CB[n.corner]||CORN[0];
  const pre=n.pre.map(x=>`<button data-open="${esc(x)}">${p.s[x]?ic('check'):ic('lock')}${esc(by[x].label)}</button>`).join('');
  const nxt=n.post.slice(0,8).map(x=>`<button data-open="${esc(x)}">${p.s[x]?ic('check'):''}${esc(by[x].label)}</button>`).join('');
  let act='';
- if(!t)act=`<button class="btn" id="a1">${s==='ready'?'I can do it! Get the sticker':'I can already do this'}</button>${s==='locked'?'<p class="mute small">This also sticks in the skills it builds on.</p>':''}`;
+ const hasC=!!(p.clip&&p.clip[id]);
+ if(!t)act=`<button class="btn" id="a1">${film(n)?ic('video'):''}${s==='ready'?(film(n)?'I can do it! Film it':'I can do it! Ask a grown-up'):(film(n)?'I can already do this. Film it':'I can already do this')}</button>${s==='locked'?'<p class="mute small">This also sticks in the skills it builds on.</p>':''}`;
  else if(t===1)act=`<button class="btn grn" id="a2">Show a grown-up → Silver</button>`;
  else if(t===2)act=`<button class="btn grn" id="a3">Coach check → Gold</button><p class="mute small">A coach watches you do it against a defender.</p>`;
  else if(t===3)act=`<button class="btn grn" id="a4">I did it in a real game → Shiny</button>`;
@@ -532,35 +610,42 @@ function openSkill(id){const p=P(),n=by[id],t=p.s[id]||0,s=status(id),c=CB[n.cor
  sheet(`<div class="sh"><div class="hd">${tileH(n,t?'t'+t:'')}<div><div class="chip" style="${cvar(n)}"><i></i>${esc(c.n)} · ${esc(n.group)}</div><h2>${esc(n.label)}</h2><div class="mute small">${esc(STG[n.s].name)} stage${n.prio==='1'?' · core skill':''}</div></div></div>
  <p>${esc(n.desc)}</p><p class="mute"><b>Like this:</b> ${esc(n.ex)}</p>
  <div class="ladder">${[1,2,3,4].map(k=>`<div class="l${k} ${t>=k?'on':''}">${ic(k===4?'sparkle':'medal')}${TIER[k].n}<br><span style="font-weight:600">${TIER[k].w}</span></div>`).join('')}</div>
- <div class="stack">${act}</div>
+ <div class="stack">${act}${hasC?`<button class="btn ghost" id="wc">${ic('playtri')}Watch my clip</button>`:''}</div>
  <h3>Show me</h3><p>${esc(n.check)}</p>
  ${drillH(n)}
  <h3>Learn first</h3>${pre?`<div class="pills">${pre}</div>`:'<p class="mute">Nothing. This is a starting point.</p>'}
  ${nxt?`<h3>Unlocks</h3><div class="pills">${nxt}</div>`:''}
  ${t?'<p style="margin-top:20px"><button class="btn ghost" id="rm">Take this sticker out</button></p>':''}</div>`);
  const a=k=>$('#a'+k);
- if(a(1))a(1).onclick=()=>{const before=xp(p),bb=BADGES.filter(b=>b[2](p)).length,f=award(id,1);p.best=best(p);save();closeSheet();celebrate(n,1,xp(p)-before,f.length,BADGES.filter(b=>b[2](p)).slice(bb));};
+ if(a(1))a(1).onclick=()=>earn1(n,()=>{const before=xp(p),bb=BADGES.filter(b=>b[2](p)).length,f=award(id,1);p.best=best(p);save();closeSheet();celebrate(n,1,xp(p)-before,f.length,BADGES.filter(b=>b[2](p)).slice(bb));});
+ const wc=$('#wc');if(wc)wc.onclick=()=>watchClip(id);
  [2,3,4].forEach(k=>{if(a(k))a(k).onclick=()=>gate(n,k,()=>{const before=xp(p),bb=BADGES.filter(b=>b[2](p)).length;award(id,k);save();closeSheet();celebrate(n,k,xp(p)-before,0,BADGES.filter(b=>b[2](p)).slice(bb));});});
- const rm=$('#rm');if(rm)rm.onclick=()=>{const d=[...desc(id)].filter(x=>p.s[x]);if(d.length&&!confirm('This also takes out '+d.length+' sticker'+(d.length>1?'s':'')+' that build on it. Go ahead?'))return;delete p.s[id];d.forEach(x=>delete p.s[x]);save();closeSheet();render();toast('Sticker taken out');};
+ const rm=$('#rm');if(rm)rm.onclick=()=>{const d=[...desc(id)].filter(x=>p.s[x]);if(d.length&&!confirm('This also takes out '+d.length+' sticker'+(d.length>1?'s':'')+' that build on it. Go ahead?'))return;delete p.s[id];d.forEach(x=>delete p.s[x]);[id,...d].forEach(x=>{if(p.clip&&p.clip[x]){delete p.clip[x];CLIPS.del(ckey(p,x)).catch(()=>{});}});save();closeSheet();render();toast('Sticker taken out');};
  bindOpen($('#sheet'));}
 /* grown-up gate: the check is read out, then held for 1.2 s */
-function gate(n,k,ok){const who=k===3?'Coach':'Grown-up',p=P();
- const q=k===2?`Did you watch ${esc(p.name)} do this?`:k===3?`Did ${esc(p.name)} do this against a defender?`:`Did ${esc(p.name)} do this in a real game?`;
+function gate(n,k,ok){const who=k===3?'Coach':'Grown-up',p=P(),hasC=!!(p.clip&&p.clip[n.id])&&k<4;
+ const q=k===1?`Can ${esc(p.name)} do this?`:k===2?(hasC?`Watch the clip. Does ${esc(p.name)} pass the test?`:`Did you watch ${esc(p.name)} do this?`):k===3?`Did ${esc(p.name)} do this against a defender?`:`Did ${esc(p.name)} do this in a real game?`;
  sheet(`<div class="sh"><div class="hd">${tileH(n)}<div><h2>${esc(n.label)}</h2><div class="mute small">${who} check</div></div></div>
- <p><b>Hand the phone to a ${who.toLowerCase()}.</b></p><div class="card"><p style="margin:0"><b>The test:</b> ${esc(n.check)}</p></div><p>${q}</p>
+ <p><b>Hand the phone to a ${who.toLowerCase()}.</b></p>${hasC?`<video class="clip" id="gv" controls playsinline></video><p class="mute small" style="margin-top:-4px">${esc(p.name)}'s clip from ${esc(p.clip[n.id].at)}${film(n)?` · <button class="lnk" id="newc">Film a new one</button>`:''}</p>`:''}<div class="card"><p style="margin:0"><b>The test:</b> ${esc(n.check)}</p></div><p>${q}</p>
  <div class="stack"><button class="btn grn hold" id="hold"><i></i><span style="position:relative">Press and hold to confirm</span></button><button class="btn sec" id="nope">Not yet</button></div></div>`);
  const h=$('#hold');let tm=null;const stop=()=>{clearTimeout(tm);h.classList.remove('go');};
  const start=e=>{e.preventDefault();h.classList.add('go');tm=setTimeout(()=>{stop();ok();},1200);};
  h.addEventListener('pointerdown',start);['pointerup','pointerleave','pointercancel'].forEach(v=>h.addEventListener(v,stop));
  h.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){start(e);}});h.addEventListener('keyup',stop);
  h.addEventListener('contextmenu',e=>e.preventDefault());
- $('#nope').onclick=()=>{closeSheet();toast('Keep practising. You are getting closer!');};}
+ $('#nope').onclick=()=>{closeSheet();toast('Keep practising. You are getting closer!');};
+ if(hasC){showClip('#gv',p,n.id);const nc=$('#newc');if(nc)nc.onclick=()=>recordClip(n,()=>gate(n,k,ok),true);}}
+function watchClip(id){const p=P(),n=by[id],c=p.clip&&p.clip[id];if(!c)return;
+ sheet(`<div class="sh"><div class="hd">${tileH(n,p.s[id]?'t'+p.s[id]:'')}<div><h2>${esc(n.label)}</h2><div class="mute small">Filmed ${esc(c.at)} · ${mb(c.n)}</div></div></div>
+ <video class="clip" id="wv" controls playsinline></video><div class="stack"><button class="btn sec" id="dc">${ic('trash')}Delete this clip</button></div><p class="mute small">The sticker stays. Only the video is deleted.</p></div>`);
+ showClip('#wv',p,id);$('#dc').onclick=()=>{if(!confirm('Delete this clip from the phone?'))return;delColl(p,[id]).then(()=>{closeSheet();toast('Clip deleted');});};}
+function delColl(p,ids){ids.forEach(x=>{if(p.clip)delete p.clip[x];});save();return Promise.all(ids.map(x=>CLIPS.del(ckey(p,x)).catch(()=>{})));}
 
 function celebrate(n,t,gain,fresh,nb){const p=P(),s=streak(p);
  full(`<div class="in cel">${n?tileH(n,'t'+t):'<div class="hero sun">'+ic('thumb')+'</div>'}
  <h1>${n?(t===1?'New sticker!':TIER[t].n+' sticker!'):'Nice practice!'}</h1>
  <p>${n?esc(n.label)+(t>1?' is now '+TIER[t].n.toLowerCase()+'.':' is in your sticker book.'):'Practising is how every great player got good. It counts for your streak.'}${fresh?` Plus ${fresh} sticker${fresh>1?'s':''} it builds on.`:''}</p>
- <div class="xp">+${gain} XP${s?` · ${ic('flame')} ${s} day streak`:''}</div>
+ <div class="xp">+${gain} XP${(cg=>cg?` · ${ic('coin')} +${cg} coins`:'')(coinGain(p))}${s?` · ${ic('flame')} ${s} day streak`:''}</div>
  ${nb.length?`<div class="card" style="text-align:left"><b>New badge${nb.length>1?'s':''}:</b> ${nb.map(b=>esc(b[1])).join(', ')}</div>`:''}
  <button class="btn" id="cont">Keep going</button></div>`);
  confetti();$('#cont').onclick=()=>{closeFull();render();};$('#cont').focus();}
@@ -626,7 +711,7 @@ function trial(){const p=P(),C=N.filter(n=>n.prio==='1').sort((a,b)=>a.s-b.s||de
 let lastFocus=null;
 function sheet(h){const was=$('#scrim').classList.contains('on');lastFocus=lastFocus||document.activeElement;$('#sheet').innerHTML='<button class="x" id="xs" aria-label="Close">'+ic('x')+'</button><div class="grab"></div>'+h;$('#scrim').classList.add('on');if(!was)history.pushState({kw:1,sheet:1},'',location.hash);$('#sheet').scrollTop=0;$('#xs').onclick=closeSheet;$('#xs').focus();}
 function closeSheet(){if(history.state&&history.state.sheet){history.back();return;}doCloseSheet();}
-function doCloseSheet(){$('#scrim').classList.remove('on');render();if(lastFocus&&lastFocus.isConnected)lastFocus.focus();lastFocus=null;}
+function doCloseSheet(){freeURL();$('#scrim').classList.remove('on');render();if(lastFocus&&lastFocus.isConnected)lastFocus.focus();lastFocus=null;}
 $('#scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeSheet();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#scrim').classList.contains('on'))closeSheet();});
 function full(h){const f=$('#full');f.innerHTML=h;f.hidden=false;f.scrollTop=0;document.body.style.overflow='hidden';const a=f.querySelector('h1');if(a){a.tabIndex=-1;a.focus();}}
@@ -635,11 +720,11 @@ function bindOpen(root=document){root.querySelectorAll('[data-open]').forEach(b=
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600);}
 document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=ic(e.dataset.i));
 document.querySelectorAll('.tabs [data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;
- if(t===route){if(t==='play'&&playView!=='hub')return go('play');return scrollTo({top:0,behavior:'smooth'});}
+ if(t===route){if(t==='play'&&playView!=='hub')return go('play');if(t==='me'&&meView)return go('me');return scrollTo({top:0,behavior:'smooth'});}
  go(t);});
 $('#who').onclick=()=>go('me');
 addEventListener('popstate',()=>{if($('#scrim').classList.contains('on')){doCloseSheet();return;}
- if(!$('#full').hidden)return;const x=parseRoute(location.hash);scrollMem[curKey()]=scrollY;route=x.t;if(route==='play')playView=x.sub||'hub';render();scrollTo(0,scrollMem[curKey()]||0);});
+ if(!$('#full').hidden)return;const x=parseRoute(location.hash);scrollMem[curKey()]=scrollY;route=x.t;if(route==='play')playView=x.sub||'hub';if(route==='me')meView=x.sub||null;render();scrollTo(0,scrollMem[curKey()]||0);});
 addEventListener('storage',e=>{if(e.key===KEY){try{K=JSON.parse(e.newValue)||K;K.players.forEach(fix);}catch(x){}render();}});
 addEventListener('visibilitychange',()=>{if(!document.hidden&&P())render();});
 /* install */
