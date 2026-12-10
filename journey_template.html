@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Football journey</title>
-<meta name="claude:search" content="An illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team, each with a challenge, a drill and demo videos. Works like a sticker album or skill tree with a player card that fills as skills are collected.">
+<meta name="claude:search" content="An illustrated map of what young football players learn at each age, from first kicks to senior football, combining youth programmes from the Netherlands, Belgium, England, Spain, Japan and the USA. Pick a stage on a drawn pitch, then explore and collect skill stickers across technique, game sense, body, mind and team, each with a challenge, a drill and demo videos. Works like a sticker album or skill tree with a player card that fills as skills are collected, and installs as an offline app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,6 +33,8 @@ a{color:inherit}
 .links{display:flex;gap:8px;flex-wrap:wrap}
 .links a{border:1px solid #ffffff55;border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:600;font-size:14px}
 .links a:hover{background:#ffffff1a}
+.inst{border:0;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;background:#ffe14d;color:#122018;cursor:pointer}
+.inst[hidden]{display:none}
 .fig{position:relative;height:300px;border-radius:14px;overflow:hidden;background:var(--pitch)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .stripe{cursor:pointer;outline:none}
@@ -135,7 +137,7 @@ svg text{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
     <h1>Football journey</h1>
     <p>What young players learn, and when, from first kicks to senior football. One map built from the youth programmes of the Netherlands, Belgium, England, Spain, Japan and the USA. Tap a stage on the pitch, then collect the skills your player can already do.</p>
    </div>
-   <nav class="links"><a href="#album">Sticker album</a><a href="football-skills-trainer.html">Adaptive trainer</a><a href="football-skills-map-interactive.html">Full skill map</a><a href="#sources">Sources</a></nav>
+   <nav class="links"><button id="install" class="inst" hidden>Install app</button><a href="#album">Sticker album</a><a href="football-skills-trainer.html">Adaptive trainer</a><a href="football-skills-map-interactive.html">Full skill map</a><a href="#sources">Sources</a></nav>
   </div>
   <div class="fig" id="pitch" aria-label="Six stages of the journey drawn as stripes on a pitch"></div>
  </div>
@@ -408,6 +410,14 @@ function toast(msg,undo){const t=$('#toast');t.innerHTML=`<span>${esc(msg)}</spa
 
 function render(){drawPitch();renderSample();renderAlbum();renderCard();
  document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',S.off[b.dataset.k]?'false':'true'));}
+/* ---------- install as an app ---------- */
+const ib=$('#install');let dp=null;
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const canApp=(location.protocol==='https:'||location.hostname==='localhost')&&window.top===window.self&&!standalone;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(canApp)ib.hidden=false;});
+if(canApp&&/iphone|ipad|ipod/i.test(navigator.userAgent))ib.hidden=false;
+ib.onclick=async()=>{if(dp){dp.prompt();try{await dp.userChoice;}catch(e){}dp=null;ib.hidden=true;}else toast('On iPhone or iPad: tap the Share button, then Add to Home Screen.');};
+addEventListener('appinstalled',()=>{ib.hidden=true;toast('Installed. Find Football on your home screen.');});
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??null);
 }

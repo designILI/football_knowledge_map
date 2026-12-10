@@ -132,7 +132,15 @@ textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:1
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;display:none;z-index:50;max-width:90vw}
 @media(max-width:700px){.sumrow{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:minmax(0,1fr)}.q h2{font-size:32px}.top h1{font-size:26px}.chips{margin-left:0}.bars .r{grid-template-columns:8em minmax(0,1fr) 4em}.flow .r{grid-template-columns:9em minmax(0,1fr) 3em}.task{grid-template-columns:minmax(0,1fr)}.task .num{width:40px;height:40px;font-size:20px}}
 @media(prefers-reduced-motion:reduce){.prog i{transition:none}}
-</style></head><body>
+</style><!-- app --><link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#124d26">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Football">
+<script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&window.top===window.self)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});</script>
+</head><body>
 <header>
  <div class="top"><h1>Football skills trainer</h1>
   <div class="chips">

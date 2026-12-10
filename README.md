@@ -23,6 +23,7 @@ A holistic map of what young football players learn, and when, from first kicks 
 
 | File | What it is |
 |---|---|
+| `index.html` | The app's home page: the Football journey with the app tags. Built by `build_app.py` with `manifest.webmanifest`, `sw.js` (offline cache) and `icons/`. |
 | `football-journey.html` | **Start here.** The illustrated explorer. Pick a stage on a drawn pitch to see what each country's programme does at that age. The skills appear as stickers in the five corners: open one for its challenge, what it builds on and what it unlocks, then collect it. A player card shows the balance across the corners. |
 | `football-skills-trainer.html` | The adaptive trainer: placement, today's session, skill map, progress and "How it works". It works offline, and progress is saved in your browser. |
 | `football-skills-map-interactive.html` | The plain explorable map, with no player tracking. |
@@ -30,6 +31,16 @@ A holistic map of what young football players learn, and when, from first kicks 
 | `study-order.md` | Every skill in one valid learning order. |
 | `graph-*.mmd`, `graph*.dot`, `graph-grouped.graphml`, `kumu.json`, `*-obsidian-vault.zip` | The map for Mermaid, Graphviz, yEd, Kumu and Obsidian. |
 | `nodes.csv`, `edges.csv`, `graph.json`, `graph.graphml` | Raw data. `nodes.csv` has `Age` and `Source` columns; `edges.csv` has `prerequisite` and weighted `encompasses` rows. |
+
+## Install the app
+
+The Football journey, the adaptive trainer and the full skill map make one installable web app. It works offline once opened, has its own icon and opens full screen. App shortcuts go straight to today's training and the skill map.
+
+- **Address:** https://designili.github.io/football_knowledge_map/ once GitHub Pages is switched on (Settings > Pages > Deploy from a branch: `main`, `/ (root)`).
+- **Android, Chrome or Edge:** tap **Install app** in the header, or use the browser menu's Install option.
+- **iPhone or iPad:** open the address in Safari, tap **Share**, then **Add to Home Screen**.
+
+Progress is saved on each device, so a phone and a laptop keep separate albums. The trainer's **Copy progress** and **Load pasted progress** buttons move a player between devices.
 
 ## How the trainer works
 
@@ -82,7 +93,7 @@ All content lives in **`skills.py`**:
 The explorer's stage descriptions and country notes are in `journey_template.html`.
 
 ```bash
-python3 skills.py && python3 build_all.py . football-skills-map && python3 build_trainer.py   # also builds football-journey.html
+python3 skills.py && python3 build_all.py . football-skills-map && python3 build_trainer.py && python3 build_app.py
 ```
 
 `skills.py` refuses unknown IDs, cycles, and encompassing links that aren't real prerequisites. It also prints an **AGE CHECK** line for any skill introduced younger than one of its prerequisites; there are currently none.

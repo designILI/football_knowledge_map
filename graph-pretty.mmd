@@ -241,209 +241,209 @@ flowchart LR
     hl_food["Eating for energy"]
     hl_sleep["Sleep and screen time"]
   end
-  lw_rules --> tm_positions
-  lw_rules --> sp_freekick_routine
   lw_rules --> sp_throw
   lw_rules --> lw_offside
   lw_rules --> lw_fouls
-  lw_fouls --> hd_duel
+  lw_rules --> tm_positions
+  lw_rules --> sp_freekick_routine
   lw_fouls --> df_duel
+  lw_fouls --> hd_duel
   lw_fouls --> df_block
   lw_offside --> tm_backline
   lw_offside --> ta_onside
   mv_balance --> bm_surfaces
   mv_balance --> mv_agility
-  mv_balance --> mv_coord
   mv_balance --> gk_stance
   mv_balance --> mv_jump
-  mv_coord --> sp_throw
+  mv_balance --> mv_coord
   mv_coord --> aw_flight
+  mv_coord --> sp_throw
   mv_coord --> gk_wcatch
   mv_coord --> bm_juggle_feet
-  mv_run --> mv_warmup
   mv_run --> mv_agility
-  mv_run --> mv_endurance
+  mv_run --> mv_warmup
   mv_run --> dr_close
   mv_run --> mv_accel
+  mv_run --> mv_endurance
   mv_accel --> dr_1v1
-  mv_accel --> df_approach
+  mv_accel --> df_intercept
   mv_accel --> dr_speed
   mv_accel --> mv_rsa
-  mv_accel --> df_intercept
+  mv_accel --> df_approach
   mv_agility --> bm_turn_outside
-  mv_agility --> bm_turn_inside
-  mv_agility --> gk_footwork
-  mv_agility --> dr_direction
   mv_agility --> df_stance
+  mv_agility --> dr_direction
   mv_agility --> ta_offball
-  mv_jump --> gk_dive
-  mv_jump --> gk_punch
+  mv_agility --> gk_footwork
+  mv_agility --> bm_turn_inside
+  mv_jump --> hd_jump
   mv_jump --> gk_highball
   mv_jump --> sh_acrobatic
-  mv_jump --> hd_jump
-  mv_strength --> hd_duel
-  mv_strength --> df_duel
+  mv_jump --> gk_punch
+  mv_jump --> gk_dive
   mv_strength --> dr_shield
+  mv_strength --> df_duel
+  mv_strength --> hd_duel
   mv_endurance --> mv_recovery
   mv_endurance --> mv_rsa
   mv_rsa --> tm_press
-  mv_rsa --> df_recovery
   mv_rsa --> df_track
-  bm_surfaces --> rc_inside
-  bm_surfaces --> bm_weakfoot
-  bm_surfaces --> ps_inside
+  mv_rsa --> df_recovery
   bm_surfaces --> bm_toetaps
+  bm_surfaces --> bm_weakfoot
   bm_surfaces --> bm_juggle_feet
+  bm_surfaces --> ps_inside
+  bm_surfaces --> rc_inside
+  bm_toetaps --> bm_swipes
+  bm_toetaps --> mn_practice
+  bm_toetaps --> rc_sole
   bm_toetaps --> bm_pullback
   bm_toetaps --> bm_insideout
-  bm_toetaps --> mn_practice
-  bm_toetaps --> bm_swipes
-  bm_toetaps --> rc_sole
   bm_toetaps --> bm_bells
-  bm_insideout --> bm_turn_outside
-  bm_insideout --> bm_turn_inside
   bm_insideout --> ps_outside
+  bm_insideout --> bm_turn_outside
   bm_insideout --> bm_lturn
   bm_insideout --> dr_close
-  bm_pullback --> bm_pushpull
+  bm_insideout --> bm_turn_inside
   bm_pullback --> bm_turn_cruyff
-  bm_pullback --> bm_roulette
-  bm_pullback --> bm_lturn
   bm_pullback --> dr_stopgo
-  bm_juggle_feet --> rc_aerial_foot
+  bm_pullback --> bm_roulette
+  bm_pullback --> bm_pushpull
+  bm_pullback --> bm_lturn
   bm_juggle_feet --> bm_juggle_body
+  bm_juggle_feet --> rc_aerial_foot
   bm_juggle_body --> rc_thigh
   bm_weakfoot --> rc_farfoot
-  bm_weakfoot --> ps_weakfoot
-  bm_weakfoot --> bm_roulette
-  bm_weakfoot --> dr_croqueta
   bm_weakfoot --> sh_weakfoot
-  bm_turn_inside --> bm_turn_cruyff
-  bm_turn_inside --> rc_turn2
-  bm_turn_inside --> bm_chop
+  bm_weakfoot --> bm_roulette
+  bm_weakfoot --> ps_weakfoot
+  bm_weakfoot --> dr_croqueta
   bm_turn_inside --> dr_escape
-  bm_turn_outside --> bm_turn_stepover
+  bm_turn_inside --> bm_chop
+  bm_turn_inside --> rc_turn2
+  bm_turn_inside --> bm_turn_cruyff
   bm_turn_outside --> dr_escape
+  bm_turn_outside --> bm_turn_stepover
   bm_turn_stepover --> dr_stepover
-  dr_close --> ta_2v2
-  dr_close --> rc_directional
-  dr_close --> mn_confidence
-  dr_close --> dr_direction
-  dr_close --> dr_speed
   dr_close --> aw_decision
-  dr_close --> ps_takeover
+  dr_close --> dr_shield
+  dr_close --> mn_confidence
+  dr_close --> ta_2v2
+  dr_close --> dr_speed
+  dr_close --> dr_direction
   dr_close --> mn_creative
   dr_close --> dr_headup
-  dr_close --> dr_shield
-  dr_speed --> sh_1v1
-  dr_speed --> dr_carry_lines
+  dr_close --> rc_directional
+  dr_close --> ps_takeover
   dr_speed --> dr_pace
-  dr_speed --> ps_cutback
-  dr_speed --> ps_cross
-  dr_speed --> tm_counter
   dr_speed --> dr_stopgo
-  dr_headup --> dr_carry_lines
+  dr_speed --> ps_cross
+  dr_speed --> ps_cutback
+  dr_speed --> tm_counter
+  dr_speed --> dr_carry_lines
+  dr_speed --> sh_1v1
   dr_headup --> dr_escape
-  dr_direction --> dr_feint
+  dr_headup --> dr_carry_lines
   dr_direction --> dr_1v1
-  dr_feint --> ps_disguise
-  dr_feint --> dr_stepover
-  dr_feint --> dr_croqueta
+  dr_direction --> dr_feint
   dr_feint --> dr_elastico
+  dr_feint --> dr_stepover
+  dr_feint --> ps_disguise
   dr_feint --> ps_dummy
+  dr_feint --> dr_croqueta
   dr_stepover --> dr_scissors
-  dr_shield --> rc_pressure
   dr_shield --> dr_escape
+  dr_shield --> rc_pressure
   rc_inside --> rc_cushion
-  rc_inside --> rc_farfoot
   rc_inside --> ta_rondo
-  rc_cushion --> ps_onetouch
-  rc_cushion --> rc_aerial_foot
-  rc_cushion --> rc_directional
-  rc_cushion --> rc_layoff
+  rc_inside --> rc_farfoot
   rc_cushion --> rc_thigh
+  rc_cushion --> rc_layoff
+  rc_cushion --> rc_aerial_foot
+  rc_cushion --> ps_onetouch
+  rc_cushion --> rc_directional
+  rc_directional --> rc_halfturn
   rc_directional --> ps_dummy
   rc_directional --> gk_feet
-  rc_directional --> rc_halfturn
+  rc_halfturn --> ps_pressure
   rc_halfturn --> tm_possession
   rc_halfturn --> rc_pressure
-  rc_halfturn --> ps_pressure
   rc_thigh --> rc_chest
   rc_chest --> rc_holdup
   rc_aerial_foot --> sh_volley
   rc_pressure --> rc_holdup
-  ps_inside --> ta_support
-  ps_inside --> ps_weakfoot
   ps_inside --> ps_outside
-  ps_inside --> rc_layoff
-  ps_inside --> ps_cutback
-  ps_inside --> gk_feet
+  ps_inside --> ta_support
   ps_inside --> sh_placement
   ps_inside --> ta_rondo
+  ps_inside --> ps_weakfoot
+  ps_inside --> ps_cutback
+  ps_inside --> rc_layoff
+  ps_inside --> gk_feet
   ps_inside --> ps_accuracy
   ps_accuracy --> ps_driven
-  ps_accuracy --> ps_lofted
   ps_accuracy --> ps_weight
-  ps_weight --> ps_through
-  ps_weight --> ps_onetouch
+  ps_accuracy --> ps_lofted
   ps_weight --> ps_disguise
+  ps_weight --> ps_onetouch
+  ps_weight --> ps_through
   ps_weight --> sp_freekick_routine
-  ps_onetouch --> ps_wall
   ps_onetouch --> ps_pressure
   ps_onetouch --> sh_firsttime
   ps_onetouch --> tm_possession
+  ps_onetouch --> ps_wall
   ps_wall --> ta_thirdman
-  ps_wall --> ta_combination
   ps_wall --> ps_double
-  ps_driven --> sh_instep
+  ps_wall --> ta_combination
   ps_driven --> ps_linebreak
   ps_driven --> ps_cross
-  ps_lofted --> ps_switch
+  ps_driven --> sh_instep
   ps_lofted --> ps_chip
+  ps_lofted --> ps_switch
   ps_chip --> sh_chip
   ps_outside --> ps_heelflick
   ps_through --> ps_linebreak
   ps_through --> tm_counter
   ps_cross --> sp_corner_delivery
   ps_pressure --> tm_buildup
-  sh_placement --> sh_penalty
-  sh_placement --> sh_chip
-  sh_placement --> sh_weakfoot
-  sh_placement --> sh_firsttime
   sh_placement --> aw_decision
+  sh_placement --> sh_firsttime
+  sh_placement --> sh_weakfoot
+  sh_placement --> sh_chip
   sh_placement --> sh_curl
+  sh_placement --> sh_penalty
   sh_instep --> sh_volley
-  sh_instep --> sh_penalty
-  sh_instep --> sh_halfvolley
-  sh_instep --> df_clear
-  sh_instep --> sh_curl
   sh_instep --> gk_kick
+  sh_instep --> sh_halfvolley
+  sh_instep --> sh_curl
+  sh_instep --> df_clear
+  sh_instep --> sh_penalty
   sh_volley --> sh_acrobatic
   sh_curl --> sh_long
   sh_long --> sh_freekick
   sh_header --> sp_corner_attack
-  hd_basic --> hd_power
-  hd_basic --> hd_flick
   hd_basic --> hd_jump
+  hd_basic --> hd_flick
+  hd_basic --> hd_power
   hd_jump --> hd_duel
-  hd_jump --> sh_header
   hd_jump --> hd_defensive
+  hd_jump --> sh_header
   hd_power --> hd_diving
-  hd_power --> sh_header
   hd_power --> hd_defensive
-  hd_defensive --> sp_corner_defend
+  hd_power --> sh_header
   hd_defensive --> df_clear
-  df_stance --> df_duel
+  hd_defensive --> sp_corner_defend
   df_stance --> df_jockey
-  df_stance --> df_approach
-  df_stance --> df_marking
+  df_stance --> df_duel
   df_stance --> df_block
-  df_approach --> tm_press
+  df_stance --> df_marking
+  df_stance --> df_approach
   df_approach --> df_show
-  df_jockey --> df_show
-  df_jockey --> tm_defend
-  df_jockey --> df_timing
+  df_approach --> tm_press
   df_jockey --> df_poke
+  df_jockey --> df_show
+  df_jockey --> df_timing
+  df_jockey --> tm_defend
   df_poke --> df_1v1
   df_block --> df_slide
   df_timing --> df_blockshot
@@ -453,117 +453,117 @@ flowchart LR
   df_marking --> tm_defend
   df_marking --> df_track
   df_blockshot --> tm_lowblock
-  gk_stance --> gk_footwork
   gk_stance --> gk_recover
+  gk_stance --> gk_footwork
   gk_stance --> gk_wcatch
   gk_stance --> gk_scoop
+  gk_wcatch --> gk_highball
+  gk_wcatch --> gk_punch
+  gk_wcatch --> gk_throw
   gk_wcatch --> gk_collapse
   gk_wcatch --> gk_dive
-  gk_wcatch --> gk_throw
-  gk_wcatch --> gk_punch
-  gk_wcatch --> gk_highball
-  gk_scoop --> gk_collapse
   gk_scoop --> gk_dive
+  gk_scoop --> gk_collapse
   gk_footwork --> gk_angles
-  gk_angles --> gk_command
-  gk_angles --> gk_sweeper
   gk_angles --> gk_1v1
   gk_angles --> sp_wall
+  gk_angles --> gk_sweeper
+  gk_angles --> gk_command
   gk_collapse --> gk_1v1
-  gk_dive --> gk_penalty
   gk_dive --> gk_parry
-  gk_feet --> gk_sweeper
+  gk_dive --> gk_penalty
   gk_feet --> tm_buildup
+  gk_feet --> gk_sweeper
   gk_command --> sp_corner_defend
-  aw_scan --> ps_switch
-  aw_scan --> df_recovery
-  aw_scan --> ps_cutback
-  aw_scan --> aw_read_cues
-  aw_scan --> gk_feet
-  aw_scan --> aw_space
-  aw_scan --> df_marking
-  aw_scan --> dr_headup
   aw_scan --> rc_halfturn
-  aw_flight --> hd_basic
-  aw_flight --> rc_aerial_foot
-  aw_flight --> aw_anticipate
-  aw_flight --> sh_halfvolley
-  aw_flight --> gk_highball
+  aw_scan --> aw_space
+  aw_scan --> dr_headup
+  aw_scan --> df_recovery
+  aw_scan --> df_marking
+  aw_scan --> ps_cutback
+  aw_scan --> gk_feet
+  aw_scan --> aw_read_cues
+  aw_scan --> ps_switch
   aw_flight --> ta_box
+  aw_flight --> gk_highball
+  aw_flight --> aw_anticipate
+  aw_flight --> hd_basic
   aw_flight --> rc_chest
+  aw_flight --> sh_halfvolley
+  aw_flight --> rc_aerial_foot
   aw_space --> ta_support
   aw_space --> aw_numbers
   aw_space --> aw_read_runs
   aw_space --> ta_offball
+  aw_read_cues --> ta_create_space
   aw_read_cues --> aw_anticipate
   aw_read_cues --> df_timing
   aw_read_cues --> gk_penalty
-  aw_read_cues --> ta_create_space
   aw_read_runs --> ps_through
-  aw_anticipate --> gk_sweeper
   aw_anticipate --> df_intercept
-  aw_decision --> sh_1v1
+  aw_anticipate --> gk_sweeper
   aw_decision --> df_clear
+  aw_decision --> sh_1v1
+  ta_support --> tm_possession
   ta_support --> ta_triangles
   ta_support --> ta_width_depth
-  ta_support --> tm_possession
   ta_support --> ps_takeover
-  ta_offball --> ta_onside
   ta_offball --> ta_thirdman
   ta_offball --> ta_box
   ta_offball --> tm_attack
   ta_offball --> ta_create_space
+  ta_offball --> ta_onside
   ta_offball --> ta_overlap
-  ta_width_depth --> tm_attack
   ta_width_depth --> tm_formation
+  ta_width_depth --> tm_attack
   ta_width_depth --> ta_overlap
   ta_box --> sp_corner_attack
   tm_positions --> tm_formation
-  tm_formation --> tm_compact
-  tm_formation --> ta_positional
-  tm_formation --> tm_buildup
   tm_formation --> tm_lines
+  tm_formation --> ta_positional
   tm_formation --> mn_leader
+  tm_formation --> tm_buildup
   tm_formation --> ta_allroles
+  tm_formation --> tm_compact
   tm_lines --> ps_linebreak
   tm_lines --> dr_carry_lines
   tm_attack --> tm_transition
-  tm_defend --> tm_transition
   tm_defend --> tm_cover
+  tm_defend --> tm_transition
   tm_cover --> tm_compact
-  tm_compact --> tm_systems
-  tm_compact --> tm_press
   tm_compact --> tm_lowblock
+  tm_compact --> tm_press
+  tm_compact --> tm_systems
   tm_compact --> tm_zonal
   tm_compact --> tm_backline
   tm_zonal --> sp_corner_defend
   tm_press --> tm_counterpress
   tm_lowblock --> tm_management
-  tm_possession --> tm_overload
-  tm_possession --> ta_positional
   tm_possession --> tm_buildup
   tm_possession --> tm_management
+  tm_possession --> tm_overload
+  tm_possession --> ta_positional
   tm_transition --> tm_counterpress
   tm_transition --> tm_management
   tm_transition --> tm_counter
   sp_corner_delivery --> sp_corner_attack
-  mn_comm --> sp_wall
-  mn_comm --> so_feedback
   mn_comm --> gk_command
-  mn_comm --> tm_backline
   mn_comm --> mn_leader
+  mn_comm --> so_feedback
+  mn_comm --> sp_wall
+  mn_comm --> tm_backline
   mn_focus --> mn_analysis
   mn_focus --> mn_composure
-  mn_composure --> mn_selftalk
   mn_composure --> mn_leader
   mn_composure --> tm_management
+  mn_composure --> mn_selftalk
   mn_courage --> gk_1v1
   ps_takeover --> ta_combination
   aw_numbers --> tm_overload
+  mv_abc --> mv_balance
   mv_abc --> bm_feel
   mv_abc --> mv_tag
   mv_abc --> mv_run
-  mv_abc --> mv_balance
   mv_tag --> ta_2v2
   mv_tag --> mv_agility
   bm_feel --> bm_surfaces
@@ -571,14 +571,14 @@ flowchart LR
   rc_farfoot --> rc_halfturn
   rc_farfoot --> rc_turn2
   ta_rondo --> tm_possession
-  mn_fun --> mn_practice
-  mn_fun --> mn_winlose
   mn_fun --> mn_try
+  mn_fun --> mn_winlose
+  mn_fun --> mn_practice
   mn_try --> mn_confidence
   mn_try --> mn_creative
   mn_try --> mn_resilience
-  so_share --> mn_fairplay
   so_share --> so_teammate
+  so_share --> mn_fairplay
   so_teammate --> mn_comm
   hl_hurt --> hl_ready
   hl_ready --> hl_sleep
