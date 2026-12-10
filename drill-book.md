@@ -2,7 +2,7 @@
 
 One drill for every skill in the map, by stage and corner. Each has a setup, how it runs, coaching points, ways to make it easier or harder, and a YouTube search for demos.
 
-## Play (ages 4-6)
+## Kick-off (ages 4-6)
 
 ### Technique
 
@@ -2496,7 +2496,7 @@ Play a small-sided game, then pair players up. Each gives their partner two star
 **Harder:** Link each tip to a specific match moment or video clip.  
 [Watch demos on YouTube](https://www.youtube.com/results?search_query=giving+feedback+youth+sport)
 
-## Team (ages 13-16)
+## Compete (ages 13-16)
 
 ### Technique
 

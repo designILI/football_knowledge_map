@@ -46,21 +46,21 @@ const UNLOCKS = {
 
 /* The hub: each spoke is a ruleset layer plus a short description for the menu. */
 const MODES = {
-  campaign: { name: 'Campaign', icon: '🗺️', blurb: 'Solo levels that teach every trick. No opponents needed.', rules: {} },
-  league:   { name: 'Rival league', icon: '🏆', blurb: 'Attack saved defences while their owners are offline. Win trophies.', rules: { attempts: 3, touches: 4 } },
-  duel:     { name: 'Duel', icon: '⚔️', blurb: 'Two players, same defence, same conditions. Most stars wins.', rules: { attempts: 1, touches: 3, clock: 40, stars: [{ goals: 1 }, { goals: 1, maxTouches: 2 }, { goals: 1, minPasses: 1, maxTouches: 2 }] } },
-  war:      { name: 'Team war', icon: '🛡️', blurb: 'Prep your team\'s defences, then attack a rival team\'s. Pool your stars.', rules: { attempts: 2, touches: 4, stars: [{ goals: 1 }, { goals: 2 }, { goals: 2, maxTouches: 2 }] } },
-  raid:     { name: 'Co-op raid', icon: '🏰', blurb: 'The team attacks a shared capital together. Every goal counts.', rules: { attempts: 3, touches: 5, budget: 16, maxPieces: 7 } },
-  practice: { name: 'Test my defence', icon: '🧪', blurb: 'Try to beat your own defence.', rules: {} }
+  campaign: { name: 'Academy', icon: 'academy', blurb: 'Solo levels that teach every trick. Play any time.', rules: {} },
+  league:   { name: 'League', icon: 'trophy', blurb: 'Beat rival and friends\' defences. Win trophies.', rules: { attempts: 3, touches: 4 } },
+  duel:     { name: 'Duel', icon: 'bolt', blurb: 'Two players, same defence, same conditions. Most stars wins.', rules: { attempts: 1, touches: 3, clock: 40, stars: [{ goals: 1 }, { goals: 1, maxTouches: 2 }, { goals: 1, minPasses: 1, maxTouches: 2 }] } },
+  war:      { name: 'Team Match', icon: 'shield', blurb: 'Your team against another team. Pool your stars.', rules: { attempts: 2, touches: 4, stars: [{ goals: 1 }, { goals: 2 }, { goals: 2, maxTouches: 2 }] } },
+  raid:     { name: 'Team Quest', icon: 'castle', blurb: 'Everyone attacks one big castle together. Every goal counts.', rules: { attempts: 3, touches: 5, budget: 16, maxPieces: 7 } },
+  practice: { name: 'Try my defence', icon: 'wall', blurb: 'Try to beat your own defence.', rules: {} }
 };
 
 /* Limited-time events: pure rule modifiers with a date window (inclusive, local dates). */
 const EVENTS = [
-  { id: 'curve-cup', name: 'Curve Cup', icon: '🌀', from: '2026-12-08', to: '2026-12-21', blurb: 'Everyone can bend it, and curved goals score triple bonus.', rules: { abilities: { grant: ['curve'] }, score: { curve: 600 } } },
-  { id: 'mini-goals', name: 'Mini Goals', icon: '🥅', from: '2026-12-22', to: '2027-01-04', blurb: 'Goals are 5 m wide and the clock is 45 seconds.', rules: { goal: { w: 5 }, clock: 45 } },
-  { id: 'windy-day', name: 'Windy Day', icon: '💨', from: '2027-01-05', to: '2027-01-18', blurb: 'A crosswind pushes the ball. Different every attack.', rules: { wind: 2.5 } },
-  { id: 'no-chips', name: 'Feet on the floor', icon: '👟', from: '2027-01-19', to: '2027-02-01', blurb: 'No chips allowed, and passes are worth 400.', rules: { abilities: { ban: ['chip'] }, score: { pass: 400 } } },
-  { id: 'strikers-only', name: 'Strikers only', icon: '🎯', from: '2027-02-02', to: '2027-02-15', blurb: 'Wingers and playmakers rest. Three strikers, more power.', rules: { units: { ban: ['winger', 'playmaker'] }, unitTypes: { rookie: { name: 'Striker', power: 1, ab: [] } }, power: 1.1 } }
+  { id: 'curve-cup', name: 'Curve Cup', icon: 'curve', from: '2026-12-08', to: '2026-12-21', blurb: 'Everyone can bend it, and curved goals score triple bonus.', rules: { abilities: { grant: ['curve'] }, score: { curve: 600 } } },
+  { id: 'mini-goals', name: 'Mini Goals', icon: 'shoot', from: '2026-12-22', to: '2027-01-04', blurb: 'Goals are 5 m wide and the clock is 45 seconds.', rules: { goal: { w: 5 }, clock: 45 } },
+  { id: 'windy-day', name: 'Windy Day', icon: 'wind', from: '2027-01-05', to: '2027-01-18', blurb: 'A crosswind pushes the ball. Different every attack.', rules: { wind: 2.5 } },
+  { id: 'no-chips', name: 'Feet on the floor', icon: 'move', from: '2027-01-19', to: '2027-02-01', blurb: 'No chips allowed, and passes are worth 400.', rules: { abilities: { ban: ['chip'] }, score: { pass: 400 } } },
+  { id: 'strikers-only', name: 'Strikers only', icon: 'pass', from: '2027-02-02', to: '2027-02-15', blurb: 'Wingers and playmakers rest. Three strikers, more power.', rules: { units: { ban: ['winger', 'playmaker'] }, unitTypes: { rookie: { name: 'Striker', power: 1, ab: [] } }, power: 1.1 } }
 ];
 /* An always-on rotation so there is an event every fortnight after the dated list ends. */
 function activeEvents(today) {
